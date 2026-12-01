@@ -2,7 +2,7 @@
   "ticker": "GEMQ",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 26,
+  "totalRows": 27,
   "headers": [
     "Date",
     "Close",
@@ -164,6 +164,12 @@
       "Date": "Nov 27 2026",
       "Close": "20.989999771118164",
       "Adj Close": "20.99",
+      "Volume": "100"
+    },
+    {
+      "Date": "Nov 30 2026",
+      "Close": "21.6299991607666",
+      "Adj Close": "21.63",
       "Volume": "100"
     }
   ]

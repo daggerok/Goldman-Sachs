@@ -2,7 +2,7 @@
   "ticker": "GPRF",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 584,
+  "totalRows": 585,
   "headers": [
     "Date",
     "Close",
@@ -3513,6 +3513,12 @@
       "Close": "47.415000915527344",
       "Adj Close": "47.42",
       "Volume": "1500"
+    },
+    {
+      "Date": "Nov 30 2026",
+      "Close": "47.53099822998047",
+      "Adj Close": "47.53",
+      "Volume": "4300"
     }
   ]
 }

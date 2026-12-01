@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV103157/381430230/goldman-sachs-ultra-short-bond-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV103157/381430230/goldman-sachs-ultra-short-bond-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Nov 25 2026",
+    "productPageAsOf": "Nov 27 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV103157/381430230/goldman-sachs-ultra-short-bond-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GSST",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-11-25)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-11-27)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$50.43",
-    "value": 50.43,
-    "asOfDate": "Nov 25 2026"
+    "display": "$50.44",
+    "value": 50.44,
+    "asOfDate": "Nov 27 2026"
   },
   "marketPrice": {
-    "display": "$50.47",
-    "value": 50.47,
-    "asOfDate": "Nov 25 2026",
+    "display": "$50.48",
+    "value": 50.48,
+    "asOfDate": "Nov 27 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
     "display": "0.08%",
     "value": 0.08,
-    "asOfDate": "Nov 25 2026",
+    "asOfDate": "Nov 27 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$1.81 B",
-    "value": 1812880000,
-    "asOfDate": "Nov 25 2026",
+    "display": "$1.82 B",
+    "value": 1815860000,
+    "asOfDate": "Nov 27 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
-    "publishedTotalHoldings": 358,
-    "bidAskMidpoint": 50.47,
+    "publishedTotalHoldings": 359,
+    "bidAskMidpoint": 50.48,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 58,
@@ -86,8 +86,8 @@
       "mo1Text": "0.44%",
       "mo3": 0.97,
       "mo3Text": "0.97%",
-      "qtd": 0.72,
-      "qtdText": "0.72%",
+      "qtd": 0.66,
+      "qtdText": "0.66%",
       "ytd": 3.15,
       "ytdText": "3.15%",
       "yr1": 3.95,
@@ -516,9 +516,9 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Nov 25 2026",
-    "asOf": "Nov 25 2026",
-    "top10Pct": 10.11,
+    "asOfDate": "Nov 27 2026",
+    "asOf": "Nov 27 2026",
+    "top10Pct": 10.1,
     "rows": [
       {
         "name": "US GOVT T-BILL 02 MAR 2027",
@@ -534,7 +534,7 @@
       },
       {
         "name": "US GOVT 4.125% 31 AUG 2028",
-        "weight": 0.91
+        "weight": 0.9
       },
       {
         "name": "DAIMLER TRUCK FINANCE NORTH A FRN 25 SEP 2027 144A",
@@ -568,12 +568,12 @@
       "holdings/002.json"
     ],
     "pageSize": 250,
-    "totalRows": 430,
-    "asOfDate": "2026-11-25",
-    "asOf": "Nov 25 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-11-25)",
+    "totalRows": 432,
+    "asOfDate": "2026-11-27",
+    "asOf": "Nov 27 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-11-27)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
-    "publishedTotalHoldings": 358
+    "publishedTotalHoldings": 359
   },
   "history": {
     "pages": [
@@ -581,8 +581,8 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1915,
-    "asOf": "Nov 27 2026",
+    "totalRows": 1916,
+    "asOf": "Nov 30 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

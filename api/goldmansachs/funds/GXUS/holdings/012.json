@@ -2,7 +2,7 @@
   "ticker": "GXUS",
   "page": 12,
   "pageSize": 250,
-  "totalRows": 2751,
+  "totalRows": 2753,
   "headers": [
     "Name",
     "Ticker",
@@ -16,15 +16,37 @@
   ],
   "rows": [
     {
-      "Name": "AED",
+      "Name": "CHINESE RENMINBI OFFSHORE",
       "Ticker": "-",
-      "Identifier": "CSH_AED",
+      "Identifier": "CSH_CNY",
       "Weight": "0",
-      "Market Value": "15968.46",
+      "Market Value": "985.38",
       "Shares Held": "0",
       "Asset Category": "",
-      "ISIN": "CSH_AED",
-      "SEDOL": "CSH_AED"
+      "ISIN": "CSH_CNY",
+      "SEDOL": "CSH_CNY"
+    },
+    {
+      "Name": "BRAZILIAN REAL",
+      "Ticker": "-",
+      "Identifier": "CSH_BRL",
+      "Weight": "0.01",
+      "Market Value": "55849.66",
+      "Shares Held": "0",
+      "Asset Category": "",
+      "ISIN": "CSH_BRL",
+      "SEDOL": "CSH_BRL"
+    },
+    {
+      "Name": "AUSTRALIAN DOLLAR",
+      "Ticker": "-",
+      "Identifier": "CSH_AUD",
+      "Weight": "0.03",
+      "Market Value": "161560.24",
+      "Shares Held": "0",
+      "Asset Category": "",
+      "ISIN": "CSH_AUD",
+      "SEDOL": "CSH_AUD"
     }
   ]
 }
