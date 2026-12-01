@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV102748/381430479/goldman-sachs-access-investment-grade-corporate-bond-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV102748/381430479/goldman-sachs-access-investment-grade-corporate-bond-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Nov 27 2026",
+    "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV102748/381430479/goldman-sachs-access-investment-grade-corporate-bond-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GIGB",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-11-27)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-11-30)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,32 +35,32 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$44.07",
-    "value": 44.07,
-    "asOfDate": "Nov 27 2026"
+    "display": "$44.16",
+    "value": 44.16,
+    "asOfDate": "Nov 30 2026"
   },
   "marketPrice": {
-    "display": "$44.15",
-    "value": 44.15,
-    "asOfDate": "Nov 27 2026",
+    "display": "$44.24",
+    "value": 44.24,
+    "asOfDate": "Nov 30 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "0.17%",
-    "value": 0.17,
-    "asOfDate": "Nov 27 2026",
+    "display": "0.18%",
+    "value": 0.18,
+    "asOfDate": "Nov 30 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$1.08 B",
-    "value": 1075390000,
-    "asOfDate": "Nov 27 2026",
+    "display": "$1.14 B",
+    "value": 1143740000,
+    "asOfDate": "Nov 30 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
-    "publishedTotalHoldings": 2800,
+    "publishedTotalHoldings": 2912,
     "bidAskMidpoint": 44.15,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
@@ -86,8 +86,8 @@
       "mo1Text": "2.21%",
       "mo3": -0.16,
       "mo3Text": "-0.16%",
-      "qtd": 2.24,
-      "qtdText": "2.24%",
+      "qtd": 0.92,
+      "qtdText": "0.92%",
       "ytd": -0.85,
       "ytdText": "-0.85%",
       "yr1": -0.58,
@@ -608,49 +608,49 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Nov 27 2026",
-    "asOf": "Nov 27 2026",
-    "top10Pct": 2.06,
+    "asOfDate": "Nov 30 2026",
+    "asOf": "Nov 30 2026",
+    "top10Pct": 1.94,
     "rows": [
       {
         "name": "MORGAN STANLEY 5.424% 21 JUL 2034-33",
-        "weight": 0.28
+        "weight": 0.26
       },
       {
         "name": "NATIONAL BANK OF CANADA 4.5% 10 OCT 2029",
-        "weight": 0.23
-      },
-      {
-        "name": "THE BOEING COMPANY 2.95% 01 FEB 2030-29",
         "weight": 0.22
       },
       {
+        "name": "THE BOEING COMPANY 2.95% 01 FEB 2030-29",
+        "weight": 0.21
+      },
+      {
         "name": "APPLE INC. 1.65% 08 FEB 2031-30",
-        "weight": 0.2
+        "weight": 0.19
       },
       {
         "name": "CITIGROUP INC. 5.449% 11 JUN 2035-34",
-        "weight": 0.2
+        "weight": 0.18
       },
       {
         "name": "HSBC HOLDINGS PLC 5.402% 11 AUG 2033-32",
-        "weight": 0.19
+        "weight": 0.18
       },
       {
         "name": "BANCO SANTANDER, S.A. 5.294% 18 AUG 2027",
-        "weight": 0.19
+        "weight": 0.18
       },
       {
         "name": "JPMORGAN CHASE & CO. 5.14% 24 JAN 2031-30",
-        "weight": 0.19
+        "weight": 0.18
       },
       {
         "name": "JPMORGAN CHASE & CO. 5.572% 22 APR 2036-35",
-        "weight": 0.18
+        "weight": 0.17
       },
       {
         "name": "MARRIOTT INTERNATIONAL, INC. 4.625% 15 JUN 2030-30",
-        "weight": 0.18
+        "weight": 0.17
       }
     ]
   },
@@ -670,12 +670,12 @@
       "holdings/012.json"
     ],
     "pageSize": 250,
-    "totalRows": 2802,
-    "asOfDate": "2026-11-27",
-    "asOf": "Nov 27 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-11-27)",
+    "totalRows": 2918,
+    "asOfDate": "2026-11-30",
+    "asOf": "Nov 30 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-11-30)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
-    "publishedTotalHoldings": 2800
+    "publishedTotalHoldings": 2912
   },
   "history": {
     "pages": [
@@ -684,8 +684,8 @@
       "history/003.json"
     ],
     "pageSize": 1000,
-    "totalRows": 2383,
-    "asOf": "Nov 30 2026",
+    "totalRows": 2384,
+    "asOf": "Dec 01 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

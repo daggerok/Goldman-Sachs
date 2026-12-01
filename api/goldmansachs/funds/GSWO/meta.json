@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV104218/38149W739/goldman-sachs-active-beta-world-equity-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV104218/38149W739/goldman-sachs-active-beta-world-equity-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Nov 27 2026",
+    "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV104218/38149W739/goldman-sachs-active-beta-world-equity-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GSWO",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-11-27)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-11-30)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$61.43",
-    "value": 61.43,
-    "asOfDate": "Nov 27 2026"
+    "display": "$61.83",
+    "value": 61.83,
+    "asOfDate": "Nov 30 2026"
   },
   "marketPrice": {
-    "display": "$61.45",
-    "value": 61.45,
-    "asOfDate": "Nov 27 2026",
+    "display": "$61.94",
+    "value": 61.94,
+    "asOfDate": "Nov 30 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "0.03%",
-    "value": 0.03,
-    "asOfDate": "Nov 27 2026",
+    "display": "0.18%",
+    "value": 0.18,
+    "asOfDate": "Nov 30 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$1.70 B",
-    "value": 1696820000,
-    "asOfDate": "Nov 27 2026",
+    "display": "$1.71 B",
+    "value": 1707640000,
+    "asOfDate": "Nov 30 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 713,
-    "bidAskMidpoint": 61.58,
+    "bidAskMidpoint": 61.85,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 42,
@@ -86,8 +86,8 @@
       "mo1Text": "-1.10%",
       "mo3": 0.69,
       "mo3Text": "0.69%",
-      "qtd": -4.04,
-      "qtdText": "-4.04%",
+      "qtd": -3.42,
+      "qtdText": "-3.42%",
       "ytd": 12.07,
       "ytdText": "12.07%",
       "yr1": 14.94,
@@ -236,49 +236,49 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Nov 27 2026",
-    "asOf": "Nov 27 2026",
-    "top10Pct": 26.94,
+    "asOfDate": "Nov 30 2026",
+    "asOf": "Nov 30 2026",
+    "top10Pct": 27.12,
     "rows": [
       {
         "name": "Apple Inc",
-        "weight": 6.1
+        "weight": 5.98
       },
       {
         "name": "NVIDIA Corp",
-        "weight": 4.19
+        "weight": 4.22
       },
       {
         "name": "Microsoft Corp",
-        "weight": 4.16
+        "weight": 4.09
       },
       {
         "name": "Amazon.com Inc",
-        "weight": 2.84
+        "weight": 2.88
       },
       {
         "name": "Alphabet Inc",
-        "weight": 1.88
+        "weight": 2
+      },
+      {
+        "name": "Alphabet Inc",
+        "weight": 1.74
       },
       {
         "name": "Broadcom Inc",
-        "weight": 1.69
-      },
-      {
-        "name": "Alphabet Inc",
-        "weight": 1.64
+        "weight": 1.74
       },
       {
         "name": "Meta Platforms Inc",
         "weight": 1.62
       },
       {
-        "name": "Eli Lilly & Co",
+        "name": "Tesla Inc",
         "weight": 1.43
       },
       {
-        "name": "Tesla Inc",
-        "weight": 1.39
+        "name": "Eli Lilly & Co",
+        "weight": 1.42
       }
     ]
   },
@@ -290,9 +290,9 @@
     ],
     "pageSize": 250,
     "totalRows": 726,
-    "asOfDate": "2026-11-27",
-    "asOf": "Nov 27 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-11-27)",
+    "asOfDate": "2026-11-30",
+    "asOf": "Nov 30 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-11-30)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
     "publishedTotalHoldings": 713
   },
@@ -302,8 +302,8 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1180,
-    "asOf": "Nov 30 2026",
+    "totalRows": 1181,
+    "asOf": "Dec 01 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

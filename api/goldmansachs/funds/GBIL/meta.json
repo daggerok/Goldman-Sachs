@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV102645/381430529/goldman-sachs-access-treasury-0-1-year-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV102645/381430529/goldman-sachs-access-treasury-0-1-year-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Nov 27 2026",
+    "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV102645/381430529/goldman-sachs-access-treasury-0-1-year-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GBIL",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-11-27)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-11-30)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$100.15",
-    "value": 100.15,
-    "asOfDate": "Nov 27 2026"
-  },
-  "marketPrice": {
     "display": "$100.16",
     "value": 100.16,
-    "asOfDate": "Nov 27 2026",
+    "asOfDate": "Nov 30 2026"
+  },
+  "marketPrice": {
+    "display": "$100.17",
+    "value": 100.17,
+    "asOfDate": "Nov 30 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
     "display": "0.01%",
     "value": 0.01,
-    "asOfDate": "Nov 27 2026",
+    "asOfDate": "Nov 30 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$7.63 B",
-    "value": 7627760000,
-    "asOfDate": "Nov 27 2026",
+    "display": "$7.66 B",
+    "value": 7661430000,
+    "asOfDate": "Nov 30 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
-    "publishedTotalHoldings": 44,
-    "bidAskMidpoint": 100.16,
+    "publishedTotalHoldings": 38,
+    "bidAskMidpoint": 100.17,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 10,
@@ -86,8 +86,8 @@
       "mo1Text": "0.38%",
       "mo3": 0.93,
       "mo3Text": "0.93%",
-      "qtd": 0.65,
-      "qtdText": "0.65%",
+      "qtd": 0.31,
+      "qtdText": "0.31%",
       "ytd": 2.94,
       "ytdText": "2.94%",
       "yr1": 3.62,
@@ -576,29 +576,37 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Nov 27 2026",
-    "asOf": "Nov 27 2026",
-    "top10Pct": 47.91,
+    "asOfDate": "Nov 30 2026",
+    "asOf": "Nov 30 2026",
+    "top10Pct": 53.05,
     "rows": [
       {
-        "name": "US GOVT T-BILL 22 DEC 2026",
-        "weight": 7.1
-      },
-      {
-        "name": "US GOVT T-BILL 17 DEC 2026",
-        "weight": 6.32
+        "name": "US GOVT T-BILL 28 JAN 2027",
+        "weight": 7.37
       },
       {
         "name": "US GOVT T-BILL 07 JAN 2027",
-        "weight": 6.31
+        "weight": 7.36
       },
       {
-        "name": "US GOVT T-BILL 31 DEC 2026",
-        "weight": 6.2
+        "name": "US GOVT T-BILL 26 JAN 2027",
+        "weight": 7.33
+      },
+      {
+        "name": "US GOVT T-BILL 25 FEB 2027",
+        "weight": 6.78
+      },
+      {
+        "name": "US GOVT T-BILL 30 MAR 2027",
+        "weight": 4.83
+      },
+      {
+        "name": "US GOVT 3.375% 30 NOV 2027",
+        "weight": 4.19
       },
       {
         "name": "US GOVT 3.875% 31 JUL 2027",
-        "weight": 3.95
+        "weight": 3.96
       },
       {
         "name": "US GOVT T-BILL 05 JAN 2027",
@@ -609,16 +617,8 @@
         "weight": 3.76
       },
       {
-        "name": "US GOVT 3.75% 30 APR 2027",
-        "weight": 3.61
-      },
-      {
-        "name": "US GOVT 3.5% 30 SEP 2027",
-        "weight": 3.46
-      },
-      {
-        "name": "US GOVT 3.625% 31 AUG 2027",
-        "weight": 3.43
+        "name": "US GOVT T-BILL 27 MAY 2027",
+        "weight": 3.7
       }
     ]
   },
@@ -627,12 +627,12 @@
       "holdings/001.json"
     ],
     "pageSize": 250,
-    "totalRows": 45,
-    "asOfDate": "2026-11-27",
-    "asOf": "Nov 27 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-11-27)",
+    "totalRows": 39,
+    "asOfDate": "2026-11-30",
+    "asOf": "Nov 30 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-11-30)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
-    "publishedTotalHoldings": 44
+    "publishedTotalHoldings": 38
   },
   "history": {
     "pages": [
@@ -641,8 +641,8 @@
       "history/003.json"
     ],
     "pageSize": 1000,
-    "totalRows": 2567,
-    "asOf": "Nov 30 2026",
+    "totalRows": 2568,
+    "asOf": "Dec 01 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

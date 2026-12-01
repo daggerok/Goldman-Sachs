@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV102787/381430438/goldman-sachs-equal-weight-u-s-large-cap-equity-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV102787/381430438/goldman-sachs-equal-weight-u-s-large-cap-equity-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Nov 27 2026",
+    "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV102787/381430438/goldman-sachs-equal-weight-u-s-large-cap-equity-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GSEW",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-11-27)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-11-30)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$95.86",
-    "value": 95.86,
-    "asOfDate": "Nov 27 2026"
+    "display": "$96.10",
+    "value": 96.1,
+    "asOfDate": "Nov 30 2026"
   },
   "marketPrice": {
-    "display": "$95.79",
-    "value": 95.79,
-    "asOfDate": "Nov 27 2026",
+    "display": "$96.01",
+    "value": 96.01,
+    "asOfDate": "Nov 30 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "-0.08%",
-    "value": -0.08,
-    "asOfDate": "Nov 27 2026",
+    "display": "-0.09%",
+    "value": -0.09,
+    "asOfDate": "Nov 30 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
     "display": "$2.18 B",
-    "value": 2176050000,
-    "asOfDate": "Nov 27 2026",
+    "value": 2181370000,
+    "asOfDate": "Nov 30 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 495,
-    "bidAskMidpoint": 95.95,
+    "bidAskMidpoint": 96.07,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 48,
@@ -86,8 +86,8 @@
       "mo1Text": "3.74%",
       "mo3": 2.26,
       "mo3Text": "2.26%",
-      "qtd": 2.44,
-      "qtdText": "2.44%",
+      "qtd": 3.27,
+      "qtdText": "3.27%",
       "ytd": 14.65,
       "ytdText": "14.65%",
       "yr1": 15.78,
@@ -308,9 +308,9 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Nov 27 2026",
-    "asOf": "Nov 27 2026",
-    "top10Pct": 2.73,
+    "asOfDate": "Nov 30 2026",
+    "asOf": "Nov 30 2026",
+    "top10Pct": 2.8,
     "rows": [
       {
         "name": "Kimberly-Clark Corp",
@@ -322,35 +322,35 @@
       },
       {
         "name": "AppLovin Corp",
-        "weight": 0.3
+        "weight": 0.31
       },
       {
         "name": "Fox Corp",
         "weight": 0.28
       },
       {
-        "name": "Charter Communications Inc",
+        "name": "Coherent Corp",
         "weight": 0.26
       },
       {
         "name": "Ubiquiti Inc",
-        "weight": 0.25
-      },
-      {
-        "name": "ROBLOX Corp",
-        "weight": 0.25
-      },
-      {
-        "name": "Coherent Corp",
-        "weight": 0.24
+        "weight": 0.26
       },
       {
         "name": "Cloudflare Inc",
-        "weight": 0.23
+        "weight": 0.26
       },
       {
-        "name": "Okta Inc",
-        "weight": 0.23
+        "name": "Charter Communications Inc",
+        "weight": 0.26
+      },
+      {
+        "name": "ROBLOX Corp",
+        "weight": 0.24
+      },
+      {
+        "name": "Zscaler Inc",
+        "weight": 0.24
       }
     ]
   },
@@ -361,9 +361,9 @@
     ],
     "pageSize": 250,
     "totalRows": 496,
-    "asOfDate": "2026-11-27",
-    "asOf": "Nov 27 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-11-27)",
+    "asOfDate": "2026-11-30",
+    "asOf": "Nov 30 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-11-30)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
     "publishedTotalHoldings": 495
   },
@@ -374,8 +374,8 @@
       "history/003.json"
     ],
     "pageSize": 1000,
-    "totalRows": 2314,
-    "asOf": "Nov 30 2026",
+    "totalRows": 2315,
+    "asOf": "Dec 01 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

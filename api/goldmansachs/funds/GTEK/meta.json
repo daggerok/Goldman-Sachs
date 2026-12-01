@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV103849/38149W812/goldman-sachs-future-tech-leaders-equity-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV103849/38149W812/goldman-sachs-future-tech-leaders-equity-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Nov 27 2026",
+    "productPageAsOf": "Nov 30 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV103849/38149W812/goldman-sachs-future-tech-leaders-equity-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GTEK",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-11-27)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-11-30)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$45.60",
-    "value": 45.6,
-    "asOfDate": "Nov 27 2026"
+    "display": "$47.83",
+    "value": 47.83,
+    "asOfDate": "Nov 30 2026"
   },
   "marketPrice": {
-    "display": "$45.65",
-    "value": 45.65,
-    "asOfDate": "Nov 27 2026",
+    "display": "$47.76",
+    "value": 47.76,
+    "asOfDate": "Nov 30 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "0.11%",
-    "value": 0.11,
-    "asOfDate": "Nov 27 2026",
+    "display": "-0.15%",
+    "value": -0.15,
+    "asOfDate": "Nov 30 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$193.82 M",
-    "value": 193820000,
-    "asOfDate": "Nov 27 2026",
+    "display": "$203.29 M",
+    "value": 203290000,
+    "asOfDate": "Nov 30 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 57,
-    "bidAskMidpoint": 45.77,
+    "bidAskMidpoint": 47.82,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 37,
@@ -86,8 +86,8 @@
       "mo1Text": "-11.89%",
       "mo3": -4.4,
       "mo3Text": "-4.40%",
-      "qtd": -19.58,
-      "qtdText": "-19.58%",
+      "qtd": -17.7,
+      "qtdText": "-17.70%",
       "ytd": 28.9,
       "ytdText": "28.90%",
       "yr1": 24.85,
@@ -180,49 +180,49 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Nov 27 2026",
-    "asOf": "Nov 27 2026",
-    "top10Pct": 29.25,
+    "asOfDate": "Nov 30 2026",
+    "asOf": "Nov 30 2026",
+    "top10Pct": 29.66,
     "rows": [
       {
         "name": "Cloudflare Inc",
-        "weight": 3.46
-      },
-      {
-        "name": "MediaTek Inc",
-        "weight": 3.05
-      },
-      {
-        "name": "Motorola Solutions Inc",
-        "weight": 3.02
+        "weight": 3.69
       },
       {
         "name": "SK Square Co Ltd",
-        "weight": 2.97
+        "weight": 3.21
+      },
+      {
+        "name": "MediaTek Inc",
+        "weight": 3.16
       },
       {
         "name": "ASE Technology Holding Co Ltd",
-        "weight": 2.95
+        "weight": 3.08
       },
       {
         "name": "Jentech Precision Industrial Co Ltd",
-        "weight": 2.9
+        "weight": 2.95
       },
       {
         "name": "Amphenol Corp",
+        "weight": 2.9
+      },
+      {
+        "name": "Motorola Solutions Inc",
         "weight": 2.89
       },
       {
         "name": "Snowflake Inc",
-        "weight": 2.7
-      },
-      {
-        "name": "eBay Inc",
-        "weight": 2.66
+        "weight": 2.72
       },
       {
         "name": "Spotify Technology SA",
-        "weight": 2.65
+        "weight": 2.53
+      },
+      {
+        "name": "Eternal Ltd",
+        "weight": 2.53
       }
     ]
   },
@@ -232,9 +232,9 @@
     ],
     "pageSize": 250,
     "totalRows": 63,
-    "asOfDate": "2026-11-27",
-    "asOf": "Nov 27 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-11-27)",
+    "asOfDate": "2026-11-30",
+    "asOf": "Nov 30 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-11-30)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
     "publishedTotalHoldings": 57
   },
@@ -244,8 +244,8 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1307,
-    "asOf": "Nov 30 2026",
+    "totalRows": 1308,
+    "asOf": "Dec 01 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }
