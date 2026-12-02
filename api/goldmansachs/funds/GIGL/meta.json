@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV109041/38149W465/goldman-sachs-corporate-bond-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV109041/38149W465/goldman-sachs-corporate-bond-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Nov 30 2026",
+    "productPageAsOf": "Dec 01 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV109041/38149W465/goldman-sachs-corporate-bond-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GIGL",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-11-30)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-01)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$48.70",
-    "value": 48.7,
-    "asOfDate": "Nov 30 2026"
+    "display": "$48.28",
+    "value": 48.28,
+    "asOfDate": "Dec 01 2026"
   },
   "marketPrice": {
-    "display": "$48.79",
-    "value": 48.79,
-    "asOfDate": "Nov 30 2026",
+    "display": "$48.28",
+    "value": 48.28,
+    "asOfDate": "Dec 01 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "0.18%",
-    "value": 0.18,
-    "asOfDate": "Nov 30 2026",
+    "display": "0.00%",
+    "value": 0,
+    "asOfDate": "Dec 01 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$728.13 M",
-    "value": 728130000,
-    "asOfDate": "Nov 30 2026",
+    "display": "$721.72 M",
+    "value": 721720000,
+    "asOfDate": "Dec 01 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
-    "publishedTotalHoldings": 765,
-    "bidAskMidpoint": 48.77,
+    "publishedTotalHoldings": 766,
+    "bidAskMidpoint": 48.3,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 54,
@@ -86,8 +86,8 @@
       "mo1Text": "2.17%",
       "mo3": -0.38,
       "mo3Text": "-0.38%",
-      "qtd": 2.31,
-      "qtdText": "2.31%",
+      "qtd": 1.24,
+      "qtdText": "1.24%",
       "ytd": -1.08,
       "ytdText": "-1.08%",
       "yr1": -0.69,
@@ -224,13 +224,17 @@
       [
         "11/02/2026",
         "0.1218"
+      ],
+      [
+        "12/01/2026",
+        "0.1205"
       ]
     ]
   },
   "topHoldings": {
-    "asOfDate": "Nov 27 2026",
-    "asOf": "Nov 27 2026",
-    "top10Pct": 4.98,
+    "asOfDate": "Dec 01 2026",
+    "asOf": "Dec 01 2026",
+    "top10Pct": 5.03,
     "rows": [
       {
         "name": "BACARDI LIMITED 4.7% 15 MAY 2028-28 144A",
@@ -238,38 +242,38 @@
       },
       {
         "name": "FORD MOTOR CREDIT COMPANY LLC 5.42% 09 APR 2031-31",
-        "weight": 0.53
+        "weight": 0.57
       },
       {
         "name": "M&T BANK CORPORATION 5.385% 16 JAN 2036-35",
-        "weight": 0.51
+        "weight": 0.5
+      },
+      {
+        "name": "BANK OF AMERICA CORPORATION 4.456% 06 FEB 2032-31",
+        "weight": 0.49
       },
       {
         "name": "KIOXIA HOLDINGS CORPORA 6.625% 24 JUL 2033-28 144A",
         "weight": 0.49
       },
       {
-        "name": "MEXICAN GOVT 6.35% 09 FEB 2035",
-        "weight": 0.48
+        "name": "MORGAN STANLEY PRIVATE BANK, 4.213% 08 FEB 2030-29",
+        "weight": 0.49
       },
       {
         "name": "ALLY FINANCIAL INC. 5.737% 15 MAY 2029-28",
         "weight": 0.48
       },
       {
+        "name": "MEXICAN GOVT 6.35% 09 FEB 2035",
+        "weight": 0.47
+      },
+      {
         "name": "MEXICAN GOVT 5.625% 22 SEP 2035",
-        "weight": 0.48
+        "weight": 0.47
       },
       {
         "name": "CVS HEALTH CORPORATION 5.45% 15 SEP 2035-35",
-        "weight": 0.47
-      },
-      {
-        "name": "HCA INC. 5.75% 15 NOV 2033-33",
-        "weight": 0.47
-      },
-      {
-        "name": "BANK OF AMERICA CORPORATION 4.456% 06 FEB 2032-31",
         "weight": 0.47
       }
     ]
@@ -282,20 +286,20 @@
       "holdings/004.json"
     ],
     "pageSize": 250,
-    "totalRows": 781,
-    "asOfDate": "2026-11-30",
-    "asOf": "Nov 30 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-11-30)",
+    "totalRows": 783,
+    "asOfDate": "2026-12-01",
+    "asOf": "Dec 01 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-01)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
-    "publishedTotalHoldings": 765
+    "publishedTotalHoldings": 766
   },
   "history": {
     "pages": [
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 360,
-    "asOf": "Nov 30 2026",
+    "totalRows": 361,
+    "asOf": "Dec 01 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

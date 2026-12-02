@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV105332/38149W614/goldman-sachs-small-cap-equity-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV105332/38149W614/goldman-sachs-small-cap-equity-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Nov 30 2026",
+    "productPageAsOf": "Dec 01 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV105332/38149W614/goldman-sachs-small-cap-equity-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GSC",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-11-30)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-01)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$62.61",
-    "value": 62.61,
-    "asOfDate": "Nov 30 2026"
+    "display": "$62.80",
+    "value": 62.8,
+    "asOfDate": "Dec 01 2026"
   },
   "marketPrice": {
-    "display": "$62.65",
-    "value": 62.65,
-    "asOfDate": "Nov 30 2026",
+    "display": "$62.82",
+    "value": 62.82,
+    "asOfDate": "Dec 01 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "0.06%",
-    "value": 0.06,
-    "asOfDate": "Nov 30 2026",
+    "display": "0.03%",
+    "value": 0.03,
+    "asOfDate": "Dec 01 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$317.75 M",
-    "value": 317750000,
-    "asOfDate": "Nov 30 2026",
+    "display": "$318.69 M",
+    "value": 318690000,
+    "asOfDate": "Dec 01 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 95,
-    "bidAskMidpoint": 62.57,
+    "bidAskMidpoint": 62.81,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 48,
@@ -216,49 +216,49 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Nov 30 2026",
-    "asOf": "Nov 30 2026",
-    "top10Pct": 17.02,
+    "asOfDate": "Dec 01 2026",
+    "asOf": "Dec 01 2026",
+    "top10Pct": 16.84,
     "rows": [
       {
-        "name": "Life Time Group Holdings Inc",
-        "weight": 2
+        "name": "Glaukos Corp",
+        "weight": 1.95
       },
       {
-        "name": "Glaukos Corp",
+        "name": "Life Time Group Holdings Inc",
         "weight": 1.93
       },
       {
-        "name": "Skyward Specialty Insurance Group Inc",
-        "weight": 1.73
-      },
-      {
         "name": "Manhattan Associates Inc",
-        "weight": 1.73
+        "weight": 1.76
       },
       {
         "name": "Terex Corp",
-        "weight": 1.71
+        "weight": 1.73
+      },
+      {
+        "name": "Skyward Specialty Insurance Group Inc",
+        "weight": 1.69
       },
       {
         "name": "Alkermes PLC",
-        "weight": 1.65
+        "weight": 1.63
       },
       {
         "name": "Terreno Realty Corp",
-        "weight": 1.61
+        "weight": 1.6
       },
       {
         "name": "Valley National Bancorp",
-        "weight": 1.57
-      },
-      {
-        "name": "JFrog Ltd",
-        "weight": 1.56
+        "weight": 1.53
       },
       {
         "name": "Lindblad Expeditions Holdings Inc",
-        "weight": 1.53
+        "weight": 1.51
+      },
+      {
+        "name": "JFrog Ltd",
+        "weight": 1.51
       }
     ]
   },
@@ -268,9 +268,9 @@
     ],
     "pageSize": 250,
     "totalRows": 97,
-    "asOfDate": "2026-11-30",
-    "asOf": "Nov 30 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-11-30)",
+    "asOfDate": "2026-12-01",
+    "asOf": "Dec 01 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-01)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
     "publishedTotalHoldings": 95
   },

@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV102998/381430362/goldman-sachs-access-inflation-protected-usd-bond-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV102998/381430362/goldman-sachs-access-inflation-protected-usd-bond-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Nov 30 2026",
+    "productPageAsOf": "Dec 01 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV102998/381430362/goldman-sachs-access-inflation-protected-usd-bond-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GTIP",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-11-30)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-01)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$46.82",
-    "value": 46.82,
-    "asOfDate": "Nov 30 2026"
+    "display": "$46.17",
+    "value": 46.17,
+    "asOfDate": "Dec 01 2026"
   },
   "marketPrice": {
-    "display": "$46.80",
-    "value": 46.8,
-    "asOfDate": "Nov 30 2026",
+    "display": "$46.17",
+    "value": 46.17,
+    "asOfDate": "Dec 01 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "-0.05%",
-    "value": -0.05,
-    "asOfDate": "Nov 30 2026",
+    "display": "0.00%",
+    "value": 0,
+    "asOfDate": "Dec 01 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$290.28 M",
-    "value": 290280000,
-    "asOfDate": "Nov 30 2026",
+    "display": "$286.25 M",
+    "value": 286250000,
+    "asOfDate": "Dec 01 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 41,
-    "bidAskMidpoint": 46.8,
+    "bidAskMidpoint": 46.17,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 44,
@@ -86,8 +86,8 @@
       "mo1Text": "2.60%",
       "mo3": -0.04,
       "mo3Text": "-0.04%",
-      "qtd": 1.34,
-      "qtdText": "1.34%",
+      "qtd": -0.02,
+      "qtdText": "-0.02%",
       "ytd": 0.44,
       "ytdText": "0.44%",
       "yr1": 0.09,
@@ -456,53 +456,57 @@
       [
         "11/02/2026",
         "0.2238"
+      ],
+      [
+        "12/01/2026",
+        "0.3773"
       ]
     ]
   },
   "topHoldings": {
-    "asOfDate": "Nov 30 2026",
-    "asOf": "Nov 30 2026",
-    "top10Pct": 44.24,
+    "asOfDate": "Dec 01 2026",
+    "asOf": "Dec 01 2026",
+    "top10Pct": 44.62,
     "rows": [
       {
         "name": "US GOVT TIPS 1.875% 15 JUL 2034",
-        "weight": 5.75
+        "weight": 5.79
       },
       {
         "name": "US GOVT TIPS 0.625% 15 JUL 2032",
-        "weight": 5.02
+        "weight": 5.06
       },
       {
         "name": "US GOVT TIPS 1.875% 15 JUL 2035",
-        "weight": 4.73
+        "weight": 4.76
       },
       {
         "name": "US GOVT TIPS 1.875% 15 JAN 2036",
-        "weight": 4.57
+        "weight": 4.59
       },
       {
         "name": "US GOVT TIPS 2.375% 15 OCT 2028",
-        "weight": 4.44
+        "weight": 4.49
       },
       {
         "name": "US GOVT TIPS 1.375% 15 JUL 2033",
-        "weight": 4.23
+        "weight": 4.26
       },
       {
         "name": "US GOVT TIPS 0.125% 15 JAN 2030",
-        "weight": 4.21
+        "weight": 4.26
       },
       {
         "name": "US GOVT TIPS 0.25% 15 JUL 2029",
-        "weight": 4.02
+        "weight": 4.07
       },
       {
         "name": "US GOVT TIPS 1.75% 15 JAN 2034",
-        "weight": 3.66
+        "weight": 3.69
       },
       {
         "name": "US GOVT TIPS 0.125% 15 JUL 2031",
-        "weight": 3.61
+        "weight": 3.65
       }
     ]
   },
@@ -512,9 +516,9 @@
     ],
     "pageSize": 250,
     "totalRows": 43,
-    "asOfDate": "2026-11-30",
-    "asOf": "Nov 30 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-11-30)",
+    "asOfDate": "2026-12-01",
+    "asOf": "Dec 01 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-01)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
     "publishedTotalHoldings": 41
   },
@@ -525,8 +529,8 @@
       "history/003.json"
     ],
     "pageSize": 1000,
-    "totalRows": 2039,
-    "asOf": "Nov 30 2026",
+    "totalRows": 2040,
+    "asOf": "Dec 01 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

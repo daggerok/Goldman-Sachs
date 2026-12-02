@@ -1,0 +1,52 @@
+{
+  "ticker": "GPIX",
+  "page": 3,
+  "pageSize": 250,
+  "totalRows": 503,
+  "headers": [
+    "Name",
+    "Ticker",
+    "Identifier",
+    "Weight",
+    "Market Value",
+    "Shares Held",
+    "Asset Category",
+    "ISIN",
+    "SEDOL"
+  ],
+  "rows": [
+    {
+      "Name": "ZIMMER BIOMET",
+      "Ticker": "ZBH",
+      "Identifier": "US98956P1021",
+      "Weight": "0.03",
+      "Market Value": "2226784.21",
+      "Shares Held": "21133",
+      "Asset Category": "",
+      "ISIN": "US98956P1021",
+      "SEDOL": "2783815"
+    },
+    {
+      "Name": "ZOETIS INC.",
+      "Ticker": "ZTS",
+      "Identifier": "US98978V1035",
+      "Weight": "0.06",
+      "Market Value": "4245791.68",
+      "Shares Held": "53717",
+      "Asset Category": "",
+      "ISIN": "US98978V1035",
+      "SEDOL": "B95WG16"
+    },
+    {
+      "Name": "US DOLLAR",
+      "Ticker": "-",
+      "Identifier": "CSH_USD",
+      "Weight": "0.13",
+      "Market Value": "8639789.51",
+      "Shares Held": "0",
+      "Asset Category": "",
+      "ISIN": "CSH_USD",
+      "SEDOL": "CSH_USD"
+    }
+  ]
+}
