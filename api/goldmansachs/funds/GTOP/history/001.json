@@ -2,7 +2,7 @@
   "ticker": "GTOP",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 247,
+  "totalRows": 248,
   "headers": [
     "Date",
     "Close",
@@ -1491,6 +1491,12 @@
       "Close": "44.78200149536133",
       "Adj Close": "44.78",
       "Volume": "28600"
+    },
+    {
+      "Date": "Dec 02 2026",
+      "Close": "44.406898498535156",
+      "Adj Close": "44.41",
+      "Volume": "24493"
     }
   ]
 }

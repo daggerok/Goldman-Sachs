@@ -2,7 +2,7 @@
   "ticker": "GSSC",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2363,
+  "totalRows": 2364,
   "headers": [
     "Date",
     "Close",
@@ -2187,6 +2187,12 @@
       "Close": "85.94000244140625",
       "Adj Close": "85.94",
       "Volume": "18800"
+    },
+    {
+      "Date": "Dec 02 2026",
+      "Close": "86.41999816894531",
+      "Adj Close": "86.42",
+      "Volume": "29962"
     }
   ]
 }
