@@ -2,7 +2,7 @@
   "ticker": "GMUB",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 590,
+  "totalRows": 591,
   "headers": [
     "Date",
     "Close",
@@ -3548,7 +3548,13 @@
       "Date": "Dec 02 2026",
       "Close": "49.9900016784668",
       "Adj Close": "49.99",
-      "Volume": "344844"
+      "Volume": "344800"
+    },
+    {
+      "Date": "Dec 03 2026",
+      "Close": "50.01499938964844",
+      "Adj Close": "50.01",
+      "Volume": "43305"
     }
   ]
 }

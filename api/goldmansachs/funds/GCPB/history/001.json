@@ -2,7 +2,7 @@
   "ticker": "GCPB",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 81,
+  "totalRows": 82,
   "headers": [
     "Date",
     "Close",
@@ -492,9 +492,15 @@
     },
     {
       "Date": "Dec 02 2026",
-      "Close": "48.62689971923828",
+      "Close": "48.630001068115234",
       "Adj Close": "48.63",
-      "Volume": "1298"
+      "Volume": "1300"
+    },
+    {
+      "Date": "Dec 03 2026",
+      "Close": "48.63990020751953",
+      "Adj Close": "48.64",
+      "Volume": "1427"
     }
   ]
 }

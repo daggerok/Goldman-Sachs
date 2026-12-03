@@ -2,7 +2,7 @@
   "ticker": "GSEU",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2703,
+  "totalRows": 2704,
   "headers": [
     "Date",
     "Close",
@@ -4224,9 +4224,15 @@
     },
     {
       "Date": "Dec 02 2026",
-      "Close": "47.36859893798828",
+      "Close": "47.36899948120117",
       "Adj Close": "47.37",
-      "Volume": "5117"
+      "Volume": "5100"
+    },
+    {
+      "Date": "Dec 03 2026",
+      "Close": "47.21500015258789",
+      "Adj Close": "47.22",
+      "Volume": "2146"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "GSST",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1918,
+  "totalRows": 1919,
   "headers": [
     "Date",
     "Close",
@@ -5516,7 +5516,13 @@
       "Date": "Dec 02 2026",
       "Close": "50.2599983215332",
       "Adj Close": "50.26",
-      "Volume": "267896"
+      "Volume": "267900"
+    },
+    {
+      "Date": "Dec 03 2026",
+      "Close": "50.27000045776367",
+      "Adj Close": "50.27",
+      "Volume": "71339"
     }
   ]
 }

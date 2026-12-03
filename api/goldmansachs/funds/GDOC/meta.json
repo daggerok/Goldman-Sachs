@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV103944/38149W770/goldman-sachs-future-health-care-equity-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV103944/38149W770/goldman-sachs-future-health-care-equity-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 01 2026",
+    "productPageAsOf": "Dec 02 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV103944/38149W770/goldman-sachs-future-health-care-equity-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GDOC",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-01)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-02)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$38.86",
-    "value": 38.86,
-    "asOfDate": "Dec 01 2026"
+    "display": "$39.65",
+    "value": 39.65,
+    "asOfDate": "Dec 02 2026"
   },
   "marketPrice": {
-    "display": "$38.85",
-    "value": 38.85,
-    "asOfDate": "Dec 01 2026",
+    "display": "$39.65",
+    "value": 39.65,
+    "asOfDate": "Dec 02 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "-0.03%",
-    "value": -0.03,
-    "asOfDate": "Dec 01 2026",
+    "display": "0.00%",
+    "value": 0,
+    "asOfDate": "Dec 02 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$20.40 M",
-    "value": 20400000,
-    "asOfDate": "Dec 01 2026",
+    "display": "$20.82 M",
+    "value": 20820000,
+    "asOfDate": "Dec 02 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 41,
-    "bidAskMidpoint": 38.85,
+    "bidAskMidpoint": 39.66,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 24,
@@ -86,8 +86,8 @@
       "mo1Text": "5.36%",
       "mo3": 9.01,
       "mo3Text": "9.01%",
-      "qtd": 6.38,
-      "qtdText": "6.38%",
+      "qtd": 8.57,
+      "qtdText": "8.57%",
       "ytd": 9.71,
       "ytdText": "9.71%",
       "yr1": 13.79,
@@ -176,49 +176,49 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 01 2026",
-    "asOf": "Dec 01 2026",
-    "top10Pct": 52.7,
+    "asOfDate": "Dec 02 2026",
+    "asOf": "Dec 02 2026",
+    "top10Pct": 52.81,
     "rows": [
       {
         "name": "Eli Lilly & Co",
-        "weight": 13.94
+        "weight": 13.99
       },
       {
         "name": "Johnson & Johnson",
-        "weight": 5.92
-      },
-      {
-        "name": "Edwards Lifesciences Corp",
-        "weight": 4.72
+        "weight": 5.84
       },
       {
         "name": "Merck & Co Inc",
-        "weight": 4.71
+        "weight": 4.67
+      },
+      {
+        "name": "Edwards Lifesciences Corp",
+        "weight": 4.66
       },
       {
         "name": "UnitedHealth Group Inc",
-        "weight": 4.38
+        "weight": 4.4
       },
       {
         "name": "Dexcom Inc",
-        "weight": 4.07
+        "weight": 4
       },
       {
         "name": "Agilent Technologies Inc",
-        "weight": 3.95
+        "weight": 3.96
       },
       {
         "name": "Vertex Pharmaceuticals Inc",
-        "weight": 3.85
+        "weight": 3.92
       },
       {
         "name": "Thermo Fisher Scientific Inc",
-        "weight": 3.7
+        "weight": 3.76
       },
       {
         "name": "Guardant Health Inc",
-        "weight": 3.46
+        "weight": 3.61
       }
     ]
   },
@@ -228,9 +228,9 @@
     ],
     "pageSize": 250,
     "totalRows": 46,
-    "asOfDate": "2026-12-01",
-    "asOf": "Dec 01 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-01)",
+    "asOfDate": "2026-12-02",
+    "asOf": "Dec 02 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-02)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
     "publishedTotalHoldings": 41
   },
@@ -240,8 +240,8 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1268,
-    "asOf": "Dec 01 2026",
+    "totalRows": 1270,
+    "asOf": "Dec 03 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

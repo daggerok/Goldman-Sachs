@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV110567/38151N882/goldman-sachs-income-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV110567/38151N882/goldman-sachs-income-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 01 2026",
+    "productPageAsOf": "Dec 02 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV110567/38151N882/goldman-sachs-income-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GINC",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-01)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-02)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$48.21",
-    "value": 48.21,
-    "asOfDate": "Dec 01 2026"
+    "display": "$48.22",
+    "value": 48.22,
+    "asOfDate": "Dec 02 2026"
   },
   "marketPrice": {
-    "display": "$48.25",
-    "value": 48.25,
-    "asOfDate": "Dec 01 2026",
+    "display": "$48.28",
+    "value": 48.28,
+    "asOfDate": "Dec 02 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "0.07%",
-    "value": 0.07,
-    "asOfDate": "Dec 01 2026",
+    "display": "0.11%",
+    "value": 0.11,
+    "asOfDate": "Dec 02 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$238.37 M",
-    "value": 238370000,
-    "asOfDate": "Dec 01 2026",
+    "display": "$238.40 M",
+    "value": 238400000,
+    "asOfDate": "Dec 02 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
-    "publishedTotalHoldings": 503,
-    "bidAskMidpoint": 48.25,
+    "publishedTotalHoldings": 499,
+    "bidAskMidpoint": 48.28,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 21,
@@ -212,13 +212,13 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 01 2026",
-    "asOf": "Dec 01 2026",
+    "asOfDate": "Dec 02 2026",
+    "asOf": "Dec 02 2026",
     "top10Pct": 7.75,
     "rows": [
       {
         "name": "FREDDIE MAC STRIPS GA 2026-473 4.8% 25 SEP 2031",
-        "weight": 1.42
+        "weight": 1.41
       },
       {
         "name": "HSBC HOLDINGS PLC 6.75% 18 NOV 2049-32",
@@ -237,11 +237,11 @@
         "weight": 0.71
       },
       {
-        "name": "5.5% 06 MAY 2036 144A",
+        "name": "TIH INSURANCE HOLDINGS, 7.125% 01 JUN 2031-27 144A",
         "weight": 0.68
       },
       {
-        "name": "TIH INSURANCE HOLDINGS, 7.125% 01 JUN 2031-27 144A",
+        "name": "5.5% 06 MAY 2036 144A",
         "weight": 0.68
       },
       {
@@ -250,7 +250,7 @@
       },
       {
         "name": "DIRECTV FINANCING, LLC 9.25% 01 JUN 2032-28 144A",
-        "weight": 0.62
+        "weight": 0.63
       },
       {
         "name": "BANK OF AMERICA CORPORATION 2.496% 13 FEB 2031-30",
@@ -265,20 +265,20 @@
       "holdings/003.json"
     ],
     "pageSize": 250,
-    "totalRows": 518,
-    "asOfDate": "2026-12-01",
-    "asOf": "Dec 01 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-01)",
+    "totalRows": 514,
+    "asOfDate": "2026-12-02",
+    "asOf": "Dec 02 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-02)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
-    "publishedTotalHoldings": 503
+    "publishedTotalHoldings": 499
   },
   "history": {
     "pages": [
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 81,
-    "asOf": "Dec 02 2026",
+    "totalRows": 82,
+    "asOf": "Dec 03 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

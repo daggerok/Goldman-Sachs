@@ -2,7 +2,7 @@
   "ticker": "GSLC",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2817,
+  "totalRows": 2818,
   "headers": [
     "Date",
     "Close",
@@ -4910,7 +4910,13 @@
       "Date": "Dec 02 2026",
       "Close": "141.6199951171875",
       "Adj Close": "141.62",
-      "Volume": "149639"
+      "Volume": "149600"
+    },
+    {
+      "Date": "Dec 03 2026",
+      "Close": "141.57000732421875",
+      "Adj Close": "141.57",
+      "Volume": "50847"
     }
   ]
 }

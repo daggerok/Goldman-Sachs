@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV103404/38149W101/goldman-sachs-access-u-s-aggregate-bond-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV103404/38149W101/goldman-sachs-access-u-s-aggregate-bond-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 01 2026",
+    "productPageAsOf": "Dec 02 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV103404/38149W101/goldman-sachs-access-u-s-aggregate-bond-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GCOR",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-01)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-02)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$39.44",
-    "value": 39.44,
-    "asOfDate": "Dec 01 2026"
+    "display": "$39.41",
+    "value": 39.41,
+    "asOfDate": "Dec 02 2026"
   },
   "marketPrice": {
-    "display": "$39.42",
-    "value": 39.42,
-    "asOfDate": "Dec 01 2026",
+    "display": "$39.40",
+    "value": 39.4,
+    "asOfDate": "Dec 02 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "-0.05%",
-    "value": -0.05,
-    "asOfDate": "Dec 01 2026",
+    "display": "-0.03%",
+    "value": -0.03,
+    "asOfDate": "Dec 02 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$581.72 M",
-    "value": 581720000,
-    "asOfDate": "Dec 01 2026",
+    "display": "$581.32 M",
+    "value": 581320000,
+    "asOfDate": "Dec 02 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 1496,
-    "bidAskMidpoint": 39.44,
+    "bidAskMidpoint": 39.41,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 49,
@@ -86,8 +86,8 @@
       "mo1Text": "2.47%",
       "mo3": 0.09,
       "mo3Text": "0.09%",
-      "qtd": 0.92,
-      "qtdText": "0.92%",
+      "qtd": 0.9,
+      "qtdText": "0.90%",
       "ytd": -0.6,
       "ytdText": "-0.60%",
       "yr1": -0.26,
@@ -456,49 +456,49 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 01 2026",
-    "asOf": "Dec 01 2026",
-    "top10Pct": 15.13,
+    "asOfDate": "Dec 02 2026",
+    "asOf": "Dec 02 2026",
+    "top10Pct": 15.09,
     "rows": [
       {
         "name": "US GOVT 0.75% 31 JAN 2028",
-        "weight": 3.22
+        "weight": 2.78
       },
       {
         "name": "US GOVT 3.75% 15 APR 2028",
-        "weight": 2.1
+        "weight": 2.17
       },
       {
         "name": "FNCL 5.50 12/26 TBA",
-        "weight": 2
+        "weight": 2.07
       },
       {
         "name": "FNCL 5.00 12/26 TBA",
-        "weight": 1.62
+        "weight": 1.67
       },
       {
         "name": "US GOVT 4.875% 15 OCT 2029",
-        "weight": 1.22
+        "weight": 1.26
       },
       {
         "name": "FNCL SD7543",
-        "weight": 1.18
+        "weight": 1.22
       },
       {
         "name": "FNCL SD2903",
-        "weight": 0.98
+        "weight": 1.02
       },
       {
         "name": "G2SF 5.00 12/26 TBA",
-        "weight": 0.97
+        "weight": 1
       },
       {
         "name": "US GOVT 3.75% 31 DEC 2028",
-        "weight": 0.94
+        "weight": 0.97
       },
       {
         "name": "US GOVT 4% 31 OCT 2029",
-        "weight": 0.9
+        "weight": 0.93
       }
     ]
   },
@@ -514,9 +514,9 @@
     ],
     "pageSize": 250,
     "totalRows": 1504,
-    "asOfDate": "2026-12-01",
-    "asOf": "Dec 01 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-01)",
+    "asOfDate": "2026-12-02",
+    "asOf": "Dec 02 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-02)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
     "publishedTotalHoldings": 1496
   },
@@ -526,8 +526,8 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1560,
-    "asOf": "Dec 02 2026",
+    "totalRows": 1561,
+    "asOf": "Dec 03 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

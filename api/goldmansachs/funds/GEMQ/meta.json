@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV110439/38149W390/goldman-sachs-data-enhanced-emerging-markets-equity-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV110439/38149W390/goldman-sachs-data-enhanced-emerging-markets-equity-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 01 2026",
+    "productPageAsOf": "Dec 02 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV110439/38149W390/goldman-sachs-data-enhanced-emerging-markets-equity-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GEMQ",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-01)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-02)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "not available",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$21.64",
-    "value": 21.64,
-    "asOfDate": "Dec 01 2026"
+    "display": "$21.61",
+    "value": 21.61,
+    "asOfDate": "Dec 02 2026"
   },
   "marketPrice": {
-    "display": "$21.86",
-    "value": 21.86,
-    "asOfDate": "Dec 01 2026",
+    "display": "$21.68",
+    "value": 21.68,
+    "asOfDate": "Dec 02 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "0.99%",
-    "value": 0.99,
-    "asOfDate": "Dec 01 2026",
+    "display": "0.33%",
+    "value": 0.33,
+    "asOfDate": "Dec 02 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$8.66 M",
-    "value": 8660000,
-    "asOfDate": "Dec 01 2026",
+    "display": "$8.64 M",
+    "value": 8640000,
+    "asOfDate": "Dec 02 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 229,
-    "bidAskMidpoint": 21.87,
+    "bidAskMidpoint": 21.68,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 8,
@@ -163,33 +163,33 @@
     "rows": []
   },
   "topHoldings": {
-    "asOfDate": "Dec 01 2026",
-    "asOf": "Dec 01 2026",
-    "top10Pct": 38.71,
+    "asOfDate": "Dec 02 2026",
+    "asOf": "Dec 02 2026",
+    "top10Pct": 39,
     "rows": [
       {
         "name": "Taiwan Semiconductor Manufacturing Co Ltd",
-        "weight": 16.16
+        "weight": 16.37
       },
       {
         "name": "Samsung Electronics Co Ltd",
-        "weight": 7.44
+        "weight": 7.54
       },
       {
         "name": "SK hynix Inc",
-        "weight": 5
+        "weight": 5.13
       },
       {
         "name": "Tencent Holdings Ltd",
-        "weight": 2.53
+        "weight": 2.5
       },
       {
         "name": "Alibaba Group Holding Ltd",
-        "weight": 1.66
+        "weight": 1.65
       },
       {
         "name": "MediaTek Inc",
-        "weight": 1.61
+        "weight": 1.51
       },
       {
         "name": "Industrial & Commercial Bank of China Ltd",
@@ -197,11 +197,11 @@
       },
       {
         "name": "Bank of China Ltd",
-        "weight": 1.07
+        "weight": 1.04
       },
       {
         "name": "Saudi National Bank",
-        "weight": 0.98
+        "weight": 1
       },
       {
         "name": "Saudi Arabian Oil Co",
@@ -215,9 +215,9 @@
     ],
     "pageSize": 250,
     "totalRows": 239,
-    "asOfDate": "2026-12-01",
-    "asOf": "Dec 01 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-01)",
+    "asOfDate": "2026-12-02",
+    "asOf": "Dec 02 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-02)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
     "publishedTotalHoldings": 229
   },
