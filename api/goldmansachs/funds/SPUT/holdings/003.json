@@ -1,0 +1,60 @@
+{
+  "ticker": "SPUT",
+  "page": 3,
+  "pageSize": 250,
+  "totalRows": 503,
+  "headers": [
+    "Name",
+    "Ticker",
+    "Identifier",
+    "Weight",
+    "Market Value",
+    "Shares Held",
+    "Asset Category",
+    "Coupon",
+    "Maturity",
+    "ISIN",
+    "SEDOL"
+  ],
+  "rows": [
+    {
+      "Name": "Lennar Corp",
+      "Ticker": "LEN/B",
+      "Identifier": "526057302",
+      "Weight": "0",
+      "Market Value": "77.23",
+      "Shares Held": "1",
+      "Asset Category": "",
+      "Coupon": "",
+      "Maturity": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "TPG Inc",
+      "Ticker": "-",
+      "Identifier": "BBG01Y2F01K3",
+      "Weight": "0",
+      "Market Value": "0.25",
+      "Shares Held": "25",
+      "Asset Category": "",
+      "Coupon": "",
+      "Maturity": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "XSP US 12/03/26 P730",
+      "Ticker": "-",
+      "Identifier": "XSP 261203P00730000",
+      "Weight": "-0.05",
+      "Market Value": "-7700",
+      "Shares Held": "-220",
+      "Asset Category": "",
+      "Coupon": "",
+      "Maturity": "",
+      "ISIN": "",
+      "SEDOL": ""
+    }
+  ]
+}

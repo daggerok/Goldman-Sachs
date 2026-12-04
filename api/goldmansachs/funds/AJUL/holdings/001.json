@@ -1,0 +1,96 @@
+{
+  "ticker": "AJUL",
+  "page": 1,
+  "pageSize": 250,
+  "totalRows": 7,
+  "headers": [
+    "Name",
+    "Ticker",
+    "Identifier",
+    "Weight",
+    "Market Value",
+    "Shares Held",
+    "Asset Category",
+    "ISIN",
+    "SEDOL"
+  ],
+  "rows": [
+    {
+      "Name": "Vanguard S&P 500 ETF",
+      "Ticker": "VOO",
+      "Identifier": "922908363",
+      "Weight": "96.05",
+      "Market Value": "95377201.44",
+      "Shares Held": "140432",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "VOO 06/30/2028 686.81 P",
+      "Ticker": "-",
+      "Identifier": "2VOO 280630P00686810",
+      "Weight": "6.85",
+      "Market Value": "6806472.58",
+      "Shares Held": "1462",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "U.S. Bank Money Market Deposit Account",
+      "Ticker": "-",
+      "Identifier": "8AMMF0JA0",
+      "Weight": "0.51",
+      "Market Value": "509163.73",
+      "Shares Held": "509163.73",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "VOO 06/30/2028 741.75 C",
+      "Ticker": "-",
+      "Identifier": "2VOO 280630C00741750",
+      "Weight": "0.3",
+      "Market Value": "295018.16",
+      "Shares Held": "58",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "Cash & Other",
+      "Ticker": "-",
+      "Identifier": "Cash&Other",
+      "Weight": "-0.04",
+      "Market Value": "-40037.25",
+      "Shares Held": "-40037.25",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "VOO 06/30/2028 741.75 P",
+      "Ticker": "-",
+      "Identifier": "2VOO 280630P00741750",
+      "Weight": "-0.39",
+      "Market Value": "-386906.98",
+      "Shares Held": "-58",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "VOO 06/30/2028 812.7 C",
+      "Ticker": "-",
+      "Identifier": "2VOO 280630C00812700",
+      "Weight": "-3.33",
+      "Market Value": "-3303549.82",
+      "Shares Held": "-1462",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    }
+  ]
+}

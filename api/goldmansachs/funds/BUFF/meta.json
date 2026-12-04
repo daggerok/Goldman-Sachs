@@ -1,0 +1,300 @@
+{
+  "ticker": "BUFF",
+  "name": "Innovator Laddered Allocation Power Buffer ETF",
+  "category": "Equity",
+  "categoryPath": "Equity",
+  "source": {
+    "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV110154/45783Y814/innovator-laddered-allocation-power-buffer-etf",
+    "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV110154/45783Y814/innovator-laddered-allocation-power-buffer-etf",
+    "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
+    "productPageAsOf": "Dec 02 2026",
+    "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV110154/45783Y814/innovator-laddered-allocation-power-buffer-etf",
+    "distributionsDownload": null,
+    "navHistoryDownload": null,
+    "pricesDownload": null,
+    "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/BUFF",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-03)",
+    "historySource": "Yahoo Finance public chart API (adjusted close)",
+    "distributionsSource": "official fund-page Distributions table (distribution per share)",
+    "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
+  },
+  "identifiers": {
+    "cusip": "45783Y814",
+    "isin": "US45783Y8140",
+    "isinBasis": "derived from the published CUSIP (US prefix + check digit)",
+    "indexTicker": null,
+    "exchange": "Cboe BZX",
+    "morningstarCategory": null,
+    "navTicker": null,
+    "iopvTicker": null
+  },
+  "expenseRatio": {
+    "display": "—",
+    "value": null,
+    "gross": null,
+    "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
+  },
+  "nav": {
+    "display": "$53.22",
+    "value": 53.22,
+    "asOfDate": "Dec 02 2026"
+  },
+  "marketPrice": {
+    "display": "$53.21",
+    "value": 53.21,
+    "asOfDate": "Dec 02 2026",
+    "source": "Yahoo Finance last regular-session price"
+  },
+  "premiumDiscount": {
+    "display": "0.11%",
+    "value": 0.11,
+    "asOfDate": "Dec 02 2026",
+    "source": "official fund page Pricing Table"
+  },
+  "aum": {
+    "display": "$1.16 B",
+    "value": 1160260000,
+    "asOfDate": "Dec 02 2026",
+    "source": "official fund page Total Fund Assets (Daily)"
+  },
+  "fundFacts": {
+    "sharesOutstanding": null,
+    "portfolioTurnover": null,
+    "publishedTotalHoldings": 13,
+    "bidAskMidpoint": null,
+    "lbmaGoldPrice": null,
+    "lbmaGoldPriceAsOf": null,
+    "premiumDays": 63,
+    "atNavDays": 1,
+    "discountDays": 0
+  },
+  "yields": {
+    "dividendYield": 0.5,
+    "dividendYieldText": "0.50%",
+    "dividendYieldBasis": "indicated",
+    "dividendYieldKind": "indicated (latest distribution x inferred payments per year / NAV)",
+    "distributionRate": null,
+    "secYield": null,
+    "secYieldText": "—",
+    "secYieldKind": "not published on the official fund page for this fund"
+  },
+  "returns": {
+    "derivedFrom": "official Goldman Sachs fund-page NAV returns (month-end table; performanceAsOf is its date); periods the page does not publish stay null and are never estimated from market prices",
+    "monthEnd": {
+      "asOfDate": "Oct 31 2026",
+      "mo1": -0.11,
+      "mo1Text": "-0.11%",
+      "mo3": 1.58,
+      "mo3Text": "1.58%",
+      "qtd": -1.22,
+      "qtdText": "-1.22%",
+      "ytd": 7.8,
+      "ytdText": "7.80%",
+      "yr1": 9.31,
+      "yr1Text": "9.31%",
+      "yr3": 13.34,
+      "yr3Text": "13.34%",
+      "yr5": 8.62,
+      "yr5Text": "8.62%",
+      "yr10": null,
+      "yr10Text": "—",
+      "sinceInception": 8.58,
+      "sinceInceptionText": "8.58%"
+    },
+    "quarterEnd": {
+      "asOfDate": "Sep 30 2026",
+      "ytd": null,
+      "yr1": 10.2,
+      "yr3": null,
+      "yr5": 9.07,
+      "yr10": null,
+      "sinceInception": 8.67
+    }
+  },
+  "officialMarketPriceReturns": {
+    "monthEnd": {
+      "asOfDate": "Oct 31 2026",
+      "mo1": -0.09,
+      "mo1Text": "-0.09%",
+      "mo3": 1.6,
+      "mo3Text": "1.60%",
+      "ytd": 7.96,
+      "ytdText": "7.96%",
+      "yr1": 9.48,
+      "yr1Text": "9.48%",
+      "yr3": 13.34,
+      "yr3Text": "13.34%",
+      "yr5": 8.62,
+      "yr5Text": "8.62%",
+      "yr10": null,
+      "yr10Text": "—",
+      "sinceInception": 8.61,
+      "sinceInceptionText": "8.61%"
+    },
+    "quarterEnd": {
+      "asOfDate": "Sep 30 2026",
+      "mo1": null,
+      "mo1Text": "—",
+      "mo3": null,
+      "mo3Text": "—",
+      "ytd": null,
+      "ytdText": "—",
+      "yr1": 10.28,
+      "yr1Text": "10.28%",
+      "yr3": null,
+      "yr3Text": "—",
+      "yr5": 9.08,
+      "yr5Text": "9.08%",
+      "yr10": null,
+      "yr10Text": "—",
+      "sinceInception": 8.69,
+      "sinceInceptionText": "8.69%"
+    }
+  },
+  "distributions": {
+    "frequency": "Quarterly",
+    "frequencyCode": "04 - Quarterly",
+    "paymentsPerYear": 4,
+    "source": "official fund-page Distributions table (distribution per share)",
+    "headers": [
+      "Ex-Date",
+      "Amount"
+    ],
+    "rows": [
+      [
+        "12/22/2016",
+        "0.0526"
+      ],
+      [
+        "03/24/2017",
+        "0.0903"
+      ],
+      [
+        "06/26/2017",
+        "0.1433"
+      ],
+      [
+        "09/25/2017",
+        "0.136"
+      ],
+      [
+        "12/22/2017",
+        "0.133"
+      ],
+      [
+        "03/27/2018",
+        "0.0716"
+      ],
+      [
+        "06/26/2018",
+        "0.1396"
+      ],
+      [
+        "09/25/2018",
+        "0.1292"
+      ],
+      [
+        "12/21/2018",
+        "0.1762"
+      ],
+      [
+        "03/28/2019",
+        "0.1647"
+      ],
+      [
+        "06/27/2019",
+        "0.175"
+      ],
+      [
+        "09/29/2019",
+        "0.1787"
+      ],
+      [
+        "12/30/2019",
+        "0.1297"
+      ],
+      [
+        "03/30/2020",
+        "0.3386"
+      ],
+      [
+        "06/29/2020",
+        "0.1861"
+      ],
+      [
+        "07/15/2020",
+        "0.0667"
+      ]
+    ]
+  },
+  "topHoldings": {
+    "asOfDate": "Dec 03 2026",
+    "asOf": "Dec 03 2026",
+    "top10Pct": 83.38,
+    "rows": [
+      {
+        "name": "Innovator U.S. Equity Power Buffer ETF - April",
+        "weight": 8.45
+      },
+      {
+        "name": "Innovator U.S. Equity Power Buffer ETF - January",
+        "weight": 8.36
+      },
+      {
+        "name": "Innovator U.S. Equity Power Buffer ETF - March",
+        "weight": 8.36
+      },
+      {
+        "name": "Innovator U.S. Equity Power Buffer ETF - February",
+        "weight": 8.34
+      },
+      {
+        "name": "Innovator U.S. Equity Power Buffer ETF - May",
+        "weight": 8.32
+      },
+      {
+        "name": "Innovator U.S. Equity Power Buffer ETF - August",
+        "weight": 8.32
+      },
+      {
+        "name": "Innovator U.S. Equity Power Buffer ETF - October",
+        "weight": 8.31
+      },
+      {
+        "name": "Innovator U.S. Equity Power Buffer ETF - September",
+        "weight": 8.31
+      },
+      {
+        "name": "Innovator U.S. Equity Power Buffer ETF - November",
+        "weight": 8.31
+      },
+      {
+        "name": "Innovator U.S. Equity Power Buffer ETF - July",
+        "weight": 8.3
+      }
+    ]
+  },
+  "holdings": {
+    "pages": [
+      "holdings/001.json"
+    ],
+    "pageSize": 250,
+    "totalRows": 14,
+    "asOfDate": "2026-12-03",
+    "asOf": "Dec 03 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-03)",
+    "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
+    "publishedTotalHoldings": 13
+  },
+  "history": {
+    "pages": [
+      "history/001.json",
+      "history/002.json",
+      "history/003.json"
+    ],
+    "pageSize": 1000,
+    "totalRows": 2542,
+    "asOf": "Dec 02 2026",
+    "source": "Yahoo Finance public chart API (adjusted close)"
+  }
+}

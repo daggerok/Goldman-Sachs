@@ -1,0 +1,85 @@
+{
+  "ticker": "IJUL",
+  "page": 1,
+  "pageSize": 250,
+  "totalRows": 6,
+  "headers": [
+    "Name",
+    "Ticker",
+    "Identifier",
+    "Weight",
+    "Market Value",
+    "Shares Held",
+    "Asset Category",
+    "ISIN",
+    "SEDOL"
+  ],
+  "rows": [
+    {
+      "Name": "EFA 06/30/2027 1.04 C",
+      "Ticker": "-",
+      "Identifier": "4EFA 270630C00001040",
+      "Weight": "94.06",
+      "Market Value": "247103545.12",
+      "Shares Held": "25016",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "EFA 06/30/2027 103.88 P",
+      "Ticker": "-",
+      "Identifier": "4EFA 270630P00103880",
+      "Weight": "5.03",
+      "Market Value": "13201443.52",
+      "Shares Held": "25016",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "U.S. Bank Money Market Deposit Account",
+      "Ticker": "-",
+      "Identifier": "8AMMF0JA0",
+      "Weight": "2.28",
+      "Market Value": "5990190.91",
+      "Shares Held": "5990190.91",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "EFA 06/30/2027 121.41 C",
+      "Ticker": "-",
+      "Identifier": "4EFA 270630C00121410",
+      "Weight": "-0.25",
+      "Market Value": "-663674.48",
+      "Shares Held": "-25016",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "EFA 06/30/2027 88.3 P",
+      "Ticker": "-",
+      "Identifier": "4EFA 270630P00088300",
+      "Weight": "-1.11",
+      "Market Value": "-2918116.4",
+      "Shares Held": "-25016",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "Cash & Other",
+      "Ticker": "-",
+      "Identifier": "Cash&Other",
+      "Weight": "-2.13",
+      "Market Value": "-5489411.63",
+      "Shares Held": "-5489411.63",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    }
+  ]
+}

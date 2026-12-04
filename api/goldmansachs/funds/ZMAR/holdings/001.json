@@ -1,0 +1,96 @@
+{
+  "ticker": "ZMAR",
+  "page": 1,
+  "pageSize": 250,
+  "totalRows": 7,
+  "headers": [
+    "Name",
+    "Ticker",
+    "Identifier",
+    "Weight",
+    "Market Value",
+    "Shares Held",
+    "Asset Category",
+    "ISIN",
+    "SEDOL"
+  ],
+  "rows": [
+    {
+      "Name": "Vanguard S&P 500 ETF",
+      "Ticker": "VOO",
+      "Identifier": "922908363",
+      "Weight": "101.98",
+      "Market Value": "114276465.03",
+      "Shares Held": "168259",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "VOO 02/26/2027 631.04 P",
+      "Ticker": "-",
+      "Identifier": "2VOO 270226P00631040",
+      "Weight": "1.17",
+      "Market Value": "1316469.04",
+      "Shares Held": "1718",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "U.S. Bank Money Market Deposit Account",
+      "Ticker": "-",
+      "Identifier": "8AMMF0JA0",
+      "Weight": "0.99",
+      "Market Value": "1111104.51",
+      "Shares Held": "1111104.51",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "VOO 02/26/2027 656.28 C",
+      "Ticker": "-",
+      "Identifier": "2VOO 270226C00656280",
+      "Weight": "0.13",
+      "Market Value": "145280.16",
+      "Shares Held": "36",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "Cash & Other",
+      "Ticker": "-",
+      "Identifier": "Cash&Other",
+      "Weight": "0.11",
+      "Market Value": "125094.82",
+      "Shares Held": "125094.82",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "VOO 02/26/2027 656.28 P",
+      "Ticker": "-",
+      "Identifier": "2VOO 270226P00656280",
+      "Weight": "-0.04",
+      "Market Value": "-42204.6",
+      "Shares Held": "-36",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "VOO 02/26/2027 673.51 C",
+      "Ticker": "-",
+      "Identifier": "2VOO 270226C00673510",
+      "Weight": "-4.24",
+      "Market Value": "-4750149.74",
+      "Shares Held": "-1718",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    }
+  ]
+}

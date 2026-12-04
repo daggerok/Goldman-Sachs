@@ -1,0 +1,85 @@
+{
+  "ticker": "JANJ",
+  "page": 1,
+  "pageSize": 250,
+  "totalRows": 6,
+  "headers": [
+    "Name",
+    "Ticker",
+    "Identifier",
+    "Weight",
+    "Market Value",
+    "Shares Held",
+    "Asset Category",
+    "ISIN",
+    "SEDOL"
+  ],
+  "rows": [
+    {
+      "Name": "United States Treasury Bill 12/24/2026",
+      "Ticker": "912797TC1",
+      "Identifier": "912797TC1",
+      "Weight": "99.99",
+      "Market Value": "13711830.15",
+      "Shares Held": "13744700",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "SPX 12/31/2026 4747.81 P",
+      "Ticker": "-",
+      "Identifier": "2SPX 261231P04747810",
+      "Weight": "0.49",
+      "Market Value": "66854.2",
+      "Shares Held": "595",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "U.S. Bank Money Market Deposit Account",
+      "Ticker": "-",
+      "Identifier": "8AMMF0JA0",
+      "Weight": "0.07",
+      "Market Value": "9604.93",
+      "Shares Held": "9604.93",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "XSP 12/31/2026 481.66 P",
+      "Ticker": "-",
+      "Identifier": "2XSP 261231P00481660",
+      "Weight": "-0.02",
+      "Market Value": "-2465.1",
+      "Shares Held": "-198",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "Cash & Other",
+      "Ticker": "-",
+      "Identifier": "Cash&Other",
+      "Weight": "-0.07",
+      "Market Value": "-9943.51",
+      "Shares Held": "-9943.51",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "SPX 12/31/2026 4816.62 P",
+      "Ticker": "-",
+      "Identifier": "2SPX 261231P04816620",
+      "Weight": "-0.53",
+      "Market Value": "-73036.25",
+      "Shares Held": "-595",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    }
+  ]
+}

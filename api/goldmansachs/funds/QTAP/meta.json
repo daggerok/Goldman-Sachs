@@ -1,0 +1,187 @@
+{
+  "ticker": "QTAP",
+  "name": "Innovator Growth Accelerated Plus ETF - April",
+  "category": "Equity",
+  "categoryPath": "Equity",
+  "source": {
+    "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV110292/45783Y509/innovator-growth-accelerated-plus-etf-april",
+    "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV110292/45783Y509/innovator-growth-accelerated-plus-etf-april",
+    "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
+    "productPageAsOf": "Dec 02 2026",
+    "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV110292/45783Y509/innovator-growth-accelerated-plus-etf-april",
+    "distributionsDownload": null,
+    "navHistoryDownload": null,
+    "pricesDownload": null,
+    "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/QTAP",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-03)",
+    "historySource": "Yahoo Finance public chart API (adjusted close)",
+    "distributionsSource": "not available",
+    "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
+  },
+  "identifiers": {
+    "cusip": "45783Y509",
+    "isin": "US45783Y5096",
+    "isinBasis": "derived from the published CUSIP (US prefix + check digit)",
+    "indexTicker": null,
+    "exchange": "Cboe BZX",
+    "morningstarCategory": null,
+    "navTicker": null,
+    "iopvTicker": null
+  },
+  "expenseRatio": {
+    "display": "0.79%",
+    "value": 0.79,
+    "gross": null,
+    "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
+  },
+  "nav": {
+    "display": "$52.35",
+    "value": 52.35,
+    "asOfDate": "Dec 02 2026"
+  },
+  "marketPrice": {
+    "display": "$52.47",
+    "value": 52.4685,
+    "asOfDate": "Dec 02 2026",
+    "source": "Yahoo Finance last regular-session price"
+  },
+  "premiumDiscount": {
+    "display": "-0.03%",
+    "value": -0.03,
+    "asOfDate": "Dec 02 2026",
+    "source": "official fund page Pricing Table"
+  },
+  "aum": {
+    "display": "$20.94 M",
+    "value": 20940000,
+    "asOfDate": "Dec 02 2026",
+    "source": "official fund page Total Fund Assets (Daily)"
+  },
+  "fundFacts": {
+    "sharesOutstanding": null,
+    "portfolioTurnover": null,
+    "publishedTotalHoldings": null,
+    "bidAskMidpoint": null,
+    "lbmaGoldPrice": null,
+    "lbmaGoldPriceAsOf": null,
+    "premiumDays": 33,
+    "atNavDays": 7,
+    "discountDays": 24
+  },
+  "yields": {
+    "dividendYield": null,
+    "dividendYieldText": "—",
+    "dividendYieldBasis": null,
+    "dividendYieldKind": "indicated (latest distribution x inferred payments per year / NAV)",
+    "distributionRate": null,
+    "secYield": null,
+    "secYieldText": "—",
+    "secYieldKind": "not published on the official fund page for this fund"
+  },
+  "returns": {
+    "derivedFrom": "official Goldman Sachs fund-page NAV returns (month-end table; performanceAsOf is its date); periods the page does not publish stay null and are never estimated from market prices",
+    "monthEnd": {
+      "asOfDate": "Oct 31 2026",
+      "mo1": -1.28,
+      "mo1Text": "-1.28%",
+      "mo3": 3,
+      "mo3Text": "3.00%",
+      "qtd": -1.58,
+      "qtdText": "-1.58%",
+      "ytd": 17,
+      "ytdText": "17.00%",
+      "yr1": 18.9,
+      "yr1Text": "18.90%",
+      "yr3": 20.74,
+      "yr3Text": "20.74%",
+      "yr5": 12.18,
+      "yr5Text": "12.18%",
+      "yr10": null,
+      "yr10Text": "—",
+      "sinceInception": 13.76,
+      "sinceInceptionText": "13.76%"
+    },
+    "quarterEnd": {
+      "asOfDate": "Sep 30 2026",
+      "ytd": null,
+      "yr1": 21.55,
+      "yr3": null,
+      "yr5": 13.41,
+      "yr10": null,
+      "sinceInception": 14.26
+    }
+  },
+  "officialMarketPriceReturns": {
+    "monthEnd": {
+      "asOfDate": "Oct 31 2026",
+      "mo1": -1.22,
+      "mo1Text": "-1.22%",
+      "mo3": 3.2,
+      "mo3Text": "3.20%",
+      "ytd": 17.21,
+      "ytdText": "17.21%",
+      "yr1": 19,
+      "yr1Text": "19.00%",
+      "yr3": 20.87,
+      "yr3Text": "20.87%",
+      "yr5": 12.15,
+      "yr5Text": "12.15%",
+      "yr10": null,
+      "yr10Text": "—",
+      "sinceInception": 13.78,
+      "sinceInceptionText": "13.78%"
+    },
+    "quarterEnd": {
+      "asOfDate": "Sep 30 2026",
+      "mo1": null,
+      "mo1Text": "—",
+      "mo3": null,
+      "mo3Text": "—",
+      "ytd": null,
+      "ytdText": "—",
+      "yr1": 21.57,
+      "yr1Text": "21.57%",
+      "yr3": null,
+      "yr3Text": "—",
+      "yr5": 13.43,
+      "yr5Text": "13.43%",
+      "yr10": null,
+      "yr10Text": "—",
+      "sinceInception": 14.26,
+      "sinceInceptionText": "14.26%"
+    }
+  },
+  "distributions": {
+    "frequency": "—",
+    "frequencyCode": "00 - None",
+    "paymentsPerYear": null,
+    "source": "not available",
+    "headers": [
+      "Ex-Date",
+      "Amount"
+    ],
+    "rows": []
+  },
+  "topHoldings": null,
+  "holdings": {
+    "pages": [
+      "holdings/001.json"
+    ],
+    "pageSize": 250,
+    "totalRows": 5,
+    "asOfDate": "2026-12-03",
+    "asOf": "Dec 03 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-03)",
+    "marketValueBasis": "Goldman Sachs fund data API market value (USD)"
+  },
+  "history": {
+    "pages": [
+      "history/001.json",
+      "history/002.json"
+    ],
+    "pageSize": 1000,
+    "totalRows": 1425,
+    "asOf": "Dec 02 2026",
+    "source": "Yahoo Finance public chart API (adjusted close)"
+  }
+}

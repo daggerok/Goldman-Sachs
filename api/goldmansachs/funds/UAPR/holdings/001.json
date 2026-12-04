@@ -1,0 +1,107 @@
+{
+  "ticker": "UAPR",
+  "page": 1,
+  "pageSize": 250,
+  "totalRows": 8,
+  "headers": [
+    "Name",
+    "Ticker",
+    "Identifier",
+    "Weight",
+    "Market Value",
+    "Shares Held",
+    "Asset Category",
+    "ISIN",
+    "SEDOL"
+  ],
+  "rows": [
+    {
+      "Name": "Vanguard S&P 500 ETF",
+      "Ticker": "VOO",
+      "Identifier": "922908363",
+      "Weight": "103.76",
+      "Market Value": "163439543.82",
+      "Shares Held": "240646",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "VOO 03/31/2027 567.67 P",
+      "Ticker": "-",
+      "Identifier": "2VOO 270331P00567670",
+      "Weight": "0.77",
+      "Market Value": "1209532.92",
+      "Shares Held": "2459",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "Cash & Other",
+      "Ticker": "-",
+      "Identifier": "Cash&Other",
+      "Weight": "0.48",
+      "Market Value": "764367.88",
+      "Shares Held": "764367.88",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "U.S. Bank Money Market Deposit Account",
+      "Ticker": "-",
+      "Identifier": "8AMMF0JA0",
+      "Weight": "0.26",
+      "Market Value": "404938.47",
+      "Shares Held": "404938.47",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "VOO 03/31/2027 621.44 C",
+      "Ticker": "-",
+      "Identifier": "2VOO 270331C00621440",
+      "Weight": "0.25",
+      "Market Value": "388559.43",
+      "Shares Held": "53",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "VOO 03/31/2027 621.44 P",
+      "Ticker": "-",
+      "Identifier": "2VOO 270331P00621440",
+      "Weight": "-0.03",
+      "Market Value": "-50777.18",
+      "Shares Held": "-53",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "VOO 03/31/2027 388.41 P",
+      "Ticker": "-",
+      "Identifier": "2VOO 270331P00388410",
+      "Weight": "-0.12",
+      "Market Value": "-194187.23",
+      "Shares Held": "-2459",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "VOO 03/31/2027 675.47 C",
+      "Ticker": "-",
+      "Identifier": "2VOO 270331C00675470",
+      "Weight": "-4.88",
+      "Market Value": "-7683588.12",
+      "Shares Held": "-2459",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    }
+  ]
+}

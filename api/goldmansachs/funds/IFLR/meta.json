@@ -1,0 +1,247 @@
+{
+  "ticker": "IFLR",
+  "name": "Innovator International Developed Managed Floor ETF",
+  "category": "Equity",
+  "categoryPath": "Equity",
+  "source": {
+    "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV110160/45784N387/innovator-international-developed-managed-floor-etf",
+    "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV110160/45784N387/innovator-international-developed-managed-floor-etf",
+    "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
+    "productPageAsOf": "Dec 02 2026",
+    "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV110160/45784N387/innovator-international-developed-managed-floor-etf",
+    "distributionsDownload": null,
+    "navHistoryDownload": null,
+    "pricesDownload": null,
+    "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/IFLR",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-03)",
+    "historySource": "Yahoo Finance public chart API (adjusted close)",
+    "distributionsSource": "official fund-page Distributions table (distribution per share)",
+    "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
+  },
+  "identifiers": {
+    "cusip": "45784N387",
+    "isin": "US45784N3879",
+    "isinBasis": "derived from the published CUSIP (US prefix + check digit)",
+    "indexTicker": null,
+    "exchange": "NYSE",
+    "morningstarCategory": null,
+    "navTicker": null,
+    "iopvTicker": null
+  },
+  "expenseRatio": {
+    "display": "0.89%",
+    "value": 0.89,
+    "gross": null,
+    "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
+  },
+  "nav": {
+    "display": "$51.25",
+    "value": 51.25,
+    "asOfDate": "Dec 02 2026"
+  },
+  "marketPrice": {
+    "display": "$51.72",
+    "value": 51.7186,
+    "asOfDate": "Dec 02 2026",
+    "source": "Yahoo Finance last regular-session price"
+  },
+  "premiumDiscount": {
+    "display": "0.94%",
+    "value": 0.94,
+    "asOfDate": "Dec 02 2026",
+    "source": "official fund page Pricing Table"
+  },
+  "aum": {
+    "display": "$97.37 M",
+    "value": 97370000,
+    "asOfDate": "Dec 02 2026",
+    "source": "official fund page Total Fund Assets (Daily)"
+  },
+  "fundFacts": {
+    "sharesOutstanding": null,
+    "portfolioTurnover": null,
+    "publishedTotalHoldings": 357,
+    "bidAskMidpoint": null,
+    "lbmaGoldPrice": null,
+    "lbmaGoldPriceAsOf": null,
+    "premiumDays": 52,
+    "atNavDays": 0,
+    "discountDays": 12
+  },
+  "yields": {
+    "dividendYield": 0.75,
+    "dividendYieldText": "0.75%",
+    "dividendYieldBasis": "indicated",
+    "dividendYieldKind": "indicated (latest distribution x inferred payments per year / NAV)",
+    "distributionRate": null,
+    "secYield": null,
+    "secYieldText": "—",
+    "secYieldKind": "not published on the official fund page for this fund"
+  },
+  "returns": {
+    "derivedFrom": "official Goldman Sachs fund-page NAV returns (month-end table; performanceAsOf is its date); periods the page does not publish stay null and are never estimated from market prices",
+    "monthEnd": {
+      "asOfDate": "Oct 31 2026",
+      "mo1": -0.86,
+      "mo1Text": "-0.86%",
+      "mo3": -2.32,
+      "mo3Text": "-2.32%",
+      "qtd": -1.18,
+      "qtdText": "-1.18%",
+      "ytd": 5.15,
+      "ytdText": "5.15%",
+      "yr1": null,
+      "yr1Text": "—",
+      "yr3": null,
+      "yr3Text": "—",
+      "yr5": null,
+      "yr5Text": "—",
+      "yr10": null,
+      "yr10Text": "—",
+      "sinceInception": null,
+      "sinceInceptionText": "—"
+    },
+    "quarterEnd": {
+      "asOfDate": "Sep 30 2026",
+      "ytd": null,
+      "yr1": null,
+      "yr3": null,
+      "yr5": null,
+      "yr10": null,
+      "sinceInception": 9.98
+    }
+  },
+  "officialMarketPriceReturns": {
+    "monthEnd": {
+      "asOfDate": "Oct 31 2026",
+      "mo1": -0.65,
+      "mo1Text": "-0.65%",
+      "mo3": -2.45,
+      "mo3Text": "-2.45%",
+      "ytd": 4.94,
+      "ytdText": "4.94%",
+      "yr1": null,
+      "yr1Text": "—",
+      "yr3": null,
+      "yr3Text": "—",
+      "yr5": null,
+      "yr5Text": "—",
+      "yr10": null,
+      "yr10Text": "—",
+      "sinceInception": 9.01,
+      "sinceInceptionText": "9.01%"
+    },
+    "quarterEnd": {
+      "asOfDate": "Sep 30 2026",
+      "mo1": null,
+      "mo1Text": "—",
+      "mo3": null,
+      "mo3Text": "—",
+      "ytd": null,
+      "ytdText": "—",
+      "yr1": null,
+      "yr1Text": "—",
+      "yr3": null,
+      "yr3Text": "—",
+      "yr5": null,
+      "yr5Text": "—",
+      "yr10": null,
+      "yr10Text": "—",
+      "sinceInception": 9.72,
+      "sinceInceptionText": "9.72%"
+    }
+  },
+  "distributions": {
+    "frequency": "Quarterly",
+    "frequencyCode": "04 - Quarterly",
+    "paymentsPerYear": 4,
+    "source": "official fund-page Distributions table (distribution per share)",
+    "headers": [
+      "Ex-Date",
+      "Amount"
+    ],
+    "rows": [
+      [
+        "03/31/2026",
+        "0.1491"
+      ],
+      [
+        "06/30/2026",
+        "0.3532"
+      ],
+      [
+        "09/30/2026",
+        "0.0959"
+      ]
+    ]
+  },
+  "topHoldings": {
+    "asOfDate": "Dec 03 2026",
+    "asOf": "Dec 03 2026",
+    "top10Pct": 15.29,
+    "rows": [
+      {
+        "name": "ASML Holding NV",
+        "weight": 2.34
+      },
+      {
+        "name": "U.S. Bank Money Market Deposit Account",
+        "weight": 1.91
+      },
+      {
+        "name": "Roche Holding AG",
+        "weight": 1.66
+      },
+      {
+        "name": "Shell PLC",
+        "weight": 1.5
+      },
+      {
+        "name": "Novartis AG",
+        "weight": 1.48
+      },
+      {
+        "name": "Hsbc Holdings Plc",
+        "weight": 1.4
+      },
+      {
+        "name": "AstraZeneca PLC",
+        "weight": 1.37
+      },
+      {
+        "name": "Nestle SA",
+        "weight": 1.36
+      },
+      {
+        "name": "Sap Se",
+        "weight": 1.14
+      },
+      {
+        "name": "Allianz Se-Reg",
+        "weight": 1.13
+      }
+    ]
+  },
+  "holdings": {
+    "pages": [
+      "holdings/001.json",
+      "holdings/002.json"
+    ],
+    "pageSize": 250,
+    "totalRows": 358,
+    "asOfDate": "2026-12-03",
+    "asOf": "Dec 03 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-03)",
+    "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
+    "publishedTotalHoldings": 357
+  },
+  "history": {
+    "pages": [
+      "history/001.json"
+    ],
+    "pageSize": 1000,
+    "totalRows": 260,
+    "asOf": "Dec 03 2026",
+    "source": "Yahoo Finance public chart API (adjusted close)"
+  }
+}

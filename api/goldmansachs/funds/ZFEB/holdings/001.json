@@ -1,0 +1,74 @@
+{
+  "ticker": "ZFEB",
+  "page": 1,
+  "pageSize": 250,
+  "totalRows": 5,
+  "headers": [
+    "Name",
+    "Ticker",
+    "Identifier",
+    "Weight",
+    "Market Value",
+    "Shares Held",
+    "Asset Category",
+    "ISIN",
+    "SEDOL"
+  ],
+  "rows": [
+    {
+      "Name": "SPY 01/29/2027 6.95 C",
+      "Ticker": "-",
+      "Identifier": "4SPY 270129C00006950",
+      "Weight": "101.84",
+      "Market Value": "144844894.2",
+      "Shares Held": "1985",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "SPY 01/29/2027 692 P",
+      "Ticker": "-",
+      "Identifier": "4SPY 270129P00692000",
+      "Weight": "0.84",
+      "Market Value": "1188737.1",
+      "Shares Held": "1985",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "U.S. Bank Money Market Deposit Account",
+      "Ticker": "-",
+      "Identifier": "8AMMF0JA0",
+      "Weight": "0.29",
+      "Market Value": "407357.03",
+      "Shares Held": "407357.03",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "Cash & Other",
+      "Ticker": "-",
+      "Identifier": "Cash&Other",
+      "Weight": "-0.06",
+      "Market Value": "-91035.81",
+      "Shares Held": "-91035.81",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "SPY 01/29/2027 736.12 C",
+      "Ticker": "-",
+      "Identifier": "4SPY 270129C00736120",
+      "Weight": "-2.96",
+      "Market Value": "-4215405.55",
+      "Shares Held": "-1985",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    }
+  ]
+}

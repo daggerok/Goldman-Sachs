@@ -1,0 +1,74 @@
+{
+  "ticker": "QTJL",
+  "page": 1,
+  "pageSize": 250,
+  "totalRows": 5,
+  "headers": [
+    "Name",
+    "Ticker",
+    "Identifier",
+    "Weight",
+    "Market Value",
+    "Shares Held",
+    "Asset Category",
+    "ISIN",
+    "SEDOL"
+  ],
+  "rows": [
+    {
+      "Name": "QQQ 06/30/2027 7.38 C",
+      "Ticker": "-",
+      "Identifier": "4QQQ 270630C00007380",
+      "Weight": "96.64",
+      "Market Value": "22714979.58",
+      "Shares Held": "346",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "QQQ 06/30/2027 736.4 C",
+      "Ticker": "-",
+      "Identifier": "4QQQ 270630C00736400",
+      "Weight": "6.95",
+      "Market Value": "1632829.36",
+      "Shares Held": "692",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "U.S. Bank Money Market Deposit Account",
+      "Ticker": "-",
+      "Identifier": "8AMMF0JA0",
+      "Weight": "0.38",
+      "Market Value": "89932.77",
+      "Shares Held": "89932.77",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "Cash & Other",
+      "Ticker": "-",
+      "Identifier": "Cash&Other",
+      "Weight": "-0.07",
+      "Market Value": "-17009.52",
+      "Shares Held": "-17009.52",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "QQQ 06/30/2027 797.52 C",
+      "Ticker": "-",
+      "Identifier": "4QQQ 270630C00797520",
+      "Weight": "-3.97",
+      "Market Value": "-933691.38",
+      "Shares Held": "-1038",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "ticker": "IMAY",
+  "page": 1,
+  "pageSize": 250,
+  "totalRows": 6,
+  "headers": [
+    "Name",
+    "Ticker",
+    "Identifier",
+    "Weight",
+    "Market Value",
+    "Shares Held",
+    "Asset Category",
+    "ISIN",
+    "SEDOL"
+  ],
+  "rows": [
+    {
+      "Name": "EFA 04/30/2027 1.02 C",
+      "Ticker": "-",
+      "Identifier": "4EFA 270430C00001020",
+      "Weight": "97.16",
+      "Market Value": "46754043.39",
+      "Shares Held": "4659",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "EFA 04/30/2027 102.32 P",
+      "Ticker": "-",
+      "Identifier": "4EFA 270430P00102320",
+      "Weight": "3.41",
+      "Market Value": "1638710.07",
+      "Shares Held": "4659",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "U.S. Bank Money Market Deposit Account",
+      "Ticker": "-",
+      "Identifier": "8AMMF0JA0",
+      "Weight": "0.27",
+      "Market Value": "128745.58",
+      "Shares Held": "128745.58",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "Cash & Other",
+      "Ticker": "-",
+      "Identifier": "Cash&Other",
+      "Weight": "-0.08",
+      "Market Value": "-37284.22",
+      "Shares Held": "-37284.22",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "EFA 04/30/2027 118.63 C",
+      "Ticker": "-",
+      "Identifier": "4EFA 270430C00118630",
+      "Weight": "-0.24",
+      "Market Value": "-116381.82",
+      "Shares Held": "-4659",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "EFA 04/30/2027 86.97 P",
+      "Ticker": "-",
+      "Identifier": "4EFA 270430P00086970",
+      "Weight": "-0.59",
+      "Market Value": "-285689.88",
+      "Shares Held": "-4659",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    }
+  ]
+}

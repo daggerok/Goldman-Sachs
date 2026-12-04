@@ -1,0 +1,74 @@
+{
+  "ticker": "TOCT",
+  "page": 1,
+  "pageSize": 250,
+  "totalRows": 5,
+  "headers": [
+    "Name",
+    "Ticker",
+    "Identifier",
+    "Weight",
+    "Market Value",
+    "Shares Held",
+    "Asset Category",
+    "ISIN",
+    "SEDOL"
+  ],
+  "rows": [
+    {
+      "Name": "4SPY US 09/30/27 C11.99 FLX",
+      "Ticker": "-",
+      "Identifier": "4SPY 270930C00011990",
+      "Weight": "104.12",
+      "Market Value": "14257619.64",
+      "Shares Held": "198",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "4SPY US 09/30/27 P666.18 FLX",
+      "Ticker": "-",
+      "Identifier": "4SPY 270930P00666180",
+      "Weight": "2.94",
+      "Market Value": "402086.52",
+      "Shares Held": "198",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "U.S. Bank Money Market Deposit Account",
+      "Ticker": "-",
+      "Identifier": "8AMMF0JA0",
+      "Weight": "0.49",
+      "Market Value": "67206.42",
+      "Shares Held": "67206.42",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "Cash & Other",
+      "Ticker": "-",
+      "Identifier": "Cash&Other",
+      "Weight": "-0.06",
+      "Market Value": "-8543.42",
+      "Shares Held": "-8543.42",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "4SPY US 09/30/27 C751.32 FLX",
+      "Ticker": "-",
+      "Identifier": "4SPY 270930C00751320",
+      "Weight": "-7.55",
+      "Market Value": "-1033508.52",
+      "Shares Held": "-198",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    }
+  ]
+}

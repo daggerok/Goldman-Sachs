@@ -1,0 +1,96 @@
+{
+  "ticker": "LAPR",
+  "page": 1,
+  "pageSize": 250,
+  "totalRows": 7,
+  "headers": [
+    "Name",
+    "Ticker",
+    "Identifier",
+    "Weight",
+    "Market Value",
+    "Shares Held",
+    "Asset Category",
+    "ISIN",
+    "SEDOL"
+  ],
+  "rows": [
+    {
+      "Name": "United States Treasury Bill 03/18/2027",
+      "Ticker": "912797UD7",
+      "Identifier": "912797UD7",
+      "Weight": "98.69",
+      "Market Value": "10498197.08",
+      "Shares Held": "10629400",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "United States Treasury Bill 12/24/2026",
+      "Ticker": "912797TC1",
+      "Identifier": "912797TC1",
+      "Weight": "0.56",
+      "Market Value": "59457.47",
+      "Shares Held": "59600",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "United States Treasury Bill 01/21/2027",
+      "Ticker": "912797TM9",
+      "Identifier": "912797TM9",
+      "Weight": "0.56",
+      "Market Value": "59267.15",
+      "Shares Held": "59600",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "United States Treasury Bill 02/18/2027",
+      "Ticker": "912797TV9",
+      "Identifier": "912797TV9",
+      "Weight": "0.56",
+      "Market Value": "59168.76",
+      "Shares Held": "59700",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "U.S. Bank Money Market Deposit Account",
+      "Ticker": "-",
+      "Identifier": "8AMMF0JA0",
+      "Weight": "0.03",
+      "Market Value": "2958.6",
+      "Shares Held": "2958.6",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "Cash & Other",
+      "Ticker": "-",
+      "Identifier": "Cash&Other",
+      "Weight": "-0.07",
+      "Market Value": "-7394.22",
+      "Shares Held": "-7394.22",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "SPY 03/31/2027 552.76 P",
+      "Ticker": "-",
+      "Identifier": "4SPY 270331P00552760",
+      "Weight": "-0.39",
+      "Market Value": "-40977.04",
+      "Shares Held": "-164",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    }
+  ]
+}

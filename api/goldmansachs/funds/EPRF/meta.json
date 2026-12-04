@@ -1,0 +1,732 @@
+{
+  "ticker": "EPRF",
+  "name": "Innovator S&P Investment Grade Preferred ETF",
+  "category": "Equity",
+  "categoryPath": "Equity",
+  "source": {
+    "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV110152/45783Y822/innovator-s-p-investment-grade-preferred-etf",
+    "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV110152/45783Y822/innovator-s-p-investment-grade-preferred-etf",
+    "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
+    "productPageAsOf": "Dec 02 2026",
+    "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV110152/45783Y822/innovator-s-p-investment-grade-preferred-etf",
+    "distributionsDownload": null,
+    "navHistoryDownload": null,
+    "pricesDownload": null,
+    "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/EPRF",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-03)",
+    "historySource": "Yahoo Finance public chart API (adjusted close)",
+    "distributionsSource": "official fund-page Distributions table (distribution per share)",
+    "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
+  },
+  "identifiers": {
+    "cusip": "45783Y822",
+    "isin": "US45783Y8223",
+    "isinBasis": "derived from the published CUSIP (US prefix + check digit)",
+    "indexTicker": null,
+    "exchange": "Cboe BZX",
+    "morningstarCategory": null,
+    "navTicker": null,
+    "iopvTicker": null
+  },
+  "expenseRatio": {
+    "display": "0.47%",
+    "value": 0.47,
+    "gross": null,
+    "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
+  },
+  "nav": {
+    "display": "$15.58",
+    "value": 15.58,
+    "asOfDate": "Dec 02 2026"
+  },
+  "marketPrice": {
+    "display": "$15.41",
+    "value": 15.412,
+    "asOfDate": "Dec 02 2026",
+    "source": "Yahoo Finance last regular-session price"
+  },
+  "premiumDiscount": {
+    "display": "-0.42%",
+    "value": -0.42,
+    "asOfDate": "Dec 02 2026",
+    "source": "official fund page Pricing Table"
+  },
+  "aum": {
+    "display": "$62.32 M",
+    "value": 62320000,
+    "asOfDate": "Dec 02 2026",
+    "source": "official fund page Total Fund Assets (Daily)"
+  },
+  "fundFacts": {
+    "sharesOutstanding": null,
+    "portfolioTurnover": null,
+    "publishedTotalHoldings": 80,
+    "bidAskMidpoint": null,
+    "lbmaGoldPrice": null,
+    "lbmaGoldPriceAsOf": null,
+    "premiumDays": 13,
+    "atNavDays": 3,
+    "discountDays": 48
+  },
+  "yields": {
+    "dividendYield": 6.55,
+    "dividendYieldText": "6.55%",
+    "dividendYieldBasis": "indicated",
+    "dividendYieldKind": "indicated (latest distribution x inferred payments per year / NAV)",
+    "distributionRate": null,
+    "secYield": null,
+    "secYieldText": "—",
+    "secYieldKind": "not published on the official fund page for this fund"
+  },
+  "returns": {
+    "derivedFrom": "official Goldman Sachs fund-page NAV returns (month-end table; performanceAsOf is its date); periods the page does not publish stay null and are never estimated from market prices",
+    "monthEnd": {
+      "asOfDate": "Oct 31 2026",
+      "mo1": -1.49,
+      "mo1Text": "-1.49%",
+      "mo3": -5.79,
+      "mo3Text": "-5.79%",
+      "qtd": -1.6,
+      "qtdText": "-1.60%",
+      "ytd": -8.17,
+      "ytdText": "-8.17%",
+      "yr1": -8.63,
+      "yr1Text": "-8.63%",
+      "yr3": 3.29,
+      "yr3Text": "3.29%",
+      "yr5": -3.31,
+      "yr5Text": "-3.31%",
+      "yr10": 0.76,
+      "yr10Text": "0.76%",
+      "sinceInception": 0.78,
+      "sinceInceptionText": "0.78%"
+    },
+    "quarterEnd": {
+      "asOfDate": "Sep 30 2026",
+      "ytd": null,
+      "yr1": -8.64,
+      "yr3": null,
+      "yr5": -2.82,
+      "yr10": 0.83,
+      "sinceInception": 0.94
+    }
+  },
+  "officialMarketPriceReturns": {
+    "monthEnd": {
+      "asOfDate": "Oct 31 2026",
+      "mo1": -1.13,
+      "mo1Text": "-1.13%",
+      "mo3": -5.37,
+      "mo3Text": "-5.37%",
+      "ytd": -7.6,
+      "ytdText": "-7.60%",
+      "yr1": -8.46,
+      "yr1Text": "-8.46%",
+      "yr3": 3.32,
+      "yr3Text": "3.32%",
+      "yr5": -3.26,
+      "yr5Text": "-3.26%",
+      "yr10": 0.75,
+      "yr10Text": "0.75%",
+      "sinceInception": 0.77,
+      "sinceInceptionText": "0.77%"
+    },
+    "quarterEnd": {
+      "asOfDate": "Sep 30 2026",
+      "mo1": null,
+      "mo1Text": "—",
+      "mo3": null,
+      "mo3Text": "—",
+      "ytd": null,
+      "ytdText": "—",
+      "yr1": -8.8,
+      "yr1Text": "-8.80%",
+      "yr3": null,
+      "yr3Text": "—",
+      "yr5": -2.88,
+      "yr5Text": "-2.88%",
+      "yr10": 0.77,
+      "yr10Text": "0.77%",
+      "sinceInception": 0.89,
+      "sinceInceptionText": "0.89%"
+    }
+  },
+  "distributions": {
+    "frequency": "Monthly",
+    "frequencyCode": "01 - Monthly",
+    "paymentsPerYear": 12,
+    "source": "official fund-page Distributions table (distribution per share)",
+    "headers": [
+      "Ex-Date",
+      "Amount"
+    ],
+    "rows": [
+      [
+        "07/25/2016",
+        "0.124"
+      ],
+      [
+        "08/25/2016",
+        "0.0753"
+      ],
+      [
+        "09/22/2016",
+        "0.15"
+      ],
+      [
+        "10/25/2016",
+        "0.112"
+      ],
+      [
+        "11/23/2016",
+        "0.112"
+      ],
+      [
+        "12/22/2016",
+        "0.112"
+      ],
+      [
+        "01/25/2017",
+        "0.112"
+      ],
+      [
+        "02/23/2017",
+        "0.112"
+      ],
+      [
+        "03/24/2017",
+        "0.14"
+      ],
+      [
+        "04/24/2017",
+        "0.14"
+      ],
+      [
+        "05/24/2017",
+        "0.112"
+      ],
+      [
+        "06/26/2017",
+        "0.112"
+      ],
+      [
+        "07/24/2017",
+        "0.112"
+      ],
+      [
+        "08/24/2017",
+        "0.112"
+      ],
+      [
+        "09/25/2017",
+        "0.112"
+      ],
+      [
+        "10/24/2017",
+        "0.112"
+      ],
+      [
+        "11/24/2017",
+        "0.112"
+      ],
+      [
+        "12/22/2017",
+        "0.1671"
+      ],
+      [
+        "01/25/2018",
+        "0.12"
+      ],
+      [
+        "02/23/2018",
+        "0.091"
+      ],
+      [
+        "04/24/2018",
+        "0.0931"
+      ],
+      [
+        "05/24/2018",
+        "0.0931"
+      ],
+      [
+        "06/26/2018",
+        "0.0931"
+      ],
+      [
+        "07/24/2018",
+        "0.0931"
+      ],
+      [
+        "08/24/2018",
+        "0.0931"
+      ],
+      [
+        "09/25/2018",
+        "0.0931"
+      ],
+      [
+        "10/24/2018",
+        "0.0931"
+      ],
+      [
+        "11/27/2018",
+        "0.0931"
+      ],
+      [
+        "12/21/2018",
+        "0.1678"
+      ],
+      [
+        "01/30/2019",
+        "0.095"
+      ],
+      [
+        "02/27/2019",
+        "0.095"
+      ],
+      [
+        "03/28/2019",
+        "0.095"
+      ],
+      [
+        "04/29/2019",
+        "0.095"
+      ],
+      [
+        "05/30/2019",
+        "0.095"
+      ],
+      [
+        "06/27/2019",
+        "0.095"
+      ],
+      [
+        "07/30/2019",
+        "0.095"
+      ],
+      [
+        "08/29/2019",
+        "0.095"
+      ],
+      [
+        "09/29/2019",
+        "0.095"
+      ],
+      [
+        "10/30/2019",
+        "0.095"
+      ],
+      [
+        "11/27/2019",
+        "0.095"
+      ],
+      [
+        "12/30/2019",
+        "0.1699"
+      ],
+      [
+        "01/30/2020",
+        "0.1"
+      ],
+      [
+        "02/27/2020",
+        "0.1"
+      ],
+      [
+        "03/30/2020",
+        "0.1"
+      ],
+      [
+        "04/29/2020",
+        "0.1"
+      ],
+      [
+        "05/28/2020",
+        "0.1"
+      ],
+      [
+        "06/29/2020",
+        "0.1"
+      ],
+      [
+        "07/30/2020",
+        "0.1"
+      ],
+      [
+        "08/28/2020",
+        "0.1"
+      ],
+      [
+        "09/29/2020",
+        "0.095"
+      ],
+      [
+        "10/29/2020",
+        "0.095"
+      ],
+      [
+        "11/27/2020",
+        "0.095"
+      ],
+      [
+        "12/30/2020",
+        "0.1316"
+      ],
+      [
+        "01/28/2021",
+        "0.1"
+      ],
+      [
+        "02/25/2021",
+        "0.1"
+      ],
+      [
+        "03/30/2021",
+        "0.1"
+      ],
+      [
+        "04/29/2021",
+        "0.1"
+      ],
+      [
+        "05/27/2021",
+        "0.1"
+      ],
+      [
+        "06/29/2021",
+        "0.1"
+      ],
+      [
+        "07/29/2021",
+        "0.1"
+      ],
+      [
+        "08/30/2021",
+        "0.1"
+      ],
+      [
+        "09/29/2021",
+        "0.1"
+      ],
+      [
+        "10/28/2021",
+        "0.085"
+      ],
+      [
+        "11/26/2021",
+        "0.085"
+      ],
+      [
+        "12/30/2021",
+        "0.0551"
+      ],
+      [
+        "01/28/2022",
+        "0.09"
+      ],
+      [
+        "02/25/2022",
+        "0.09"
+      ],
+      [
+        "03/30/2022",
+        "0.09"
+      ],
+      [
+        "04/28/2022",
+        "0.09"
+      ],
+      [
+        "05/27/2022",
+        "0.09"
+      ],
+      [
+        "06/29/2022",
+        "0.09"
+      ],
+      [
+        "07/28/2022",
+        "0.09"
+      ],
+      [
+        "08/30/2022",
+        "0.09"
+      ],
+      [
+        "09/29/2022",
+        "0.09"
+      ],
+      [
+        "10/28/2022",
+        "0.09"
+      ],
+      [
+        "11/29/2022",
+        "0.05"
+      ],
+      [
+        "12/29/2022",
+        "0.0731"
+      ],
+      [
+        "01/30/2023",
+        "0.085"
+      ],
+      [
+        "02/27/2023",
+        "0.085"
+      ],
+      [
+        "03/30/2023",
+        "0.085"
+      ],
+      [
+        "04/27/2023",
+        "0.085"
+      ],
+      [
+        "05/30/2023",
+        "0.085"
+      ],
+      [
+        "06/29/2023",
+        "0.085"
+      ],
+      [
+        "07/28/2023",
+        "0.085"
+      ],
+      [
+        "08/30/2023",
+        "0.085"
+      ],
+      [
+        "09/28/2023",
+        "0.085"
+      ],
+      [
+        "10/30/2023",
+        "0.105"
+      ],
+      [
+        "11/29/2023",
+        "0.105"
+      ],
+      [
+        "12/28/2023",
+        "0.0887"
+      ],
+      [
+        "01/30/2024",
+        "0.09"
+      ],
+      [
+        "02/28/2024",
+        "0.09"
+      ],
+      [
+        "03/27/2024",
+        "0.09"
+      ],
+      [
+        "04/29/2024",
+        "0.09"
+      ],
+      [
+        "05/31/2024",
+        "0.09"
+      ],
+      [
+        "06/28/2024",
+        "0.09"
+      ],
+      [
+        "07/31/2024",
+        "0.09"
+      ],
+      [
+        "08/30/2024",
+        "0.09"
+      ],
+      [
+        "09/30/2024",
+        "0.1"
+      ],
+      [
+        "10/31/2024",
+        "0.1"
+      ],
+      [
+        "11/29/2024",
+        "0.1"
+      ],
+      [
+        "12/31/2024",
+        "0.0932"
+      ],
+      [
+        "01/31/2025",
+        "0.09"
+      ],
+      [
+        "02/28/2025",
+        "0.09"
+      ],
+      [
+        "03/31/2025",
+        "0.09"
+      ],
+      [
+        "04/30/2025",
+        "0.09"
+      ],
+      [
+        "05/30/2025",
+        "0.09"
+      ],
+      [
+        "06/30/2025",
+        "0.09"
+      ],
+      [
+        "07/31/2025",
+        "0.09"
+      ],
+      [
+        "08/29/2025",
+        "0.09"
+      ],
+      [
+        "09/30/2025",
+        "0.09"
+      ],
+      [
+        "10/31/2025",
+        "0.085"
+      ],
+      [
+        "11/28/2025",
+        "0.085"
+      ],
+      [
+        "12/31/2025",
+        "0.08"
+      ],
+      [
+        "01/30/2026",
+        "0.085"
+      ],
+      [
+        "02/27/2026",
+        "0.085"
+      ],
+      [
+        "03/31/2026",
+        "0.085"
+      ],
+      [
+        "04/30/2026",
+        "0.085"
+      ],
+      [
+        "05/29/2026",
+        "0.085"
+      ],
+      [
+        "06/30/2026",
+        "0.085"
+      ],
+      [
+        "07/31/2026",
+        "0.085"
+      ],
+      [
+        "08/31/2026",
+        "0.085"
+      ],
+      [
+        "09/30/2026",
+        "0.085"
+      ],
+      [
+        "10/30/2026",
+        "0.085"
+      ],
+      [
+        "11/27/2026",
+        "0.085"
+      ]
+    ]
+  },
+  "topHoldings": {
+    "asOfDate": "Dec 03 2026",
+    "asOf": "Dec 03 2026",
+    "top10Pct": 40.56,
+    "rows": [
+      {
+        "name": "Ares Management Corp",
+        "weight": 4.58
+      },
+      {
+        "name": "Voya Financial Inc",
+        "weight": 4.16
+      },
+      {
+        "name": "UMB Financial Corp",
+        "weight": 4.1
+      },
+      {
+        "name": "Bank of New York Mellon",
+        "weight": 4.05
+      },
+      {
+        "name": "Hartford Financial Services Gr",
+        "weight": 4.02
+      },
+      {
+        "name": "Axis Capital Holdings Ltd",
+        "weight": 3.98
+      },
+      {
+        "name": "State Street Corp",
+        "weight": 3.95
+      },
+      {
+        "name": "Northern Trust Corp",
+        "weight": 3.94
+      },
+      {
+        "name": "Agree Realty Corp",
+        "weight": 3.89
+      },
+      {
+        "name": "KKR & Co Inc",
+        "weight": 3.89
+      }
+    ]
+  },
+  "holdings": {
+    "pages": [
+      "holdings/001.json"
+    ],
+    "pageSize": 250,
+    "totalRows": 81,
+    "asOfDate": "2026-12-03",
+    "asOf": "Dec 03 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-03)",
+    "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
+    "publishedTotalHoldings": 80
+  },
+  "history": {
+    "pages": [
+      "history/001.json",
+      "history/002.json",
+      "history/003.json"
+    ],
+    "pageSize": 1000,
+    "totalRows": 2648,
+    "asOf": "Dec 03 2026",
+    "source": "Yahoo Finance public chart API (adjusted close)"
+  }
+}

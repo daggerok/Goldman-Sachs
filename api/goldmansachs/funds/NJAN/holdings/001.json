@@ -1,0 +1,85 @@
+{
+  "ticker": "NJAN",
+  "page": 1,
+  "pageSize": 250,
+  "totalRows": 6,
+  "headers": [
+    "Name",
+    "Ticker",
+    "Identifier",
+    "Weight",
+    "Market Value",
+    "Shares Held",
+    "Asset Category",
+    "ISIN",
+    "SEDOL"
+  ],
+  "rows": [
+    {
+      "Name": "QQQ 12/31/2026 6.14 C",
+      "Ticker": "-",
+      "Identifier": "4QQQ 261231C00006140",
+      "Weight": "99.7",
+      "Market Value": "322341102.93",
+      "Shares Held": "4893",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "QQQ 12/31/2026 614.31 P",
+      "Ticker": "-",
+      "Identifier": "4QQQ 261231P00614310",
+      "Weight": "0.62",
+      "Market Value": "2018411.43",
+      "Shares Held": "4893",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "U.S. Bank Money Market Deposit Account",
+      "Ticker": "-",
+      "Identifier": "8AMMF0JA0",
+      "Weight": "0.29",
+      "Market Value": "951027.5",
+      "Shares Held": "951027.5",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "Cash & Other",
+      "Ticker": "-",
+      "Identifier": "Cash&Other",
+      "Weight": "-0.07",
+      "Market Value": "-230044.71",
+      "Shares Held": "-230044.71",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "QQQ 12/31/2026 522.16 P",
+      "Ticker": "-",
+      "Identifier": "4QQQ 261231P00522160",
+      "Weight": "-0.1",
+      "Market Value": "-314424.18",
+      "Shares Held": "-4893",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "QQQ 12/31/2026 704.31 C",
+      "Ticker": "-",
+      "Identifier": "4QQQ 261231C00704310",
+      "Weight": "-0.52",
+      "Market Value": "-1682262.33",
+      "Shares Held": "-4893",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "ticker": "PSTP",
+  "page": 1,
+  "pageSize": 250,
+  "totalRows": 6,
+  "headers": [
+    "Name",
+    "Ticker",
+    "Identifier",
+    "Weight",
+    "Market Value",
+    "Shares Held",
+    "Asset Category",
+    "ISIN",
+    "SEDOL"
+  ],
+  "rows": [
+    {
+      "Name": "SPY 11/30/2027 7.33 C",
+      "Ticker": "-",
+      "Identifier": "4SPY 271130C00007330",
+      "Weight": "99.05",
+      "Market Value": "130024850.28",
+      "Shares Held": "1794",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "SPY 11/30/2027 732.92 P",
+      "Ticker": "-",
+      "Identifier": "4SPY 271130P00732920",
+      "Weight": "5.18",
+      "Market Value": "6800372.28",
+      "Shares Held": "1794",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "U.S. Bank Money Market Deposit Account",
+      "Ticker": "-",
+      "Identifier": "8AMMF0JA0",
+      "Weight": "0.26",
+      "Market Value": "340563.77",
+      "Shares Held": "340563.77",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "Cash & Other",
+      "Ticker": "-",
+      "Identifier": "Cash&Other",
+      "Weight": "-0.14",
+      "Market Value": "-177755.19",
+      "Shares Held": "-177755.19",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "SPY 11/30/2027 622.98 P",
+      "Ticker": "-",
+      "Identifier": "4SPY 271130P00622980",
+      "Weight": "-2.22",
+      "Market Value": "-2913204.84",
+      "Shares Held": "-1794",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "SPY 11/30/2027 846.82 C",
+      "Ticker": "-",
+      "Identifier": "4SPY 271130C00846820",
+      "Weight": "-2.27",
+      "Market Value": "-2980731",
+      "Shares Held": "-1794",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    }
+  ]
+}

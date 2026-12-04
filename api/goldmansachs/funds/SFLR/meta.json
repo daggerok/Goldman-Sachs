@@ -1,0 +1,299 @@
+{
+  "ticker": "SFLR",
+  "name": "Innovator Equity Managed Floor ETF",
+  "category": "Equity",
+  "categoryPath": "Equity",
+  "source": {
+    "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV110156/45783Y673/innovator-equity-managed-floor-etf",
+    "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV110156/45783Y673/innovator-equity-managed-floor-etf",
+    "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
+    "productPageAsOf": "Dec 02 2026",
+    "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV110156/45783Y673/innovator-equity-managed-floor-etf",
+    "distributionsDownload": null,
+    "navHistoryDownload": null,
+    "pricesDownload": null,
+    "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/SFLR",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-03)",
+    "historySource": "Yahoo Finance public chart API (adjusted close)",
+    "distributionsSource": "official fund-page Distributions table (distribution per share)",
+    "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
+  },
+  "identifiers": {
+    "cusip": "45783Y673",
+    "isin": "US45783Y6730",
+    "isinBasis": "derived from the published CUSIP (US prefix + check digit)",
+    "indexTicker": null,
+    "exchange": "NYSE",
+    "morningstarCategory": null,
+    "navTicker": null,
+    "iopvTicker": null
+  },
+  "expenseRatio": {
+    "display": "0.89%",
+    "value": 0.89,
+    "gross": null,
+    "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
+  },
+  "nav": {
+    "display": "$38.15",
+    "value": 38.15,
+    "asOfDate": "Dec 02 2026"
+  },
+  "marketPrice": {
+    "display": "$38.28",
+    "value": 38.28,
+    "asOfDate": "Dec 02 2026",
+    "source": "Yahoo Finance last regular-session price"
+  },
+  "premiumDiscount": {
+    "display": "0.10%",
+    "value": 0.1,
+    "asOfDate": "Dec 02 2026",
+    "source": "official fund page Pricing Table"
+  },
+  "aum": {
+    "display": "$2.10 B",
+    "value": 2100159999.9999998,
+    "asOfDate": "Dec 02 2026",
+    "source": "official fund page Total Fund Assets (Daily)"
+  },
+  "fundFacts": {
+    "sharesOutstanding": null,
+    "portfolioTurnover": null,
+    "publishedTotalHoldings": 187,
+    "bidAskMidpoint": null,
+    "lbmaGoldPrice": null,
+    "lbmaGoldPriceAsOf": null,
+    "premiumDays": 41,
+    "atNavDays": 3,
+    "discountDays": 20
+  },
+  "yields": {
+    "dividendYield": 0.2,
+    "dividendYieldText": "0.20%",
+    "dividendYieldBasis": "indicated",
+    "dividendYieldKind": "indicated (latest distribution x inferred payments per year / NAV)",
+    "distributionRate": null,
+    "secYield": null,
+    "secYieldText": "—",
+    "secYieldKind": "not published on the official fund page for this fund"
+  },
+  "returns": {
+    "derivedFrom": "official Goldman Sachs fund-page NAV returns (month-end table; performanceAsOf is its date); periods the page does not publish stay null and are never estimated from market prices",
+    "monthEnd": {
+      "asOfDate": "Oct 31 2026",
+      "mo1": -0.53,
+      "mo1Text": "-0.53%",
+      "mo3": 1.08,
+      "mo3Text": "1.08%",
+      "qtd": -1.95,
+      "qtdText": "-1.95%",
+      "ytd": 5.49,
+      "ytdText": "5.49%",
+      "yr1": 5.58,
+      "yr1Text": "5.58%",
+      "yr3": 16.06,
+      "yr3Text": "16.06%",
+      "yr5": null,
+      "yr5Text": "—",
+      "yr10": null,
+      "yr10Text": "—",
+      "sinceInception": 14.91,
+      "sinceInceptionText": "14.91%"
+    },
+    "quarterEnd": {
+      "asOfDate": "Sep 30 2026",
+      "ytd": null,
+      "yr1": 8.53,
+      "yr3": null,
+      "yr5": null,
+      "yr10": null,
+      "sinceInception": 15.42
+    }
+  },
+  "officialMarketPriceReturns": {
+    "monthEnd": {
+      "asOfDate": "Oct 31 2026",
+      "mo1": -0.51,
+      "mo1Text": "-0.51%",
+      "mo3": 1.09,
+      "mo3Text": "1.09%",
+      "ytd": 5.33,
+      "ytdText": "5.33%",
+      "yr1": 5.42,
+      "yr1Text": "5.42%",
+      "yr3": 16.15,
+      "yr3Text": "16.15%",
+      "yr5": null,
+      "yr5Text": "—",
+      "yr10": null,
+      "yr10Text": "—",
+      "sinceInception": 14.91,
+      "sinceInceptionText": "14.91%"
+    },
+    "quarterEnd": {
+      "asOfDate": "Sep 30 2026",
+      "mo1": null,
+      "mo1Text": "—",
+      "mo3": null,
+      "mo3Text": "—",
+      "ytd": null,
+      "ytdText": "—",
+      "yr1": 8.38,
+      "yr1Text": "8.38%",
+      "yr3": null,
+      "yr3Text": "—",
+      "yr5": null,
+      "yr5Text": "—",
+      "yr10": null,
+      "yr10Text": "—",
+      "sinceInception": 15.41,
+      "sinceInceptionText": "15.41%"
+    }
+  },
+  "distributions": {
+    "frequency": "Quarterly",
+    "frequencyCode": "04 - Quarterly",
+    "paymentsPerYear": 4,
+    "source": "official fund-page Distributions table (distribution per share)",
+    "headers": [
+      "Ex-Date",
+      "Amount"
+    ],
+    "rows": [
+      [
+        "12/29/2022",
+        "0.0131"
+      ],
+      [
+        "03/30/2023",
+        "0.0447"
+      ],
+      [
+        "06/29/2023",
+        "0.0706"
+      ],
+      [
+        "09/28/2023",
+        "0.0298"
+      ],
+      [
+        "12/28/2023",
+        "0.173"
+      ],
+      [
+        "03/27/2024",
+        "0.0285"
+      ],
+      [
+        "06/28/2024",
+        "0.0344"
+      ],
+      [
+        "09/30/2024",
+        "0.0368"
+      ],
+      [
+        "12/31/2024",
+        "0.0371"
+      ],
+      [
+        "03/31/2025",
+        "0.0275"
+      ],
+      [
+        "06/30/2025",
+        "0.0392"
+      ],
+      [
+        "09/30/2025",
+        "0.032"
+      ],
+      [
+        "12/31/2025",
+        "0.0221"
+      ],
+      [
+        "03/31/2026",
+        "0.0309"
+      ],
+      [
+        "06/30/2026",
+        "0.0227"
+      ],
+      [
+        "09/30/2026",
+        "0.0195"
+      ]
+    ]
+  },
+  "topHoldings": {
+    "asOfDate": "Dec 03 2026",
+    "asOf": "Dec 03 2026",
+    "top10Pct": 36.82,
+    "rows": [
+      {
+        "name": "Apple Inc",
+        "weight": 7.95
+      },
+      {
+        "name": "NVIDIA Corp",
+        "weight": 5.44
+      },
+      {
+        "name": "Microsoft Corp",
+        "weight": 5.31
+      },
+      {
+        "name": "Amazon.com Inc",
+        "weight": 4.08
+      },
+      {
+        "name": "U.S. Bank Money Market Deposit Account",
+        "weight": 2.57
+      },
+      {
+        "name": "Alphabet Inc",
+        "weight": 2.51
+      },
+      {
+        "name": "Broadcom Inc.",
+        "weight": 2.47
+      },
+      {
+        "name": "Alphabet Inc",
+        "weight": 2.21
+      },
+      {
+        "name": "Facebook Inc",
+        "weight": 2.18
+      },
+      {
+        "name": "Eli Lilly & Co",
+        "weight": 2.1
+      }
+    ]
+  },
+  "holdings": {
+    "pages": [
+      "holdings/001.json"
+    ],
+    "pageSize": 250,
+    "totalRows": 188,
+    "asOfDate": "2026-12-03",
+    "asOf": "Dec 03 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-03)",
+    "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
+    "publishedTotalHoldings": 187
+  },
+  "history": {
+    "pages": [
+      "history/001.json",
+      "history/002.json"
+    ],
+    "pageSize": 1000,
+    "totalRows": 1020,
+    "asOf": "Dec 03 2026",
+    "source": "Yahoo Finance public chart API (adjusted close)"
+  }
+}

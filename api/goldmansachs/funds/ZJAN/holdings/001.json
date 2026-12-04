@@ -1,0 +1,74 @@
+{
+  "ticker": "ZJAN",
+  "page": 1,
+  "pageSize": 250,
+  "totalRows": 5,
+  "headers": [
+    "Name",
+    "Ticker",
+    "Identifier",
+    "Weight",
+    "Market Value",
+    "Shares Held",
+    "Asset Category",
+    "ISIN",
+    "SEDOL"
+  ],
+  "rows": [
+    {
+      "Name": "SPY 12/31/2026 6.86 C",
+      "Ticker": "-",
+      "Identifier": "4SPY 261231C00006860",
+      "Weight": "102.3",
+      "Market Value": "102363300.9",
+      "Shares Held": "1403",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "U.S. Bank Money Market Deposit Account",
+      "Ticker": "-",
+      "Identifier": "8AMMF0JA0",
+      "Weight": "0.28",
+      "Market Value": "284821.85",
+      "Shares Held": "284821.85",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "SPY 12/31/2026 681.96 P",
+      "Ticker": "-",
+      "Identifier": "4SPY 261231P00681960",
+      "Weight": "0.28",
+      "Market Value": "283868.99",
+      "Shares Held": "1403",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "Cash & Other",
+      "Ticker": "-",
+      "Identifier": "Cash&Other",
+      "Weight": "-0.07",
+      "Market Value": "-71303.84",
+      "Shares Held": "-71303.84",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "SPY 12/31/2026 726.65 C",
+      "Ticker": "-",
+      "Identifier": "4SPY 261231C00726650",
+      "Weight": "-2.87",
+      "Market Value": "-2867816.18",
+      "Shares Held": "-1403",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    }
+  ]
+}

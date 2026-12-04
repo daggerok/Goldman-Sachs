@@ -1,0 +1,74 @@
+{
+  "ticker": "TFJL",
+  "page": 1,
+  "pageSize": 250,
+  "totalRows": 5,
+  "headers": [
+    "Name",
+    "Ticker",
+    "Identifier",
+    "Weight",
+    "Market Value",
+    "Shares Held",
+    "Asset Category",
+    "ISIN",
+    "SEDOL"
+  ],
+  "rows": [
+    {
+      "Name": "TLT 12/31/2026 0.19 C",
+      "Ticker": "-",
+      "Identifier": "4TLT 261231C00000190",
+      "Weight": "99.83",
+      "Market Value": "12781032.16",
+      "Shares Held": "1612",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "U.S. Bank Money Market Deposit Account",
+      "Ticker": "-",
+      "Identifier": "8AMMF0JA0",
+      "Weight": "0.15",
+      "Market Value": "18748.62",
+      "Shares Held": "18748.62",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "TLT 12/31/2026 73.89 P",
+      "Ticker": "-",
+      "Identifier": "4TLT 261231P00073890",
+      "Weight": "0.04",
+      "Market Value": "5319.6",
+      "Shares Held": "1612",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "TLT 12/31/2026 91.98 C",
+      "Ticker": "-",
+      "Identifier": "4TLT 261231C00091980",
+      "Weight": "-0.02",
+      "Market Value": "-2289.04",
+      "Shares Held": "-1612",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "Cash & Other",
+      "Ticker": "-",
+      "Identifier": "Cash&Other",
+      "Weight": "-0.11",
+      "Market Value": "-13851.72",
+      "Shares Held": "-13851.72",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    }
+  ]
+}

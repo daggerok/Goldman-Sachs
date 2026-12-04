@@ -1,0 +1,74 @@
+{
+  "ticker": "TJAN",
+  "page": 1,
+  "pageSize": 250,
+  "totalRows": 5,
+  "headers": [
+    "Name",
+    "Ticker",
+    "Identifier",
+    "Weight",
+    "Market Value",
+    "Shares Held",
+    "Asset Category",
+    "ISIN",
+    "SEDOL"
+  ],
+  "rows": [
+    {
+      "Name": "4SPY US 12/31/26 C10.55 FLX",
+      "Ticker": "-",
+      "Identifier": "4SPY 261231C00010550",
+      "Weight": "108.75",
+      "Market Value": "33828454.5",
+      "Shares Held": "466",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "U.S. Bank Money Market Deposit Account",
+      "Ticker": "-",
+      "Identifier": "8AMMF0JA0",
+      "Weight": "0.41",
+      "Market Value": "128035.37",
+      "Shares Held": "128035.37",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "4SPY US 12/31/26 P586.08 FLX",
+      "Ticker": "-",
+      "Identifier": "4SPY 261231P00586080",
+      "Weight": "0.06",
+      "Market Value": "19138.62",
+      "Shares Held": "466",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "Cash & Other",
+      "Ticker": "-",
+      "Identifier": "Cash&Other",
+      "Weight": "-0.07",
+      "Market Value": "-21868.49",
+      "Shares Held": "-21868.49",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "4SPY US 12/31/26 C679.5 FLX",
+      "Ticker": "-",
+      "Identifier": "4SPY 261231C00679500",
+      "Weight": "-9.23",
+      "Market Value": "-2870149.92",
+      "Shares Held": "-466",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    }
+  ]
+}

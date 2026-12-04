@@ -1,0 +1,96 @@
+{
+  "ticker": "ZMAY",
+  "page": 1,
+  "pageSize": 250,
+  "totalRows": 7,
+  "headers": [
+    "Name",
+    "Ticker",
+    "Identifier",
+    "Weight",
+    "Market Value",
+    "Shares Held",
+    "Asset Category",
+    "ISIN",
+    "SEDOL"
+  ],
+  "rows": [
+    {
+      "Name": "Vanguard S&P 500 ETF",
+      "Ticker": "VOO",
+      "Identifier": "922908363",
+      "Weight": "99.12",
+      "Market Value": "63157376.64",
+      "Shares Held": "92992",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "VOO 04/30/2027 660.58 P",
+      "Ticker": "-",
+      "Identifier": "2VOO 270430P00660580",
+      "Weight": "2.82",
+      "Market Value": "1798155.71",
+      "Shares Held": "949",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "U.S. Bank Money Market Deposit Account",
+      "Ticker": "-",
+      "Identifier": "8AMMF0JA0",
+      "Weight": "0.64",
+      "Market Value": "408145.8",
+      "Shares Held": "408145.8",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "Cash & Other",
+      "Ticker": "-",
+      "Identifier": "Cash&Other",
+      "Weight": "0.16",
+      "Market Value": "104380.88",
+      "Shares Held": "104380.88",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "VOO 04/30/2027 687 C",
+      "Ticker": "-",
+      "Identifier": "2VOO 270430C00687000",
+      "Weight": "0.09",
+      "Market Value": "55553.15",
+      "Shares Held": "19",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "VOO 04/30/2027 687 P",
+      "Ticker": "-",
+      "Identifier": "2VOO 270430P00687000",
+      "Weight": "-0.08",
+      "Market Value": "-51241.29",
+      "Shares Held": "-19",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "VOO 04/30/2027 708.87 C",
+      "Ticker": "-",
+      "Identifier": "2VOO 270430C00708870",
+      "Weight": "-2.59",
+      "Market Value": "-1649599.25",
+      "Shares Held": "-949",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    }
+  ]
+}

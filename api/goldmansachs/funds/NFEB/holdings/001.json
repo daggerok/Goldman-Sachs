@@ -1,0 +1,85 @@
+{
+  "ticker": "NFEB",
+  "page": 1,
+  "pageSize": 250,
+  "totalRows": 6,
+  "headers": [
+    "Name",
+    "Ticker",
+    "Identifier",
+    "Weight",
+    "Market Value",
+    "Shares Held",
+    "Asset Category",
+    "ISIN",
+    "SEDOL"
+  ],
+  "rows": [
+    {
+      "Name": "QQQ 01/29/2027 6.22 C",
+      "Ticker": "-",
+      "Identifier": "4QQQ 270129C00006220",
+      "Weight": "99.47",
+      "Market Value": "77542431.34",
+      "Shares Held": "1177",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "QQQ 01/29/2027 621.87 P",
+      "Ticker": "-",
+      "Identifier": "4QQQ 270129P00621870",
+      "Weight": "1.49",
+      "Market Value": "1163676.36",
+      "Shares Held": "1177",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "U.S. Bank Money Market Deposit Account",
+      "Ticker": "-",
+      "Identifier": "8AMMF0JA0",
+      "Weight": "0.3",
+      "Market Value": "232698.13",
+      "Shares Held": "232698.13",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "Cash & Other",
+      "Ticker": "-",
+      "Identifier": "Cash&Other",
+      "Weight": "-0.07",
+      "Market Value": "-55234.34",
+      "Shares Held": "-55234.34",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "QQQ 01/29/2027 528.59 P",
+      "Ticker": "-",
+      "Identifier": "4QQQ 270129P00528590",
+      "Weight": "-0.3",
+      "Market Value": "-235199.91",
+      "Shares Held": "-1177",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "QQQ 01/29/2027 715.83 C",
+      "Ticker": "-",
+      "Identifier": "4QQQ 270129C00715830",
+      "Weight": "-0.96",
+      "Market Value": "-746241.54",
+      "Shares Held": "-1177",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    }
+  ]
+}
