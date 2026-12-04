@@ -2,7 +2,7 @@
   "ticker": "DDTG",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 87,
+  "totalRows": 88,
   "headers": [
     "Date",
     "Close",
@@ -528,9 +528,15 @@
     },
     {
       "Date": "Dec 03 2026",
-      "Close": "19.234699249267578",
+      "Close": "19.229999542236328",
       "Adj Close": "19.23",
-      "Volume": "4612"
+      "Volume": "4600"
+    },
+    {
+      "Date": "Dec 04 2026",
+      "Close": "19.075899124145508",
+      "Adj Close": "19.08",
+      "Volume": "2214"
     }
   ]
 }

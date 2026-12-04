@@ -2,7 +2,7 @@
   "ticker": "BUFB",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1208,
+  "totalRows": 1210,
   "headers": [
     "Date",
     "Close",
@@ -1257,6 +1257,18 @@
       "Close": "39.380001068115234",
       "Adj Close": "39.38",
       "Volume": "22300"
+    },
+    {
+      "Date": "Dec 03 2026",
+      "Close": "39.47999954223633",
+      "Adj Close": "39.48",
+      "Volume": "13700"
+    },
+    {
+      "Date": "Dec 04 2026",
+      "Close": "39.04999923706055",
+      "Adj Close": "39.05",
+      "Volume": "28482"
     }
   ]
 }

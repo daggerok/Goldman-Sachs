@@ -2,7 +2,7 @@
   "ticker": "XDSQ",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1426,
+  "totalRows": 1427,
   "headers": [
     "Date",
     "Close",
@@ -2562,9 +2562,15 @@
     },
     {
       "Date": "Dec 03 2026",
-      "Close": "43.1775016784668",
+      "Close": "43.178001403808594",
       "Adj Close": "43.18",
-      "Volume": "4841"
+      "Volume": "4800"
+    },
+    {
+      "Date": "Dec 04 2026",
+      "Close": "42.534000396728516",
+      "Adj Close": "42.53",
+      "Volume": "21910"
     }
   ]
 }

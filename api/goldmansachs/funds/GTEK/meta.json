@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV103849/38149W812/goldman-sachs-future-tech-leaders-equity-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV103849/38149W812/goldman-sachs-future-tech-leaders-equity-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 02 2026",
+    "productPageAsOf": "Dec 03 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV103849/38149W812/goldman-sachs-future-tech-leaders-equity-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GTEK",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-02)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-03)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$48.69",
-    "value": 48.69,
-    "asOfDate": "Dec 02 2026"
+    "display": "$50.21",
+    "value": 50.21,
+    "asOfDate": "Dec 03 2026"
   },
   "marketPrice": {
-    "display": "$48.89",
-    "value": 48.89,
-    "asOfDate": "Dec 02 2026",
+    "display": "$50.47",
+    "value": 50.47,
+    "asOfDate": "Dec 03 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "0.40%",
-    "value": 0.4,
-    "asOfDate": "Dec 02 2026",
+    "display": "0.52%",
+    "value": 0.52,
+    "asOfDate": "Dec 03 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$210.59 M",
-    "value": 210590000,
-    "asOfDate": "Dec 02 2026",
+    "display": "$218.42 M",
+    "value": 218420000,
+    "asOfDate": "Dec 03 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 57,
-    "bidAskMidpoint": 48.85,
+    "bidAskMidpoint": 50.47,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 37,
@@ -72,34 +72,34 @@
     "dividendYield": 0,
     "dividendYieldText": "0.00%",
     "dividendYieldBasis": "official-trailing-12m",
-    "dividendYieldKind": "12 Month Trailing Distribution Rate published on the official fund page as of Oct 31 2026",
+    "dividendYieldKind": "12 Month Trailing Distribution Rate published on the official fund page as of Nov 30 2026",
     "distributionRate": 0,
-    "secYield": -0.27,
-    "secYieldText": "-0.27%",
-    "secYieldKind": "Standardized 30-Day Subsidized Yield published on the official fund page as of Oct 31 2026"
+    "secYield": null,
+    "secYieldText": "—",
+    "secYieldKind": "not published on the official fund page for this fund"
   },
   "returns": {
     "derivedFrom": "official Goldman Sachs fund-page NAV returns (month-end table; performanceAsOf is its date); periods the page does not publish stay null and are never estimated from market prices",
     "monthEnd": {
-      "asOfDate": "Oct 31 2026",
-      "mo1": -11.89,
-      "mo1Text": "-11.89%",
-      "mo3": -4.4,
-      "mo3Text": "-4.40%",
-      "qtd": -17.7,
-      "qtdText": "-17.70%",
-      "ytd": 28.9,
-      "ytdText": "28.90%",
-      "yr1": 24.85,
-      "yr1Text": "24.85%",
-      "yr3": 32.35,
-      "yr3Text": "32.35%",
-      "yr5": 5.13,
-      "yr5Text": "5.13%",
+      "asOfDate": "Nov 30 2026",
+      "mo1": -7.4,
+      "mo1Text": "-7.40%",
+      "mo3": -16.1,
+      "mo3Text": "-16.10%",
+      "qtd": -17.81,
+      "qtdText": "-17.81%",
+      "ytd": 19.37,
+      "ytdText": "19.37%",
+      "yr1": 21.98,
+      "yr1Text": "21.98%",
+      "yr3": 22.28,
+      "yr3Text": "22.28%",
+      "yr5": 4.29,
+      "yr5Text": "4.29%",
       "yr10": null,
       "yr10Text": "—",
-      "sinceInception": 5.05,
-      "sinceInceptionText": "5.05%"
+      "sinceInception": 3.44,
+      "sinceInceptionText": "3.44%"
     },
     "quarterEnd": {
       "asOfDate": "Sep 30 2026",
@@ -113,23 +113,23 @@
   },
   "officialMarketPriceReturns": {
     "monthEnd": {
-      "asOfDate": "Oct 31 2026",
-      "mo1": -13.02,
-      "mo1Text": "-13.02%",
-      "mo3": -5.29,
-      "mo3Text": "-5.29%",
-      "ytd": 27.74,
-      "ytdText": "27.74%",
-      "yr1": 23.82,
-      "yr1Text": "23.82%",
-      "yr3": 31.91,
-      "yr3Text": "31.91%",
-      "yr5": 4.89,
-      "yr5Text": "4.89%",
+      "asOfDate": "Nov 30 2026",
+      "mo1": -6.44,
+      "mo1Text": "-6.44%",
+      "mo3": -15.86,
+      "mo3Text": "-15.86%",
+      "ytd": 19.51,
+      "ytdText": "19.51%",
+      "yr1": 21.13,
+      "yr1Text": "21.13%",
+      "yr3": 22.33,
+      "yr3Text": "22.33%",
+      "yr5": 4.25,
+      "yr5Text": "4.25%",
       "yr10": null,
       "yr10Text": "—",
-      "sinceInception": 4.81,
-      "sinceInceptionText": "4.81%"
+      "sinceInception": 3.41,
+      "sinceInceptionText": "3.41%"
     },
     "quarterEnd": {
       "asOfDate": "Sep 30 2026",
@@ -180,49 +180,49 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 02 2026",
-    "asOf": "Dec 02 2026",
-    "top10Pct": 29.6,
+    "asOfDate": "Dec 03 2026",
+    "asOf": "Dec 03 2026",
+    "top10Pct": 29.72,
     "rows": [
       {
         "name": "Cloudflare Inc",
-        "weight": 3.6
+        "weight": 3.96
       },
       {
         "name": "SK Square Co Ltd",
-        "weight": 3.41
-      },
-      {
-        "name": "MediaTek Inc",
-        "weight": 3.04
+        "weight": 3.38
       },
       {
         "name": "ASE Technology Holding Co Ltd",
-        "weight": 3.03
+        "weight": 3.07
       },
       {
-        "name": "Amphenol Corp",
-        "weight": 2.94
-      },
-      {
-        "name": "Motorola Solutions Inc",
-        "weight": 2.91
+        "name": "MediaTek Inc",
+        "weight": 3.01
       },
       {
         "name": "Jentech Precision Industrial Co Ltd",
+        "weight": 2.92
+      },
+      {
+        "name": "Amphenol Corp",
         "weight": 2.86
       },
       {
-        "name": "Snowflake Inc",
-        "weight": 2.74
-      },
-      {
-        "name": "Spotify Technology SA",
-        "weight": 2.54
+        "name": "Motorola Solutions Inc",
+        "weight": 2.85
       },
       {
         "name": "Elite Material Co Ltd",
-        "weight": 2.53
+        "weight": 2.71
+      },
+      {
+        "name": "Snowflake Inc",
+        "weight": 2.52
+      },
+      {
+        "name": "Spotify Technology SA",
+        "weight": 2.44
       }
     ]
   },
@@ -231,10 +231,10 @@
       "holdings/001.json"
     ],
     "pageSize": 250,
-    "totalRows": 65,
-    "asOfDate": "2026-12-02",
-    "asOf": "Dec 02 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-02)",
+    "totalRows": 64,
+    "asOfDate": "2026-12-03",
+    "asOf": "Dec 03 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-03)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
     "publishedTotalHoldings": 57
   },
@@ -244,8 +244,8 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1309,
-    "asOf": "Dec 02 2026",
+    "totalRows": 1311,
+    "asOf": "Dec 04 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

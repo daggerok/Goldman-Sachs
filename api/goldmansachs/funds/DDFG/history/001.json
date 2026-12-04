@@ -2,7 +2,7 @@
   "ticker": "DDFG",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 87,
+  "totalRows": 88,
   "headers": [
     "Date",
     "Close",
@@ -528,9 +528,15 @@
     },
     {
       "Date": "Dec 03 2026",
-      "Close": "19.37150001525879",
+      "Close": "19.3700008392334",
       "Adj Close": "19.37",
-      "Volume": "19205"
+      "Volume": "19200"
+    },
+    {
+      "Date": "Dec 04 2026",
+      "Close": "19.263900756835938",
+      "Adj Close": "19.26",
+      "Volume": "15325"
     }
   ]
 }

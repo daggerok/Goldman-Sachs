@@ -2,7 +2,7 @@
   "ticker": "NBFR",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 197,
+  "totalRows": 198,
   "headers": [
     "Date",
     "Close",
@@ -1188,9 +1188,15 @@
     },
     {
       "Date": "Dec 03 2026",
-      "Close": "25.044300079345703",
+      "Close": "25.040000915527344",
       "Adj Close": "25.04",
-      "Volume": "8923"
+      "Volume": "8900"
+    },
+    {
+      "Date": "Dec 04 2026",
+      "Close": "24.642200469970703",
+      "Adj Close": "24.64",
+      "Volume": "1617"
     }
   ]
 }

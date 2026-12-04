@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV104572/38150W206/goldman-sachs-market-beta-total-international-equity-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV104572/38150W206/goldman-sachs-market-beta-total-international-equity-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 02 2026",
+    "productPageAsOf": "Dec 03 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV104572/38150W206/goldman-sachs-market-beta-total-international-equity-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GXUS",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-02)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-03)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$59.28",
-    "value": 59.28,
-    "asOfDate": "Dec 02 2026"
+    "display": "$59.62",
+    "value": 59.62,
+    "asOfDate": "Dec 03 2026"
   },
   "marketPrice": {
-    "display": "$59.38",
-    "value": 59.38,
-    "asOfDate": "Dec 02 2026",
+    "display": "$59.56",
+    "value": 59.56,
+    "asOfDate": "Dec 03 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "0.17%",
-    "value": 0.17,
-    "asOfDate": "Dec 02 2026",
+    "display": "-0.09%",
+    "value": -0.09,
+    "asOfDate": "Dec 03 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$599.06 M",
-    "value": 599060000,
-    "asOfDate": "Dec 02 2026",
+    "display": "$602.44 M",
+    "value": 602440000,
+    "asOfDate": "Dec 03 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
-    "publishedTotalHoldings": 2720,
-    "bidAskMidpoint": 59.36,
+    "publishedTotalHoldings": 2719,
+    "bidAskMidpoint": 59.57,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 48,
@@ -86,8 +86,8 @@
       "mo1Text": "-2.88%",
       "mo3": -2.7,
       "mo3Text": "-2.70%",
-      "qtd": -4.5,
-      "qtdText": "-4.50%",
+      "qtd": -5.16,
+      "qtdText": "-5.16%",
       "ytd": 10.73,
       "ytdText": "10.73%",
       "yr1": 13.91,
@@ -216,49 +216,49 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 02 2026",
-    "asOf": "Dec 02 2026",
-    "top10Pct": 14.16,
+    "asOfDate": "Dec 03 2026",
+    "asOf": "Dec 03 2026",
+    "top10Pct": 14.24,
     "rows": [
       {
         "name": "Taiwan Semiconductor Manufacturing Co Ltd",
-        "weight": 4.6
+        "weight": 4.59
       },
       {
         "name": "Samsung Electronics Co Ltd",
-        "weight": 1.88
+        "weight": 1.93
       },
       {
         "name": "SK hynix Inc",
-        "weight": 1.54
+        "weight": 1.59
       },
       {
         "name": "ASML Holding NV",
-        "weight": 1.36
+        "weight": 1.41
       },
       {
         "name": "Roche Holding AG",
-        "weight": 0.93
+        "weight": 0.92
       },
       {
         "name": "HSBC Holdings PLC",
-        "weight": 0.79
-      },
-      {
-        "name": "Shell PLC",
         "weight": 0.78
       },
       {
-        "name": "AstraZeneca PLC",
+        "name": "Shell PLC",
         "weight": 0.77
+      },
+      {
+        "name": "AstraZeneca PLC",
+        "weight": 0.76
       },
       {
         "name": "Novartis AG",
-        "weight": 0.77
+        "weight": 0.76
       },
       {
         "name": "Tencent Holdings Ltd",
-        "weight": 0.74
+        "weight": 0.73
       }
     ]
   },
@@ -278,20 +278,20 @@
       "holdings/012.json"
     ],
     "pageSize": 250,
-    "totalRows": 2755,
-    "asOfDate": "2026-12-02",
-    "asOf": "Dec 02 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-02)",
+    "totalRows": 2754,
+    "asOfDate": "2026-12-03",
+    "asOf": "Dec 03 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-03)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
-    "publishedTotalHoldings": 2720
+    "publishedTotalHoldings": 2719
   },
   "history": {
     "pages": [
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 872,
-    "asOf": "Dec 02 2026",
+    "totalRows": 874,
+    "asOf": "Dec 04 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

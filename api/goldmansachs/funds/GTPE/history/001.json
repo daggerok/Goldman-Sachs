@@ -2,7 +2,7 @@
   "ticker": "GTPE",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 279,
+  "totalRows": 281,
   "headers": [
     "Date",
     "Close",
@@ -1683,6 +1683,18 @@
       "Close": "57.03099822998047",
       "Adj Close": "57.03",
       "Volume": "11700"
+    },
+    {
+      "Date": "Dec 03 2026",
+      "Close": "57.183998107910156",
+      "Adj Close": "57.18",
+      "Volume": "9000"
+    },
+    {
+      "Date": "Dec 04 2026",
+      "Close": "56.52090072631836",
+      "Adj Close": "56.52",
+      "Volume": "4152"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "ZAUG",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 588,
+  "totalRows": 589,
   "headers": [
     "Date",
     "Close",
@@ -3534,9 +3534,15 @@
     },
     {
       "Date": "Dec 03 2026",
-      "Close": "27.83289909362793",
+      "Close": "27.83300018310547",
       "Adj Close": "27.83",
-      "Volume": "6128"
+      "Volume": "6100"
+    },
+    {
+      "Date": "Dec 04 2026",
+      "Close": "27.709999084472656",
+      "Adj Close": "27.71",
+      "Volume": "5806"
     }
   ]
 }

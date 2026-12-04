@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV102746/381430453/goldman-sachs-access-high-yield-corporate-bond-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV102746/381430453/goldman-sachs-access-high-yield-corporate-bond-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 02 2026",
+    "productPageAsOf": "Dec 03 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV102746/381430453/goldman-sachs-access-high-yield-corporate-bond-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GHYB",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-02)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-03)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$42.65",
-    "value": 42.65,
-    "asOfDate": "Dec 02 2026"
+    "display": "$42.64",
+    "value": 42.64,
+    "asOfDate": "Dec 03 2026"
   },
   "marketPrice": {
-    "display": "$42.69",
-    "value": 42.69,
-    "asOfDate": "Dec 02 2026",
+    "display": "$42.66",
+    "value": 42.66,
+    "asOfDate": "Dec 03 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "0.09%",
-    "value": 0.09,
-    "asOfDate": "Dec 02 2026",
+    "display": "0.05%",
+    "value": 0.05,
+    "asOfDate": "Dec 03 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$127.95 M",
-    "value": 127950000,
-    "asOfDate": "Dec 02 2026",
+    "display": "$123.65 M",
+    "value": 123650000,
+    "asOfDate": "Dec 03 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
-    "publishedTotalHoldings": 859,
-    "bidAskMidpoint": 42.68,
+    "publishedTotalHoldings": 838,
+    "bidAskMidpoint": 42.67,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 13,
@@ -86,8 +86,8 @@
       "mo1Text": "0.42%",
       "mo3": -1.09,
       "mo3Text": "-1.09%",
-      "qtd": -0.42,
-      "qtdText": "-0.42%",
+      "qtd": -0.47,
+      "qtdText": "-0.47%",
       "ytd": 0.3,
       "ytdText": "0.30%",
       "yr1": 1.35,
@@ -600,8 +600,8 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 02 2026",
-    "asOf": "Dec 02 2026",
+    "asOfDate": "Dec 03 2026",
+    "asOf": "Dec 03 2026",
     "top10Pct": 5.07,
     "rows": [
       {
@@ -654,12 +654,12 @@
       "holdings/004.json"
     ],
     "pageSize": 250,
-    "totalRows": 861,
-    "asOfDate": "2026-12-02",
-    "asOf": "Dec 02 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-02)",
+    "totalRows": 840,
+    "asOfDate": "2026-12-03",
+    "asOf": "Dec 03 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-03)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
-    "publishedTotalHoldings": 859
+    "publishedTotalHoldings": 838
   },
   "history": {
     "pages": [
@@ -668,8 +668,8 @@
       "history/003.json"
     ],
     "pageSize": 1000,
-    "totalRows": 2310,
-    "asOf": "Dec 02 2026",
+    "totalRows": 2312,
+    "asOf": "Dec 04 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

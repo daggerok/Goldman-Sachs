@@ -2,7 +2,7 @@
   "ticker": "BNOV",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1780,
+  "totalRows": 1782,
   "headers": [
     "Date",
     "Close",
@@ -4689,6 +4689,18 @@
       "Close": "47.89799880981445",
       "Adj Close": "47.9",
       "Volume": "1800"
+    },
+    {
+      "Date": "Dec 03 2026",
+      "Close": "47.85499954223633",
+      "Adj Close": "47.85",
+      "Volume": "11000"
+    },
+    {
+      "Date": "Dec 04 2026",
+      "Close": "47.439998626708984",
+      "Adj Close": "47.44",
+      "Volume": "4984"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "BSEP",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1823,
+  "totalRows": 1825,
   "headers": [
     "Date",
     "Close",
@@ -4947,6 +4947,18 @@
       "Close": "52.909000396728516",
       "Adj Close": "52.91",
       "Volume": "36300"
+    },
+    {
+      "Date": "Dec 03 2026",
+      "Close": "52.869998931884766",
+      "Adj Close": "52.87",
+      "Volume": "9200"
+    },
+    {
+      "Date": "Dec 04 2026",
+      "Close": "52.344200134277344",
+      "Adj Close": "52.34",
+      "Volume": "8496"
     }
   ]
 }

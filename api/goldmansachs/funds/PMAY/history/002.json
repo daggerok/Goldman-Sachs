@@ -2,7 +2,7 @@
   "ticker": "PMAY",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1657,
+  "totalRows": 1658,
   "headers": [
     "Date",
     "Close",
@@ -3948,9 +3948,15 @@
     },
     {
       "Date": "Dec 03 2026",
-      "Close": "41.742801666259766",
+      "Close": "41.74300003051758",
       "Adj Close": "41.74",
-      "Volume": "11572"
+      "Volume": "11600"
+    },
+    {
+      "Date": "Dec 04 2026",
+      "Close": "41.42530059814453",
+      "Adj Close": "41.43",
+      "Volume": "7592"
     }
   ]
 }

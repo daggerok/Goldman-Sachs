@@ -2,7 +2,7 @@
   "ticker": "XBAP",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1425,
+  "totalRows": 1427,
   "headers": [
     "Date",
     "Close",
@@ -2559,6 +2559,18 @@
       "Close": "43.231998443603516",
       "Adj Close": "43.23",
       "Volume": "7700"
+    },
+    {
+      "Date": "Dec 03 2026",
+      "Close": "43.26499938964844",
+      "Adj Close": "43.26",
+      "Volume": "2200"
+    },
+    {
+      "Date": "Dec 04 2026",
+      "Close": "43.006900787353516",
+      "Adj Close": "43.01",
+      "Volume": "1112"
     }
   ]
 }

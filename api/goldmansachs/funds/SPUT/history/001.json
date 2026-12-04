@@ -2,7 +2,7 @@
   "ticker": "SPUT",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 433,
+  "totalRows": 435,
   "headers": [
     "Date",
     "Close",
@@ -2607,6 +2607,18 @@
       "Close": "27.298999786376953",
       "Adj Close": "27.3",
       "Volume": "100"
+    },
+    {
+      "Date": "Dec 03 2026",
+      "Close": "27.32900047302246",
+      "Adj Close": "27.33",
+      "Volume": "8300"
+    },
+    {
+      "Date": "Dec 04 2026",
+      "Close": "27.157899856567383",
+      "Adj Close": "27.16",
+      "Volume": "1021"
     }
   ]
 }

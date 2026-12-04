@@ -2,7 +2,7 @@
   "ticker": "GSEW",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2316,
+  "totalRows": 2318,
   "headers": [
     "Date",
     "Close",
@@ -1905,6 +1905,18 @@
       "Close": "97.2699966430664",
       "Adj Close": "97.27",
       "Volume": "225100"
+    },
+    {
+      "Date": "Dec 03 2026",
+      "Close": "97.72000122070312",
+      "Adj Close": "97.72",
+      "Volume": "493100"
+    },
+    {
+      "Date": "Dec 04 2026",
+      "Close": "97.13999938964844",
+      "Adj Close": "97.14",
+      "Volume": "187828"
     }
   ]
 }

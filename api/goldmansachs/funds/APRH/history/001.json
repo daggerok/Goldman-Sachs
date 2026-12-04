@@ -2,7 +2,7 @@
   "ticker": "APRH",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 921,
+  "totalRows": 923,
   "headers": [
     "Date",
     "Close",
@@ -5535,6 +5535,18 @@
       "Close": "24.959999084472656",
       "Adj Close": "24.96",
       "Volume": "4500"
+    },
+    {
+      "Date": "Dec 03 2026",
+      "Close": "24.96500015258789",
+      "Adj Close": "24.97",
+      "Volume": "9000"
+    },
+    {
+      "Date": "Dec 04 2026",
+      "Close": "24.934999465942383",
+      "Adj Close": "24.93",
+      "Volume": "596"
     }
   ]
 }

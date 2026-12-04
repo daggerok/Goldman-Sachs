@@ -2,7 +2,7 @@
   "ticker": "AJAN",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 734,
+  "totalRows": 735,
   "headers": [
     "Date",
     "Close",
@@ -4412,7 +4412,13 @@
       "Date": "Dec 03 2026",
       "Close": "28.60099983215332",
       "Adj Close": "28.6",
-      "Volume": "1865"
+      "Volume": "1900"
+    },
+    {
+      "Date": "Dec 04 2026",
+      "Close": "28.531299591064453",
+      "Adj Close": "28.53",
+      "Volume": "1180"
     }
   ]
 }

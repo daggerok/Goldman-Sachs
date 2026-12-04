@@ -2,7 +2,7 @@
   "ticker": "IFLR",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 260,
+  "totalRows": 261,
   "headers": [
     "Date",
     "Close",
@@ -1566,9 +1566,15 @@
     },
     {
       "Date": "Dec 03 2026",
-      "Close": "51.71860122680664",
+      "Close": "51.71900177001953",
       "Adj Close": "51.72",
-      "Volume": "7024"
+      "Volume": "7000"
+    },
+    {
+      "Date": "Dec 04 2026",
+      "Close": "51.584999084472656",
+      "Adj Close": "51.58",
+      "Volume": "8941"
     }
   ]
 }

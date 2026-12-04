@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV102787/381430438/goldman-sachs-equal-weight-u-s-large-cap-equity-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV102787/381430438/goldman-sachs-equal-weight-u-s-large-cap-equity-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 02 2026",
+    "productPageAsOf": "Dec 03 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV102787/381430438/goldman-sachs-equal-weight-u-s-large-cap-equity-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GSEW",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-02)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-03)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$97.28",
-    "value": 97.28,
-    "asOfDate": "Dec 02 2026"
+    "display": "$97.69",
+    "value": 97.69,
+    "asOfDate": "Dec 03 2026"
   },
   "marketPrice": {
-    "display": "$97.27",
-    "value": 97.27,
-    "asOfDate": "Dec 02 2026",
+    "display": "$97.72",
+    "value": 97.72,
+    "asOfDate": "Dec 03 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "-0.01%",
-    "value": -0.01,
-    "asOfDate": "Dec 02 2026",
+    "display": "0.03%",
+    "value": 0.03,
+    "asOfDate": "Dec 03 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$2.21 B",
-    "value": 2208220000,
-    "asOfDate": "Dec 02 2026",
+    "display": "$2.22 B",
+    "value": 2217650000,
+    "asOfDate": "Dec 03 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 494,
-    "bidAskMidpoint": 97.29,
+    "bidAskMidpoint": 97.68,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 48,
@@ -86,8 +86,8 @@
       "mo1Text": "3.74%",
       "mo3": 2.26,
       "mo3Text": "2.26%",
-      "qtd": 3.79,
-      "qtdText": "3.79%",
+      "qtd": 3.65,
+      "qtdText": "3.65%",
       "ytd": 14.65,
       "ytdText": "14.65%",
       "yr1": 15.78,
@@ -308,49 +308,49 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 02 2026",
-    "asOf": "Dec 02 2026",
-    "top10Pct": 2.1,
+    "asOfDate": "Dec 03 2026",
+    "asOf": "Dec 03 2026",
+    "top10Pct": 2.34,
     "rows": [
       {
-        "name": "Astera Labs Inc",
-        "weight": 0.21
-      },
-      {
-        "name": "Crowdstrike Holdings Inc",
-        "weight": 0.21
-      },
-      {
-        "name": "Zscaler Inc",
-        "weight": 0.21
-      },
-      {
-        "name": "Axon Enterprise Inc",
-        "weight": 0.21
-      },
-      {
-        "name": "Dollar Tree Inc",
-        "weight": 0.21
-      },
-      {
-        "name": "HP Inc",
-        "weight": 0.21
-      },
-      {
-        "name": "Target Corp",
-        "weight": 0.21
+        "name": "Biogen Inc",
+        "weight": 0.24
       },
       {
         "name": "Rubrik Inc",
-        "weight": 0.21
+        "weight": 0.24
       },
       {
-        "name": "Dollar General Corp",
-        "weight": 0.21
+        "name": "F5 Inc",
+        "weight": 0.24
       },
       {
-        "name": "Cardinal Health Inc",
-        "weight": 0.21
+        "name": "Zscaler Inc",
+        "weight": 0.24
+      },
+      {
+        "name": "Crowdstrike Holdings Inc",
+        "weight": 0.24
+      },
+      {
+        "name": "Palo Alto Networks Inc",
+        "weight": 0.23
+      },
+      {
+        "name": "Cloudflare Inc",
+        "weight": 0.23
+      },
+      {
+        "name": "Sandisk Corp",
+        "weight": 0.23
+      },
+      {
+        "name": "Fortinet Inc",
+        "weight": 0.23
+      },
+      {
+        "name": "Entegris Inc",
+        "weight": 0.22
       }
     ]
   },
@@ -361,9 +361,9 @@
     ],
     "pageSize": 250,
     "totalRows": 495,
-    "asOfDate": "2026-12-02",
-    "asOf": "Dec 02 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-02)",
+    "asOfDate": "2026-12-03",
+    "asOf": "Dec 03 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-03)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
     "publishedTotalHoldings": 494
   },
@@ -374,8 +374,8 @@
       "history/003.json"
     ],
     "pageSize": 1000,
-    "totalRows": 2316,
-    "asOf": "Dec 02 2026",
+    "totalRows": 2318,
+    "asOf": "Dec 04 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

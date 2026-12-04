@@ -2,7 +2,7 @@
   "ticker": "GIGL",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 362,
+  "totalRows": 364,
   "headers": [
     "Date",
     "Close",
@@ -2181,6 +2181,18 @@
       "Close": "48.31700134277344",
       "Adj Close": "48.32",
       "Volume": "106600"
+    },
+    {
+      "Date": "Dec 03 2026",
+      "Close": "48.3849983215332",
+      "Adj Close": "48.38",
+      "Volume": "115400"
+    },
+    {
+      "Date": "Dec 04 2026",
+      "Close": "48.5",
+      "Adj Close": "48.5",
+      "Volume": "58240"
     }
   ]
 }

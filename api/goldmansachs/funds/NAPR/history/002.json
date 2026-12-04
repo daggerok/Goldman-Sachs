@@ -2,7 +2,7 @@
   "ticker": "NAPR",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1677,
+  "totalRows": 1679,
   "headers": [
     "Date",
     "Close",
@@ -4071,6 +4071,18 @@
       "Close": "60.005001068115234",
       "Adj Close": "60.01",
       "Volume": "3100"
+    },
+    {
+      "Date": "Dec 03 2026",
+      "Close": "60.15999984741211",
+      "Adj Close": "60.16",
+      "Volume": "3200"
+    },
+    {
+      "Date": "Dec 04 2026",
+      "Close": "59.548099517822266",
+      "Adj Close": "59.55",
+      "Volume": "2834"
     }
   ]
 }

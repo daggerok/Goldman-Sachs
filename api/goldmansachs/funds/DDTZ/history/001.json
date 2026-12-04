@@ -2,7 +2,7 @@
   "ticker": "DDTZ",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 129,
+  "totalRows": 131,
   "headers": [
     "Date",
     "Close",
@@ -783,6 +783,18 @@
       "Close": "19.479999542236328",
       "Adj Close": "19.48",
       "Volume": "1400"
+    },
+    {
+      "Date": "Dec 03 2026",
+      "Close": "19.479999542236328",
+      "Adj Close": "19.48",
+      "Volume": "100"
+    },
+    {
+      "Date": "Dec 04 2026",
+      "Close": "19.297199249267578",
+      "Adj Close": "19.3",
+      "Volume": "7201"
     }
   ]
 }

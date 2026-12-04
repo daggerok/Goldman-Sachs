@@ -2,7 +2,7 @@
   "ticker": "ACEI",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 299,
+  "totalRows": 301,
   "headers": [
     "Date",
     "Close",
@@ -1803,6 +1803,18 @@
       "Close": "22.389999389648438",
       "Adj Close": "22.39",
       "Volume": "20900"
+    },
+    {
+      "Date": "Dec 03 2026",
+      "Close": "22.299999237060547",
+      "Adj Close": "22.3",
+      "Volume": "25900"
+    },
+    {
+      "Date": "Dec 04 2026",
+      "Close": "21.760000228881836",
+      "Adj Close": "21.76",
+      "Volume": "11587"
     }
   ]
 }

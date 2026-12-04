@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV109041/38149W465/goldman-sachs-corporate-bond-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV109041/38149W465/goldman-sachs-corporate-bond-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 02 2026",
+    "productPageAsOf": "Dec 03 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV109041/38149W465/goldman-sachs-corporate-bond-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GIGL",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-02)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-03)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$48.27",
-    "value": 48.27,
-    "asOfDate": "Dec 02 2026"
+    "display": "$48.31",
+    "value": 48.31,
+    "asOfDate": "Dec 03 2026"
   },
   "marketPrice": {
-    "display": "$48.32",
-    "value": 48.32,
-    "asOfDate": "Dec 02 2026",
+    "display": "$48.39",
+    "value": 48.39,
+    "asOfDate": "Dec 03 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "0.10%",
-    "value": 0.1,
-    "asOfDate": "Dec 02 2026",
+    "display": "0.16%",
+    "value": 0.16,
+    "asOfDate": "Dec 03 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$721.70 M",
-    "value": 721700000,
-    "asOfDate": "Dec 02 2026",
+    "display": "$725.91 M",
+    "value": 725910000,
+    "asOfDate": "Dec 03 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
-    "publishedTotalHoldings": 767,
-    "bidAskMidpoint": 48.34,
+    "publishedTotalHoldings": 768,
+    "bidAskMidpoint": 48.39,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 54,
@@ -86,8 +86,8 @@
       "mo1Text": "2.17%",
       "mo3": -0.38,
       "mo3Text": "-0.38%",
-      "qtd": 1.32,
-      "qtdText": "1.32%",
+      "qtd": 1.7,
+      "qtdText": "1.70%",
       "ytd": -1.08,
       "ytdText": "-1.08%",
       "yr1": -0.69,
@@ -232,9 +232,9 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 02 2026",
-    "asOf": "Dec 02 2026",
-    "top10Pct": 5.04,
+    "asOfDate": "Dec 03 2026",
+    "asOf": "Dec 03 2026",
+    "top10Pct": 5.03,
     "rows": [
       {
         "name": "BACARDI LIMITED 4.7% 15 MAY 2028-28 144A",
@@ -262,7 +262,7 @@
       },
       {
         "name": "ALLY FINANCIAL INC. 5.737% 15 MAY 2029-28",
-        "weight": 0.48
+        "weight": 0.47
       },
       {
         "name": "MEXICAN GOVT 6.35% 09 FEB 2035",
@@ -286,20 +286,20 @@
       "holdings/004.json"
     ],
     "pageSize": 250,
-    "totalRows": 783,
-    "asOfDate": "2026-12-02",
-    "asOf": "Dec 02 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-02)",
+    "totalRows": 784,
+    "asOfDate": "2026-12-03",
+    "asOf": "Dec 03 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-03)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
-    "publishedTotalHoldings": 767
+    "publishedTotalHoldings": 768
   },
   "history": {
     "pages": [
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 362,
-    "asOf": "Dec 02 2026",
+    "totalRows": 364,
+    "asOf": "Dec 04 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

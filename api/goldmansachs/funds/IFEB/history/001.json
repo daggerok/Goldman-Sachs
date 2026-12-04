@@ -2,7 +2,7 @@
   "ticker": "IFEB",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 713,
+  "totalRows": 714,
   "headers": [
     "Date",
     "Close",
@@ -4284,9 +4284,15 @@
     },
     {
       "Date": "Dec 03 2026",
-      "Close": "30.901899337768555",
+      "Close": "30.902000427246094",
       "Adj Close": "30.9",
-      "Volume": "6989"
+      "Volume": "7000"
+    },
+    {
+      "Date": "Dec 04 2026",
+      "Close": "30.90999984741211",
+      "Adj Close": "30.91",
+      "Volume": "494603"
     }
   ]
 }

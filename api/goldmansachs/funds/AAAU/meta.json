@@ -7,7 +7,7 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV103623/38150K103/goldman-sachs-physical-gold-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV103623/38150K103/goldman-sachs-physical-gold-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 02 2026",
+    "productPageAsOf": "Dec 03 2026",
     "holdingsDownload": null,
     "distributionsDownload": null,
     "navHistoryDownload": null,
@@ -35,35 +35,35 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$36.02",
-    "value": 36.02,
-    "asOfDate": "Dec 02 2026"
+    "display": "$37.09",
+    "value": 37.09,
+    "asOfDate": "Dec 03 2026"
   },
   "marketPrice": {
-    "display": "$36.07",
-    "value": 36.07,
-    "asOfDate": "Dec 02 2026",
+    "display": "$36.86",
+    "value": 36.86,
+    "asOfDate": "Dec 03 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "0.14%",
-    "value": 0.14,
-    "asOfDate": "Dec 02 2026",
+    "display": "-0.62%",
+    "value": -0.62,
+    "asOfDate": "Dec 03 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$2.29 B",
-    "value": 2289300000,
-    "asOfDate": "Dec 02 2026",
+    "display": "$2.36 B",
+    "value": 2357420000,
+    "asOfDate": "Dec 03 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": null,
-    "bidAskMidpoint": 36.08,
-    "lbmaGoldPrice": 3631.7,
-    "lbmaGoldPriceAsOf": "Dec 01 2026",
+    "bidAskMidpoint": 36.86,
+    "lbmaGoldPrice": 3656.25,
+    "lbmaGoldPriceAsOf": "Dec 02 2026",
     "premiumDays": 32,
     "atNavDays": 1,
     "discountDays": 31
@@ -72,7 +72,7 @@
     "dividendYield": 0,
     "dividendYieldText": "0.00%",
     "dividendYieldBasis": "official-trailing-12m",
-    "dividendYieldKind": "12 Month Trailing Distribution Rate published on the official fund page as of Oct 31 2026",
+    "dividendYieldKind": "12 Month Trailing Distribution Rate published on the official fund page as of Nov 30 2026",
     "distributionRate": 0,
     "secYield": null,
     "secYieldText": "—",
@@ -81,25 +81,25 @@
   "returns": {
     "derivedFrom": "official Goldman Sachs fund-page NAV returns (month-end table; performanceAsOf is its date); periods the page does not publish stay null and are never estimated from market prices",
     "monthEnd": {
-      "asOfDate": "Oct 31 2026",
-      "mo1": -6.32,
-      "mo1Text": "-6.32%",
-      "mo3": -2.87,
-      "mo3Text": "-2.87%",
-      "qtd": -12.35,
-      "qtdText": "-12.35%",
-      "ytd": -9.29,
-      "ytdText": "-9.29%",
-      "yr1": -2.63,
-      "yr1Text": "-2.63%",
-      "yr3": 24.9,
-      "yr3Text": "24.90%",
-      "yr5": 16.99,
-      "yr5Text": "16.99%",
+      "asOfDate": "Nov 30 2026",
+      "mo1": -6.66,
+      "mo1Text": "-6.66%",
+      "mo3": -19.97,
+      "mo3Text": "-19.97%",
+      "qtd": -9.33,
+      "qtdText": "-9.33%",
+      "ytd": -15.34,
+      "ytdText": "-15.34%",
+      "yr1": -13,
+      "yr1Text": "-13.00%",
+      "yr3": 21.29,
+      "yr3Text": "21.29%",
+      "yr5": 14.93,
+      "yr5Text": "14.93%",
       "yr10": null,
       "yr10Text": "—",
-      "sinceInception": 14.83,
-      "sinceInceptionText": "14.83%"
+      "sinceInception": 13.73,
+      "sinceInceptionText": "13.73%"
     },
     "quarterEnd": {
       "asOfDate": "Sep 30 2026",
@@ -113,23 +113,23 @@
   },
   "officialMarketPriceReturns": {
     "monthEnd": {
-      "asOfDate": "Oct 31 2026",
-      "mo1": -6.57,
-      "mo1Text": "-6.57%",
-      "mo3": -4.16,
-      "mo3Text": "-4.16%",
-      "ytd": -10.06,
-      "ytdText": "-10.06%",
-      "yr1": -3.06,
-      "yr1Text": "-3.06%",
-      "yr3": 24.82,
-      "yr3Text": "24.82%",
-      "yr5": 16.63,
-      "yr5Text": "16.63%",
+      "asOfDate": "Nov 30 2026",
+      "mo1": -6.69,
+      "mo1Text": "-6.69%",
+      "mo3": -18.62,
+      "mo3Text": "-18.62%",
+      "ytd": -16.08,
+      "ytdText": "-16.08%",
+      "yr1": -14.19,
+      "yr1Text": "-14.19%",
+      "yr3": 20.96,
+      "yr3Text": "20.96%",
+      "yr5": 15.18,
+      "yr5Text": "15.18%",
       "yr10": null,
       "yr10Text": "—",
-      "sinceInception": 14.72,
-      "sinceInceptionText": "14.72%"
+      "sinceInception": 13.62,
+      "sinceInceptionText": "13.62%"
     },
     "quarterEnd": {
       "asOfDate": "Sep 30 2026",
@@ -178,8 +178,8 @@
       "history/003.json"
     ],
     "pageSize": 1000,
-    "totalRows": 2086,
-    "asOf": "Dec 02 2026",
+    "totalRows": 2088,
+    "asOf": "Dec 04 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

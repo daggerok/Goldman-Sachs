@@ -2,7 +2,7 @@
   "ticker": "IMAY",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 650,
+  "totalRows": 652,
   "headers": [
     "Date",
     "Close",
@@ -3909,6 +3909,18 @@
       "Close": "31.53700065612793",
       "Adj Close": "31.54",
       "Volume": "2300"
+    },
+    {
+      "Date": "Dec 03 2026",
+      "Close": "31.506999969482422",
+      "Adj Close": "31.51",
+      "Volume": "100"
+    },
+    {
+      "Date": "Dec 04 2026",
+      "Close": "31.45680046081543",
+      "Adj Close": "31.46",
+      "Volume": "1886"
     }
   ]
 }

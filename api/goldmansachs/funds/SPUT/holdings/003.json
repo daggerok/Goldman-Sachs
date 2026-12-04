@@ -2,7 +2,7 @@
   "ticker": "SPUT",
   "page": 3,
   "pageSize": 250,
-  "totalRows": 503,
+  "totalRows": 504,
   "headers": [
     "Name",
     "Ticker",
@@ -18,11 +18,24 @@
   ],
   "rows": [
     {
+      "Name": "Liberty Media Corp",
+      "Ticker": "FWONA",
+      "Identifier": "531229771",
+      "Weight": "0",
+      "Market Value": "317.64",
+      "Shares Held": "3",
+      "Asset Category": "",
+      "Coupon": "",
+      "Maturity": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
       "Name": "Lennar Corp",
       "Ticker": "LEN/B",
       "Identifier": "526057302",
       "Weight": "0",
-      "Market Value": "77.23",
+      "Market Value": "76.87",
       "Shares Held": "1",
       "Asset Category": "",
       "Coupon": "",
@@ -44,12 +57,12 @@
       "SEDOL": ""
     },
     {
-      "Name": "XSP US 12/03/26 P730",
+      "Name": "CBOE MIN PUT OPT 12/26 725",
       "Ticker": "-",
-      "Identifier": "XSP 261203P00730000",
-      "Weight": "-0.05",
-      "Market Value": "-7700",
-      "Shares Held": "-220",
+      "Identifier": "XSP 261204P00725000",
+      "Weight": "-0.02",
+      "Market Value": "-3315",
+      "Shares Held": "-221",
       "Asset Category": "",
       "Coupon": "",
       "Maturity": "",

@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV109407/38149W457/goldman-sachs-msci-world-private-equity-return-tracker-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV109407/38149W457/goldman-sachs-msci-world-private-equity-return-tracker-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 02 2026",
+    "productPageAsOf": "Dec 03 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV109407/38149W457/goldman-sachs-msci-world-private-equity-return-tracker-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GTPE",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-02)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-03)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "not available",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$56.82",
-    "value": 56.82,
-    "asOfDate": "Dec 02 2026"
+    "display": "$57.12",
+    "value": 57.12,
+    "asOfDate": "Dec 03 2026"
   },
   "marketPrice": {
-    "display": "$57.03",
-    "value": 57.03,
-    "asOfDate": "Dec 02 2026",
+    "display": "$57.18",
+    "value": 57.18,
+    "asOfDate": "Dec 03 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "0.37%",
-    "value": 0.37,
-    "asOfDate": "Dec 02 2026",
+    "display": "0.11%",
+    "value": 0.11,
+    "asOfDate": "Dec 03 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$90.91 M",
-    "value": 90910000,
-    "asOfDate": "Dec 02 2026",
+    "display": "$91.39 M",
+    "value": 91390000,
+    "asOfDate": "Dec 03 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 1503,
-    "bidAskMidpoint": 57.02,
+    "bidAskMidpoint": 57.2,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 53,
@@ -86,8 +86,8 @@
       "mo1Text": "-1.63%",
       "mo3": -0.27,
       "mo3Text": "-0.27%",
-      "qtd": -6.05,
-      "qtdText": "-6.05%",
+      "qtd": -6.89,
+      "qtdText": "-6.89%",
       "ytd": 15.06,
       "ytdText": "15.06%",
       "yr1": 18.13,
@@ -163,49 +163,49 @@
     "rows": []
   },
   "topHoldings": {
-    "asOfDate": "Dec 02 2026",
-    "asOf": "Dec 02 2026",
-    "top10Pct": 19.88,
+    "asOfDate": "Dec 03 2026",
+    "asOf": "Dec 03 2026",
+    "top10Pct": 20.08,
     "rows": [
       {
         "name": "NVIDIA Corp",
-        "weight": 3.23
+        "weight": 3.19
       },
       {
         "name": "Advanced Micro Devices Inc",
-        "weight": 2.55
+        "weight": 2.72
       },
       {
         "name": "Palantir Technologies Inc",
-        "weight": 2.47
+        "weight": 2.43
       },
       {
         "name": "Broadcom Inc",
-        "weight": 2.07
+        "weight": 2.09
       },
       {
         "name": "Lockheed Martin Corp",
-        "weight": 1.75
+        "weight": 1.78
       },
       {
         "name": "Automatic Data Processing Inc",
-        "weight": 1.74
-      },
-      {
-        "name": "Bank of New York Mellon Corp",
-        "weight": 1.66
+        "weight": 1.72
       },
       {
         "name": "Welltower Inc",
-        "weight": 1.6
+        "weight": 1.63
+      },
+      {
+        "name": "Bank of New York Mellon Corp",
+        "weight": 1.63
       },
       {
         "name": "Williams Cos Inc",
-        "weight": 1.51
+        "weight": 1.54
       },
       {
         "name": "Applied Materials Inc",
-        "weight": 1.3
+        "weight": 1.35
       }
     ]
   },
@@ -221,9 +221,9 @@
     ],
     "pageSize": 250,
     "totalRows": 1514,
-    "asOfDate": "2026-12-02",
-    "asOf": "Dec 02 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-02)",
+    "asOfDate": "2026-12-03",
+    "asOf": "Dec 03 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-03)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
     "publishedTotalHoldings": 1503
   },
@@ -232,8 +232,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 279,
-    "asOf": "Dec 02 2026",
+    "totalRows": 281,
+    "asOf": "Dec 04 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

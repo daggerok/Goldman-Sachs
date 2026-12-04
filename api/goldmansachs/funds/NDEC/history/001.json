@@ -2,7 +2,7 @@
   "ticker": "NDEC",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 503,
+  "totalRows": 504,
   "headers": [
     "Date",
     "Close",
@@ -3026,7 +3026,13 @@
       "Date": "Dec 03 2026",
       "Close": "29.530000686645508",
       "Adj Close": "29.53",
-      "Volume": "70670"
+      "Volume": "70700"
+    },
+    {
+      "Date": "Dec 04 2026",
+      "Close": "29.1299991607666",
+      "Adj Close": "29.13",
+      "Volume": "59187"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "EOCT",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1298,
+  "totalRows": 1300,
   "headers": [
     "Date",
     "Close",
@@ -1797,6 +1797,18 @@
       "Close": "33.349998474121094",
       "Adj Close": "33.35",
       "Volume": "8200"
+    },
+    {
+      "Date": "Dec 03 2026",
+      "Close": "33.5",
+      "Adj Close": "33.5",
+      "Volume": "4100"
+    },
+    {
+      "Date": "Dec 04 2026",
+      "Close": "33.040000915527344",
+      "Adj Close": "33.04",
+      "Volume": "11184"
     }
   ]
 }

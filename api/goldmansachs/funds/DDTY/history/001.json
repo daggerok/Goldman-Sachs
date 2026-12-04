@@ -2,7 +2,7 @@
   "ticker": "DDTY",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 150,
+  "totalRows": 151,
   "headers": [
     "Date",
     "Close",
@@ -906,9 +906,15 @@
     },
     {
       "Date": "Dec 03 2026",
-      "Close": "20.437400817871094",
+      "Close": "20.440000534057617",
       "Adj Close": "20.44",
-      "Volume": "406"
+      "Volume": "400"
+    },
+    {
+      "Date": "Dec 04 2026",
+      "Close": "20.262300491333008",
+      "Adj Close": "20.26",
+      "Volume": "615"
     }
   ]
 }
