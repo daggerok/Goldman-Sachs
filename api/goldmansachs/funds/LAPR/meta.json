@@ -1,19 +1,19 @@
 {
   "ticker": "LAPR",
-  "name": "Innovator Premium Income 15 Buffer ETF - April",
+  "name": "Innovator Premium Income 15 Buffer ETF - April",
   "category": "Equity",
   "categoryPath": "Equity",
   "source": {
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV110198/45783Y319/innovator-premium-income-15-buffer-etf-april",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV110198/45783Y319/innovator-premium-income-15-buffer-etf-april",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 03 2026",
+    "productPageAsOf": "Dec 04 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV110198/45783Y319/innovator-premium-income-15-buffer-etf-april",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/LAPR",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-04)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-07)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,26 +35,26 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$25.01",
-    "value": 25.01,
-    "asOfDate": "Dec 03 2026"
+    "display": "$24.99",
+    "value": 24.99,
+    "asOfDate": "Dec 04 2026"
   },
   "marketPrice": {
     "display": "$25.01",
     "value": 25.01,
-    "asOfDate": "Dec 03 2026",
+    "asOfDate": "Dec 04 2026",
     "source": "Yahoo Finance last regular-session price"
   },
   "premiumDiscount": {
-    "display": "0.04%",
-    "value": 0.04,
-    "asOfDate": "Dec 03 2026",
+    "display": "0.08%",
+    "value": 0.08,
+    "asOfDate": "Dec 04 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$10.63 M",
-    "value": 10630000,
-    "asOfDate": "Dec 03 2026",
+    "display": "$10.62 M",
+    "value": 10620000,
+    "asOfDate": "Dec 04 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
@@ -69,8 +69,8 @@
     "discountDays": 15
   },
   "yields": {
-    "dividendYield": 6.77,
-    "dividendYieldText": "6.77%",
+    "dividendYield": 6.78,
+    "dividendYieldText": "6.78%",
     "dividendYieldBasis": "indicated",
     "dividendYieldKind": "indicated (latest distribution x inferred payments per year / NAV)",
     "distributionRate": null,
@@ -86,8 +86,8 @@
       "mo1Text": "0.29%",
       "mo3": 1,
       "mo3Text": "1.00%",
-      "qtd": 0.64,
-      "qtdText": "0.64%",
+      "qtd": 0.6,
+      "qtdText": "0.60%",
       "ytd": 5.06,
       "ytdText": "5.06%",
       "yr1": 5.93,
@@ -298,9 +298,9 @@
     ],
     "pageSize": 250,
     "totalRows": 7,
-    "asOfDate": "2026-12-04",
-    "asOf": "Dec 04 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-04)",
+    "asOfDate": "2026-12-07",
+    "asOf": "Dec 07 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-07)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)"
   },
   "history": {
@@ -308,8 +308,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 673,
-    "asOf": "Dec 03 2026",
+    "totalRows": 674,
+    "asOf": "Dec 04 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

@@ -2,7 +2,7 @@
   "ticker": "DDTA",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 171,
+  "totalRows": 172,
   "headers": [
     "Date",
     "Close",
@@ -1035,6 +1035,12 @@
       "Close": "20.959999084472656",
       "Adj Close": "20.96",
       "Volume": "4200"
+    },
+    {
+      "Date": "Dec 04 2026",
+      "Close": "20.81999969482422",
+      "Adj Close": "20.82",
+      "Volume": "100"
     }
   ]
 }

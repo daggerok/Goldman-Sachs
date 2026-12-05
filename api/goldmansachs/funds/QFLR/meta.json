@@ -1,19 +1,19 @@
 {
   "ticker": "QFLR",
-  "name": "Innovator Nasdaq-100 Managed Floor ETF",
+  "name": "Innovator Nasdaq-100® Managed Floor ETF®",
   "category": "Equity",
   "categoryPath": "Equity",
   "source": {
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV110157/45783Y681/innovator-nasdaq-100-managed-floor-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV110157/45783Y681/innovator-nasdaq-100-managed-floor-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 03 2026",
+    "productPageAsOf": "Dec 04 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV110157/45783Y681/innovator-nasdaq-100-managed-floor-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/QFLR",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-04)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-07)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,26 +35,26 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$33.63",
-    "value": 33.63,
-    "asOfDate": "Dec 03 2026"
+    "display": "$33.13",
+    "value": 33.13,
+    "asOfDate": "Dec 04 2026"
   },
   "marketPrice": {
     "display": "$33.08",
     "value": 33.08,
-    "asOfDate": "Dec 03 2026",
+    "asOfDate": "Dec 04 2026",
     "source": "Yahoo Finance last regular-session price"
   },
   "premiumDiscount": {
-    "display": "-0.06%",
-    "value": -0.06,
-    "asOfDate": "Dec 03 2026",
+    "display": "-0.14%",
+    "value": -0.14,
+    "asOfDate": "Dec 04 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$470.84 M",
-    "value": 470840000,
-    "asOfDate": "Dec 03 2026",
+    "display": "$463.76 M",
+    "value": 463760000,
+    "asOfDate": "Dec 04 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
@@ -69,8 +69,8 @@
     "discountDays": 32
   },
   "yields": {
-    "dividendYield": 0.09,
-    "dividendYieldText": "0.09%",
+    "dividendYield": 0.1,
+    "dividendYieldText": "0.10%",
     "dividendYieldBasis": "indicated",
     "dividendYieldKind": "indicated (latest distribution x inferred payments per year / NAV)",
     "distributionRate": null,
@@ -176,21 +176,21 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 04 2026",
-    "asOf": "Dec 04 2026",
-    "top10Pct": 51.87,
+    "asOfDate": "Dec 07 2026",
+    "asOf": "Dec 07 2026",
+    "top10Pct": 51.12,
     "rows": [
       {
         "name": "Apple Inc",
-        "weight": 9.11
+        "weight": 9.23
       },
       {
         "name": "Microsoft Corp",
-        "weight": 6.94
+        "weight": 6.79
       },
       {
         "name": "NVIDIA Corp",
-        "weight": 6.3
+        "weight": 5.9
       },
       {
         "name": "Amazon.com Inc",
@@ -198,27 +198,27 @@
       },
       {
         "name": "Wal-Mart Stores Inc",
-        "weight": 5.1
-      },
-      {
-        "name": "Advanced Micro Devices Inc",
-        "weight": 4.24
+        "weight": 5.22
       },
       {
         "name": "Tesla Inc",
-        "weight": 4.04
+        "weight": 3.97
+      },
+      {
+        "name": "Advanced Micro Devices Inc",
+        "weight": 3.96
       },
       {
         "name": "Micron Technology Inc",
-        "weight": 4.01
+        "weight": 3.89
       },
       {
         "name": "U.S. Bank Money Market Deposit Account",
-        "weight": 3.32
+        "weight": 3.33
       },
       {
-        "name": "Broadcom Inc.",
-        "weight": 3.21
+        "name": "Facebook Inc",
+        "weight": 3.23
       }
     ]
   },
@@ -228,9 +228,9 @@
     ],
     "pageSize": 250,
     "totalRows": 53,
-    "asOfDate": "2026-12-04",
-    "asOf": "Dec 04 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-04)",
+    "asOfDate": "2026-12-07",
+    "asOf": "Dec 07 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-07)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
     "publishedTotalHoldings": 52
   },
