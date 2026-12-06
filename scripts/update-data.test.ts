@@ -1189,6 +1189,10 @@ describe('pipeline', () => {
     world.hits.length = 0;
     await run({ TICKERS: 'GBIL', HISTORY_PAGE_SIZE: '500' });
     expect(readJson(world, 'index.json').funds.length).toBe(rows);
+    // ranges.json (shared price-ranges block) from the same chart request: nine windows, the mock's 400 daily bars cover 1W to 1Y (2Y to 10Y null), the highest close of every covered window is the last
+    const ranges = readJson(world, 'ranges.json');
+    expect([ranges.windows, ranges.counts, Object.keys(ranges.ranges)]).toEqual([['1W', '1M', '1Q', '6M', '1Y', '2Y', '3Y', '5Y', '10Y'], { symbols: 3 }, ['AAAU', 'GBIL', 'GSLC']]);
+    expect(ranges.ranges.GBIL).toEqual({ asOf: '2026-09-17', close: 119.95, since: '2025-08-14', low: [119.6, 118.4, 115.35, 110.75, 101.7, null, null, null, null], high: [119.95, 119.95, 119.95, 119.95, 119.95, null, null, null, null] });
     for (const row of readJson(world, 'index.json').funds) expect(Object.keys(row.metrics)).toEqual(expect.arrayContaining(RANGE_KEYS));
     // the swing keys from the Close column of the same pages (shared swing block), in front of returnsBasis and performanceAsOf
     for (const row of readJson(world, 'index.json').funds) expect(Object.keys(row.metrics).slice(-51, -42)).toEqual(SWING_KEYS);
