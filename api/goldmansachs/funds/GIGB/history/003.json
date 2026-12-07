@@ -2,7 +2,7 @@
   "ticker": "GIGB",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2387,
+  "totalRows": 2388,
   "headers": [
     "Date",
     "Close",
@@ -2331,6 +2331,12 @@
       "Close": "43.834999084472656",
       "Adj Close": "43.83",
       "Volume": "62800"
+    },
+    {
+      "Date": "Dec 07 2026",
+      "Close": "43.834999084472656",
+      "Adj Close": "43.83",
+      "Volume": "61124"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "GUSA",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1166,
+  "totalRows": 1167,
   "headers": [
     "Date",
     "Close",
@@ -1005,6 +1005,12 @@
       "Close": "63.154998779296875",
       "Adj Close": "63.15",
       "Volume": "900"
+    },
+    {
+      "Date": "Dec 07 2026",
+      "Close": "63.154701232910156",
+      "Adj Close": "63.15",
+      "Volume": "829"
     }
   ]
 }

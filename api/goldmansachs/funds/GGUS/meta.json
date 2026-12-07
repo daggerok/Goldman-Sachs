@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV105434/38149W598/goldman-sachs-market-beta-russell-1000-growth-equity-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV105434/38149W598/goldman-sachs-market-beta-russell-1000-growth-equity-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 03 2026",
+    "productPageAsOf": "Dec 04 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV105434/38149W598/goldman-sachs-market-beta-russell-1000-growth-equity-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GGUS",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-03)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-04)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$62.00",
-    "value": 62,
-    "asOfDate": "Dec 03 2026"
+    "display": "$60.42",
+    "value": 60.42,
+    "asOfDate": "Dec 04 2026"
   },
   "marketPrice": {
-    "display": "$62.03",
-    "value": 62.03,
-    "asOfDate": "Dec 03 2026",
+    "display": "$60.53",
+    "value": 60.53,
+    "asOfDate": "Dec 04 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "0.05%",
-    "value": 0.05,
-    "asOfDate": "Dec 03 2026",
+    "display": "0.18%",
+    "value": 0.18,
+    "asOfDate": "Dec 04 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$570.38 M",
-    "value": 570380000,
-    "asOfDate": "Dec 03 2026",
+    "display": "$564.94 M",
+    "value": 564940000,
+    "asOfDate": "Dec 04 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 369,
-    "bidAskMidpoint": 62,
+    "bidAskMidpoint": 60.43,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 36,
@@ -69,37 +69,37 @@
     "discountDays": 27
   },
   "yields": {
-    "dividendYield": 0.42,
-    "dividendYieldText": "0.42%",
+    "dividendYield": 0.44,
+    "dividendYieldText": "0.44%",
     "dividendYieldBasis": "official-trailing-12m",
-    "dividendYieldKind": "12 Month Trailing Distribution Rate published on the official fund page as of Oct 31 2026",
-    "distributionRate": 0.42,
-    "secYield": 0.41,
-    "secYieldText": "0.41%",
-    "secYieldKind": "Standardized 30-Day Subsidized Yield published on the official fund page as of Oct 31 2026"
+    "dividendYieldKind": "12 Month Trailing Distribution Rate published on the official fund page as of Nov 30 2026",
+    "distributionRate": 0.44,
+    "secYield": 0.45,
+    "secYieldText": "0.45%",
+    "secYieldKind": "Standardized 30-Day Subsidized Yield published on the official fund page as of Nov 30 2026"
   },
   "returns": {
     "derivedFrom": "official Goldman Sachs fund-page NAV returns (month-end table; performanceAsOf is its date); periods the page does not publish stay null and are never estimated from market prices",
     "monthEnd": {
-      "asOfDate": "Oct 31 2026",
-      "mo1": -6.09,
-      "mo1Text": "-6.09%",
-      "mo3": -0.37,
-      "mo3Text": "-0.37%",
-      "qtd": -11.54,
-      "qtdText": "-11.54%",
-      "ytd": 0.89,
-      "ytdText": "0.89%",
-      "yr1": -1.31,
-      "yr1Text": "-1.31%",
-      "yr3": null,
-      "yr3Text": "—",
+      "asOfDate": "Nov 30 2026",
+      "mo1": -5.22,
+      "mo1Text": "-5.22%",
+      "mo3": -9.13,
+      "mo3Text": "-9.13%",
+      "qtd": -13.55,
+      "qtdText": "-13.55%",
+      "ytd": -4.37,
+      "ytdText": "-4.37%",
+      "yr1": -4.66,
+      "yr1Text": "-4.66%",
+      "yr3": 15.31,
+      "yr3Text": "15.31%",
       "yr5": null,
       "yr5Text": "—",
       "yr10": null,
       "yr10Text": "—",
-      "sinceInception": 17.89,
-      "sinceInceptionText": "17.89%"
+      "sinceInception": 15.28,
+      "sinceInceptionText": "15.28%"
     },
     "quarterEnd": {
       "asOfDate": "Sep 30 2026",
@@ -113,23 +113,23 @@
   },
   "officialMarketPriceReturns": {
     "monthEnd": {
-      "asOfDate": "Oct 31 2026",
-      "mo1": -5.98,
-      "mo1Text": "-5.98%",
-      "mo3": -0.42,
-      "mo3Text": "-0.42%",
-      "ytd": 0.86,
-      "ytdText": "0.86%",
-      "yr1": -1.39,
-      "yr1Text": "-1.39%",
-      "yr3": null,
-      "yr3Text": "—",
+      "asOfDate": "Nov 30 2026",
+      "mo1": -5.25,
+      "mo1Text": "-5.25%",
+      "mo3": -9.17,
+      "mo3Text": "-9.17%",
+      "ytd": -4.43,
+      "ytdText": "-4.43%",
+      "yr1": -4.61,
+      "yr1Text": "-4.61%",
+      "yr3": 15.32,
+      "yr3Text": "15.32%",
       "yr5": null,
       "yr5Text": "—",
       "yr10": null,
       "yr10Text": "—",
-      "sinceInception": 17.89,
-      "sinceInceptionText": "17.89%"
+      "sinceInception": 15.28,
+      "sinceInceptionText": "15.28%"
     },
     "quarterEnd": {
       "asOfDate": "Sep 30 2026",
@@ -212,49 +212,49 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 03 2026",
-    "asOf": "Dec 03 2026",
-    "top10Pct": 46.1,
+    "asOfDate": "Dec 04 2026",
+    "asOf": "Dec 04 2026",
+    "top10Pct": 45.73,
     "rows": [
       {
         "name": "NVIDIA Corp",
-        "weight": 8.31
+        "weight": 7.86
       },
       {
         "name": "Apple Inc",
-        "weight": 6.59
+        "weight": 6.74
       },
       {
         "name": "Tesla Inc",
-        "weight": 4.44
-      },
-      {
-        "name": "Broadcom Inc",
-        "weight": 4.33
-      },
-      {
-        "name": "Alphabet Inc",
-        "weight": 4.07
+        "weight": 4.41
       },
       {
         "name": "Meta Platforms Inc",
-        "weight": 4.05
+        "weight": 4.14
       },
       {
-        "name": "Microsoft Corp",
-        "weight": 3.88
-      },
-      {
-        "name": "Eli Lilly & Co",
-        "weight": 3.77
-      },
-      {
-        "name": "Micron Technology Inc",
-        "weight": 3.38
+        "name": "Broadcom Inc",
+        "weight": 4.09
       },
       {
         "name": "Alphabet Inc",
-        "weight": 3.28
+        "weight": 4.09
+      },
+      {
+        "name": "Eli Lilly & Co",
+        "weight": 3.96
+      },
+      {
+        "name": "Microsoft Corp",
+        "weight": 3.84
+      },
+      {
+        "name": "Micron Technology Inc",
+        "weight": 3.31
+      },
+      {
+        "name": "Alphabet Inc",
+        "weight": 3.29
       }
     ]
   },
@@ -265,9 +265,9 @@
     ],
     "pageSize": 250,
     "totalRows": 370,
-    "asOfDate": "2026-12-03",
-    "asOf": "Dec 03 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-03)",
+    "asOfDate": "2026-12-04",
+    "asOf": "Dec 04 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-04)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
     "publishedTotalHoldings": 369
   },
@@ -276,8 +276,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 756,
-    "asOf": "Dec 04 2026",
+    "totalRows": 757,
+    "asOf": "Dec 07 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV102634/381430545/goldman-sachs-hedge-industry-vip-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV102634/381430545/goldman-sachs-hedge-industry-vip-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 03 2026",
+    "productPageAsOf": "Dec 04 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV102634/381430545/goldman-sachs-hedge-industry-vip-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GVIP",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-03)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-04)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$156.89",
-    "value": 156.89,
-    "asOfDate": "Dec 03 2026"
+    "display": "$154.02",
+    "value": 154.02,
+    "asOfDate": "Dec 04 2026"
   },
   "marketPrice": {
-    "display": "$156.72",
-    "value": 156.72,
-    "asOfDate": "Dec 03 2026",
+    "display": "$154.12",
+    "value": 154.12,
+    "asOfDate": "Dec 04 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "-0.11%",
-    "value": -0.11,
-    "asOfDate": "Dec 03 2026",
+    "display": "0.06%",
+    "value": 0.06,
+    "asOfDate": "Dec 04 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$525.57 M",
-    "value": 525570000.00000006,
-    "asOfDate": "Dec 03 2026",
+    "display": "$512.13 M",
+    "value": 512130000,
+    "asOfDate": "Dec 04 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 51,
-    "bidAskMidpoint": 156.9,
+    "bidAskMidpoint": 154,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 37,
@@ -69,37 +69,37 @@
     "discountDays": 27
   },
   "yields": {
-    "dividendYield": 0.33,
-    "dividendYieldText": "0.33%",
+    "dividendYield": 0.34,
+    "dividendYieldText": "0.34%",
     "dividendYieldBasis": "official-trailing-12m",
-    "dividendYieldKind": "12 Month Trailing Distribution Rate published on the official fund page as of Oct 31 2026",
-    "distributionRate": 0.33,
-    "secYield": -0.12,
-    "secYieldText": "-0.12%",
-    "secYieldKind": "Standardized 30-Day Subsidized Yield published on the official fund page as of Oct 31 2026"
+    "dividendYieldKind": "12 Month Trailing Distribution Rate published on the official fund page as of Nov 30 2026",
+    "distributionRate": 0.34,
+    "secYield": -0.06,
+    "secYieldText": "-0.06%",
+    "secYieldKind": "Standardized 30-Day Subsidized Yield published on the official fund page as of Nov 30 2026"
   },
   "returns": {
     "derivedFrom": "official Goldman Sachs fund-page NAV returns (month-end table; performanceAsOf is its date); periods the page does not publish stay null and are never estimated from market prices",
     "monthEnd": {
-      "asOfDate": "Oct 31 2026",
-      "mo1": -6.54,
-      "mo1Text": "-6.54%",
-      "mo3": -5.84,
-      "mo3Text": "-5.84%",
-      "qtd": -9.61,
-      "qtdText": "-9.61%",
-      "ytd": 2.64,
-      "ytdText": "2.64%",
-      "yr1": 2.69,
-      "yr1Text": "2.69%",
-      "yr3": 24.48,
-      "yr3Text": "24.48%",
-      "yr5": 9.5,
-      "yr5Text": "9.50%",
-      "yr10": null,
-      "yr10Text": "—",
-      "sinceInception": 15.17,
-      "sinceInceptionText": "15.17%"
+      "asOfDate": "Nov 30 2026",
+      "mo1": -2.82,
+      "mo1Text": "-2.82%",
+      "mo3": -9.52,
+      "mo3Text": "-9.52%",
+      "qtd": -11.04,
+      "qtdText": "-11.04%",
+      "ytd": -0.25,
+      "ytdText": "-0.25%",
+      "yr1": 0.58,
+      "yr1Text": "0.58%",
+      "yr3": 18.92,
+      "yr3Text": "18.92%",
+      "yr5": 9.13,
+      "yr5Text": "9.13%",
+      "yr10": 14.28,
+      "yr10Text": "14.28%",
+      "sinceInception": 14.71,
+      "sinceInceptionText": "14.71%"
     },
     "quarterEnd": {
       "asOfDate": "Sep 30 2026",
@@ -113,23 +113,23 @@
   },
   "officialMarketPriceReturns": {
     "monthEnd": {
-      "asOfDate": "Oct 31 2026",
-      "mo1": -6.73,
-      "mo1Text": "-6.73%",
-      "mo3": -5.53,
-      "mo3Text": "-5.53%",
-      "ytd": 2.45,
-      "ytdText": "2.45%",
-      "yr1": 2.56,
-      "yr1Text": "2.56%",
-      "yr3": 24.47,
-      "yr3Text": "24.47%",
-      "yr5": 9.49,
-      "yr5Text": "9.49%",
-      "yr10": null,
-      "yr10Text": "—",
-      "sinceInception": 15.17,
-      "sinceInceptionText": "15.17%"
+      "asOfDate": "Nov 30 2026",
+      "mo1": -2.9,
+      "mo1Text": "-2.90%",
+      "mo3": -9.62,
+      "mo3Text": "-9.62%",
+      "ytd": -0.52,
+      "ytdText": "-0.52%",
+      "yr1": 0.5,
+      "yr1Text": "0.50%",
+      "yr3": 18.86,
+      "yr3Text": "18.86%",
+      "yr5": 9.1,
+      "yr5Text": "9.10%",
+      "yr10": 14.25,
+      "yr10Text": "14.25%",
+      "sinceInception": 14.7,
+      "sinceInceptionText": "14.70%"
     },
     "quarterEnd": {
       "asOfDate": "Sep 30 2026",
@@ -240,49 +240,49 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 03 2026",
-    "asOf": "Dec 03 2026",
-    "top10Pct": 21.78,
+    "asOfDate": "Dec 04 2026",
+    "asOf": "Dec 04 2026",
+    "top10Pct": 21.64,
     "rows": [
       {
-        "name": "Intel Corp",
-        "weight": 2.26
+        "name": "Revolution Medicines Inc",
+        "weight": 2.27
       },
       {
         "name": "API Group Corp",
-        "weight": 2.24
+        "weight": 2.25
       },
       {
-        "name": "Revolution Medicines Inc",
-        "weight": 2.22
-      },
-      {
-        "name": "Talen Energy Corp",
+        "name": "Compass Inc",
         "weight": 2.2
       },
       {
         "name": "Somnigroup International Inc",
-        "weight": 2.16
+        "weight": 2.19
       },
       {
-        "name": "Amphenol Corp",
-        "weight": 2.16
+        "name": "Talen Energy Corp",
+        "weight": 2.14
       },
       {
         "name": "FTAI Aviation Ltd",
-        "weight": 2.16
-      },
-      {
-        "name": "Terawulf Inc",
-        "weight": 2.15
-      },
-      {
-        "name": "Compass Inc",
         "weight": 2.13
       },
       {
-        "name": "Micron Technology Inc",
-        "weight": 2.1
+        "name": "Intel Corp",
+        "weight": 2.13
+      },
+      {
+        "name": "Amphenol Corp",
+        "weight": 2.13
+      },
+      {
+        "name": "Snowflake Inc",
+        "weight": 2.11
+      },
+      {
+        "name": "Ascendis Pharma A/S",
+        "weight": 2.09
       }
     ]
   },
@@ -292,9 +292,9 @@
     ],
     "pageSize": 250,
     "totalRows": 52,
-    "asOfDate": "2026-12-03",
-    "asOf": "Dec 03 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-03)",
+    "asOfDate": "2026-12-04",
+    "asOf": "Dec 04 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-04)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
     "publishedTotalHoldings": 51
   },
@@ -305,8 +305,8 @@
       "history/003.json"
     ],
     "pageSize": 1000,
-    "totalRows": 2529,
-    "asOf": "Dec 04 2026",
+    "totalRows": 2530,
+    "asOf": "Dec 07 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

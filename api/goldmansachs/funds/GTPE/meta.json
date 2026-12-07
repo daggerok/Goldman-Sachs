@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV109407/38149W457/goldman-sachs-msci-world-private-equity-return-tracker-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV109407/38149W457/goldman-sachs-msci-world-private-equity-return-tracker-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 03 2026",
+    "productPageAsOf": "Dec 04 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV109407/38149W457/goldman-sachs-msci-world-private-equity-return-tracker-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GTPE",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-03)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-04)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "not available",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$57.12",
-    "value": 57.12,
-    "asOfDate": "Dec 03 2026"
+    "display": "$56.47",
+    "value": 56.47,
+    "asOfDate": "Dec 04 2026"
   },
   "marketPrice": {
-    "display": "$57.18",
-    "value": 57.18,
-    "asOfDate": "Dec 03 2026",
+    "display": "$56.52",
+    "value": 56.52,
+    "asOfDate": "Dec 04 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "0.11%",
-    "value": 0.11,
-    "asOfDate": "Dec 03 2026",
+    "display": "0.09%",
+    "value": 0.09,
+    "asOfDate": "Dec 04 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$91.39 M",
-    "value": 91390000,
-    "asOfDate": "Dec 03 2026",
+    "display": "$90.35 M",
+    "value": 90350000,
+    "asOfDate": "Dec 04 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 1503,
-    "bidAskMidpoint": 57.2,
+    "bidAskMidpoint": 56.49,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 53,
@@ -72,34 +72,34 @@
     "dividendYield": 0,
     "dividendYieldText": "0.00%",
     "dividendYieldBasis": "official-trailing-12m",
-    "dividendYieldKind": "12 Month Trailing Distribution Rate published on the official fund page as of Oct 31 2026",
+    "dividendYieldKind": "12 Month Trailing Distribution Rate published on the official fund page as of Nov 30 2026",
     "distributionRate": 0,
-    "secYield": 1.31,
-    "secYieldText": "1.31%",
-    "secYieldKind": "Standardized 30-Day Subsidized Yield published on the official fund page as of Oct 31 2026"
+    "secYield": 1.32,
+    "secYieldText": "1.32%",
+    "secYieldKind": "Standardized 30-Day Subsidized Yield published on the official fund page as of Nov 30 2026"
   },
   "returns": {
     "derivedFrom": "official Goldman Sachs fund-page NAV returns (month-end table; performanceAsOf is its date); periods the page does not publish stay null and are never estimated from market prices",
     "monthEnd": {
-      "asOfDate": "Oct 31 2026",
-      "mo1": -1.63,
-      "mo1Text": "-1.63%",
-      "mo3": -0.27,
-      "mo3Text": "-0.27%",
-      "qtd": -6.89,
-      "qtdText": "-6.89%",
-      "ytd": 15.06,
-      "ytdText": "15.06%",
-      "yr1": 18.13,
-      "yr1Text": "18.13%",
+      "asOfDate": "Nov 30 2026",
+      "mo1": -5.82,
+      "mo1Text": "-5.82%",
+      "mo3": -9.09,
+      "mo3Text": "-9.09%",
+      "qtd": -8.11,
+      "qtdText": "-8.11%",
+      "ytd": 8.37,
+      "ytdText": "8.37%",
+      "yr1": 10.69,
+      "yr1Text": "10.69%",
       "yr3": null,
       "yr3Text": "—",
       "yr5": null,
       "yr5Text": "—",
       "yr10": null,
       "yr10Text": "—",
-      "sinceInception": 18.07,
-      "sinceInceptionText": "18.07%"
+      "sinceInception": 10.49,
+      "sinceInceptionText": "10.49%"
     },
     "quarterEnd": {
       "asOfDate": "Sep 30 2026",
@@ -113,23 +113,23 @@
   },
   "officialMarketPriceReturns": {
     "monthEnd": {
-      "asOfDate": "Oct 31 2026",
-      "mo1": -2.41,
-      "mo1Text": "-2.41%",
-      "mo3": -0.92,
-      "mo3Text": "-0.92%",
-      "ytd": 14.51,
-      "ytdText": "14.51%",
-      "yr1": 17.41,
-      "yr1Text": "17.41%",
+      "asOfDate": "Nov 30 2026",
+      "mo1": -5.39,
+      "mo1Text": "-5.39%",
+      "mo3": -9.35,
+      "mo3Text": "-9.35%",
+      "ytd": 8.34,
+      "ytdText": "8.34%",
+      "yr1": 10.64,
+      "yr1Text": "10.64%",
       "yr3": null,
       "yr3Text": "—",
       "yr5": null,
       "yr5Text": "—",
       "yr10": null,
       "yr10Text": "—",
-      "sinceInception": 17.61,
-      "sinceInceptionText": "17.61%"
+      "sinceInception": 10.55,
+      "sinceInceptionText": "10.55%"
     },
     "quarterEnd": {
       "asOfDate": "Sep 30 2026",
@@ -163,49 +163,49 @@
     "rows": []
   },
   "topHoldings": {
-    "asOfDate": "Dec 03 2026",
-    "asOf": "Dec 03 2026",
-    "top10Pct": 20.08,
+    "asOfDate": "Dec 04 2026",
+    "asOf": "Dec 04 2026",
+    "top10Pct": 19.47,
     "rows": [
       {
         "name": "NVIDIA Corp",
-        "weight": 3.19
+        "weight": 2.96
       },
       {
         "name": "Advanced Micro Devices Inc",
-        "weight": 2.72
+        "weight": 2.52
       },
       {
         "name": "Palantir Technologies Inc",
-        "weight": 2.43
+        "weight": 2.39
       },
       {
         "name": "Broadcom Inc",
-        "weight": 2.09
+        "weight": 1.94
       },
       {
         "name": "Lockheed Martin Corp",
-        "weight": 1.78
+        "weight": 1.81
       },
       {
         "name": "Automatic Data Processing Inc",
-        "weight": 1.72
+        "weight": 1.76
       },
       {
         "name": "Welltower Inc",
-        "weight": 1.63
+        "weight": 1.67
       },
       {
         "name": "Bank of New York Mellon Corp",
-        "weight": 1.63
+        "weight": 1.62
       },
       {
         "name": "Williams Cos Inc",
-        "weight": 1.54
+        "weight": 1.53
       },
       {
         "name": "Applied Materials Inc",
-        "weight": 1.35
+        "weight": 1.27
       }
     ]
   },
@@ -221,9 +221,9 @@
     ],
     "pageSize": 250,
     "totalRows": 1514,
-    "asOfDate": "2026-12-03",
-    "asOf": "Dec 03 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-03)",
+    "asOfDate": "2026-12-04",
+    "asOf": "Dec 04 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-04)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
     "publishedTotalHoldings": 1503
   },
@@ -232,8 +232,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 281,
-    "asOf": "Dec 04 2026",
+    "totalRows": 282,
+    "asOf": "Dec 07 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

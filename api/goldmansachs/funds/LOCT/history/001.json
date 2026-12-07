@@ -2,7 +2,7 @@
   "ticker": "LOCT",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 798,
+  "totalRows": 799,
   "headers": [
     "Date",
     "Close",
@@ -4797,6 +4797,12 @@
       "Close": "23.599000930786133",
       "Adj Close": "23.6",
       "Volume": "2300"
+    },
+    {
+      "Date": "Dec 07 2026",
+      "Close": "23.500999450683594",
+      "Adj Close": "23.5",
+      "Volume": "2518"
     }
   ]
 }

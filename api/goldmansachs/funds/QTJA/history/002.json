@@ -2,7 +2,7 @@
   "ticker": "QTJA",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1236,
+  "totalRows": 1237,
   "headers": [
     "Date",
     "Close",
@@ -1425,6 +1425,12 @@
       "Close": "33.40999984741211",
       "Adj Close": "33.41",
       "Volume": "6100"
+    },
+    {
+      "Date": "Dec 07 2026",
+      "Close": "32.92900085449219",
+      "Adj Close": "32.93",
+      "Volume": "1430"
     }
   ]
 }

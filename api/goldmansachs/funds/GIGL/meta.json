@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV109041/38149W465/goldman-sachs-corporate-bond-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV109041/38149W465/goldman-sachs-corporate-bond-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 03 2026",
+    "productPageAsOf": "Dec 04 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV109041/38149W465/goldman-sachs-corporate-bond-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GIGL",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-03)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-04)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$48.31",
-    "value": 48.31,
-    "asOfDate": "Dec 03 2026"
+    "display": "$48.47",
+    "value": 48.47,
+    "asOfDate": "Dec 04 2026"
   },
   "marketPrice": {
-    "display": "$48.39",
-    "value": 48.39,
-    "asOfDate": "Dec 03 2026",
+    "display": "$48.50",
+    "value": 48.5,
+    "asOfDate": "Dec 04 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "0.16%",
-    "value": 0.16,
-    "asOfDate": "Dec 03 2026",
+    "display": "0.06%",
+    "value": 0.06,
+    "asOfDate": "Dec 04 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$725.91 M",
-    "value": 725910000,
-    "asOfDate": "Dec 03 2026",
+    "display": "$728.22 M",
+    "value": 728220000,
+    "asOfDate": "Dec 04 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
-    "publishedTotalHoldings": 768,
-    "bidAskMidpoint": 48.39,
+    "publishedTotalHoldings": 772,
+    "bidAskMidpoint": 48.5,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 54,
@@ -69,37 +69,37 @@
     "discountDays": 7
   },
   "yields": {
-    "dividendYield": 4.29,
-    "dividendYieldText": "4.29%",
+    "dividendYield": 4.28,
+    "dividendYieldText": "4.28%",
     "dividendYieldBasis": "official-trailing-12m",
-    "dividendYieldKind": "12 Month Trailing Distribution Rate published on the official fund page as of Oct 31 2026",
-    "distributionRate": 4.29,
-    "secYield": 5.52,
-    "secYieldText": "5.52%",
-    "secYieldKind": "Standardized 30-Day Subsidized Yield published on the official fund page as of Oct 31 2026"
+    "dividendYieldKind": "12 Month Trailing Distribution Rate published on the official fund page as of Nov 30 2026",
+    "distributionRate": 4.28,
+    "secYield": 5.55,
+    "secYieldText": "5.55%",
+    "secYieldKind": "Standardized 30-Day Subsidized Yield published on the official fund page as of Nov 30 2026"
   },
   "returns": {
     "derivedFrom": "official Goldman Sachs fund-page NAV returns (month-end table; performanceAsOf is its date); periods the page does not publish stay null and are never estimated from market prices",
     "monthEnd": {
-      "asOfDate": "Oct 31 2026",
-      "mo1": 2.17,
-      "mo1Text": "2.17%",
-      "mo3": -0.38,
-      "mo3Text": "-0.38%",
-      "qtd": 1.7,
-      "qtdText": "1.70%",
-      "ytd": -1.08,
-      "ytdText": "-1.08%",
-      "yr1": -0.69,
-      "yr1Text": "-0.69%",
+      "asOfDate": "Nov 30 2026",
+      "mo1": 0.11,
+      "mo1Text": "0.11%",
+      "mo3": -0.74,
+      "mo3Text": "-0.74%",
+      "qtd": 1.61,
+      "qtdText": "1.61%",
+      "ytd": -0.98,
+      "ytdText": "-0.98%",
+      "yr1": -1.28,
+      "yr1Text": "-1.28%",
       "yr3": null,
       "yr3Text": "—",
       "yr5": null,
       "yr5Text": "—",
       "yr10": null,
       "yr10Text": "—",
-      "sinceInception": 2.13,
-      "sinceInceptionText": "2.13%"
+      "sinceInception": 2.08,
+      "sinceInceptionText": "2.08%"
     },
     "quarterEnd": {
       "asOfDate": "Sep 30 2026",
@@ -113,23 +113,23 @@
   },
   "officialMarketPriceReturns": {
     "monthEnd": {
-      "asOfDate": "Oct 31 2026",
-      "mo1": 2.23,
-      "mo1Text": "2.23%",
-      "mo3": -0.4,
-      "mo3Text": "-0.40%",
-      "ytd": -1.1,
-      "ytdText": "-1.10%",
-      "yr1": -0.62,
-      "yr1Text": "-0.62%",
+      "asOfDate": "Nov 30 2026",
+      "mo1": 0.21,
+      "mo1Text": "0.21%",
+      "mo3": -0.54,
+      "mo3Text": "-0.54%",
+      "ytd": -0.9,
+      "ytdText": "-0.90%",
+      "yr1": -1.22,
+      "yr1Text": "-1.22%",
       "yr3": null,
       "yr3Text": "—",
       "yr5": null,
       "yr5Text": "—",
       "yr10": null,
       "yr10Text": "—",
-      "sinceInception": 2.19,
-      "sinceInceptionText": "2.19%"
+      "sinceInception": 2.21,
+      "sinceInceptionText": "2.21%"
     },
     "quarterEnd": {
       "asOfDate": "Sep 30 2026",
@@ -232,8 +232,8 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 03 2026",
-    "asOf": "Dec 03 2026",
+    "asOfDate": "Dec 04 2026",
+    "asOf": "Dec 04 2026",
     "top10Pct": 5.03,
     "rows": [
       {
@@ -286,20 +286,20 @@
       "holdings/004.json"
     ],
     "pageSize": 250,
-    "totalRows": 784,
-    "asOfDate": "2026-12-03",
-    "asOf": "Dec 03 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-03)",
+    "totalRows": 788,
+    "asOfDate": "2026-12-04",
+    "asOf": "Dec 04 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-04)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
-    "publishedTotalHoldings": 768
+    "publishedTotalHoldings": 772
   },
   "history": {
     "pages": [
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 364,
-    "asOf": "Dec 04 2026",
+    "totalRows": 365,
+    "asOf": "Dec 07 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

@@ -2,7 +2,7 @@
   "ticker": "BAUG",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1844,
+  "totalRows": 1845,
   "headers": [
     "Date",
     "Close",
@@ -5073,6 +5073,12 @@
       "Close": "53.625",
       "Adj Close": "53.62",
       "Volume": "18500"
+    },
+    {
+      "Date": "Dec 07 2026",
+      "Close": "53.11000061035156",
+      "Adj Close": "53.11",
+      "Volume": "1650"
     }
   ]
 }

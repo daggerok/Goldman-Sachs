@@ -2,7 +2,7 @@
   "ticker": "ZSEP",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 567,
+  "totalRows": 568,
   "headers": [
     "Date",
     "Close",
@@ -3411,6 +3411,12 @@
       "Close": "27.649999618530273",
       "Adj Close": "27.65",
       "Volume": "54800"
+    },
+    {
+      "Date": "Dec 07 2026",
+      "Close": "27.610000610351562",
+      "Adj Close": "27.61",
+      "Volume": "16678"
     }
   ]
 }

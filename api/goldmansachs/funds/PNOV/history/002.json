@@ -2,7 +2,7 @@
   "ticker": "PNOV",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1782,
+  "totalRows": 1783,
   "headers": [
     "Date",
     "Close",
@@ -4701,6 +4701,12 @@
       "Close": "44.803001403808594",
       "Adj Close": "44.8",
       "Volume": "57200"
+    },
+    {
+      "Date": "Dec 07 2026",
+      "Close": "44.41999816894531",
+      "Adj Close": "44.42",
+      "Volume": "11352"
     }
   ]
 }

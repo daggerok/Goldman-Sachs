@@ -2,7 +2,7 @@
   "ticker": "IBFR",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 198,
+  "totalRows": 199,
   "headers": [
     "Date",
     "Close",
@@ -1197,6 +1197,12 @@
       "Close": "49.209999084472656",
       "Adj Close": "49.21",
       "Volume": "300"
+    },
+    {
+      "Date": "Dec 07 2026",
+      "Close": "49.26900100708008",
+      "Adj Close": "49.27",
+      "Volume": "10625"
     }
   ]
 }
