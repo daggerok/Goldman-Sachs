@@ -1193,6 +1193,10 @@ describe('pipeline', () => {
     const ranges = readJson(world, 'ranges.json');
     expect([ranges.windows, ranges.counts, Object.keys(ranges.ranges)]).toEqual([['1W', '1M', '1Q', '6M', '1Y', '2Y', '3Y', '5Y', '10Y'], { symbols: 3 }, ['AAAU', 'GBIL', 'GSLC']]);
     expect(ranges.ranges.GBIL).toEqual({ asOf: '2026-09-17', close: 119.95, since: '2025-08-14', low: [119.6, 118.4, 115.35, 110.75, 101.7, null, null, null, null], high: [119.95, 119.95, 119.95, 119.95, 119.95, null, null, null, null] });
+    // candles.json (shared candles block) from the same chart: GBIL rises 0.05 a calendar day from 100 on 2025-08-14 to 119.95 on 2026-09-17 (a Thursday), so every candle low is its first bar, every high and close its last, the weeks start on Mondays, the first Y has no bars and ath is the close of 07-31 and 08-31
+    const candles = readJson(world, 'candles.json');
+    expect([candles.timeframes, candles.counts, Object.keys(candles.candles)]).toEqual([['D', 'W', 'M', 'Q', 'Y'], { symbols: 3 }, ['AAAU', 'GBIL', 'GSLC']]);
+    expect(candles.candles.GBIL).toEqual({ asOf: '2026-09-17', close: 119.95, since: '2025-08-14', D: [['2026-09-15', 119.85, 119.85, 119.85], ['2026-09-16', 119.9, 119.9, 119.9], ['2026-09-17', 119.95, 119.95, 119.95]], W: [['2026-08-31', 119.1, 119.4, 119.4], ['2026-09-07', 119.45, 119.75, 119.75], ['2026-09-14', 119.8, 119.95, 119.95]], M: [['2026-07-01', 116.05, 117.55, 117.55], ['2026-08-01', 117.6, 119.1, 119.1], ['2026-09-01', 119.15, 119.95, 119.95]], Q: [['2026-01-01', 107, 111.45, 111.45], ['2026-04-01', 111.5, 116, 116], ['2026-07-01', 116.05, 119.95, 119.95]], Y: [null, ['2025-01-01', 100, 106.95, 106.95], ['2026-01-01', 107, 119.95, 119.95]], ath: [[117.55, '2026-07-31'], [119.1, '2026-08-31']] });
     for (const row of readJson(world, 'index.json').funds) expect(Object.keys(row.metrics)).toEqual(expect.arrayContaining(RANGE_KEYS));
     // the swing keys from the Close column of the same pages (shared swing block), in front of returnsBasis and performanceAsOf
     for (const row of readJson(world, 'index.json').funds) expect(Object.keys(row.metrics).slice(-51, -42)).toEqual(SWING_KEYS);
