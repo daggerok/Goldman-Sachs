@@ -1,0 +1,41 @@
+{
+  "ticker": "GPIX",
+  "page": 3,
+  "pageSize": 250,
+  "totalRows": 502,
+  "headers": [
+    "Name",
+    "Ticker",
+    "Identifier",
+    "Weight",
+    "Market Value",
+    "Shares Held",
+    "Asset Category",
+    "ISIN",
+    "SEDOL"
+  ],
+  "rows": [
+    {
+      "Name": "ZOETIS INC.",
+      "Ticker": "ZTS",
+      "Identifier": "US98978V1035",
+      "Weight": "0.07",
+      "Market Value": "4475700.44",
+      "Shares Held": "53717",
+      "Asset Category": "",
+      "ISIN": "US98978V1035",
+      "SEDOL": "B95WG16"
+    },
+    {
+      "Name": "US DOLLAR",
+      "Ticker": "-",
+      "Identifier": "CSH_USD",
+      "Weight": "0.16",
+      "Market Value": "10336403.97",
+      "Shares Held": "0",
+      "Asset Category": "",
+      "ISIN": "CSH_USD",
+      "SEDOL": "CSH_USD"
+    }
+  ]
+}

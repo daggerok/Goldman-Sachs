@@ -2,7 +2,7 @@
   "ticker": "GBIL",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2572,
+  "totalRows": 2573,
   "headers": [
     "Date",
     "Close",
@@ -3441,6 +3441,12 @@
       "Close": "99.9000015258789",
       "Adj Close": "99.9",
       "Volume": "867800"
+    },
+    {
+      "Date": "Dec 08 2026",
+      "Close": "99.91000366210938",
+      "Adj Close": "99.91",
+      "Volume": "18749"
     }
   ]
 }

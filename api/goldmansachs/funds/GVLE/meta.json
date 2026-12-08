@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV109509/38149W416/goldman-sachs-value-opportunities-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV109509/38149W416/goldman-sachs-value-opportunities-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 04 2026",
+    "productPageAsOf": "Dec 07 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV109509/38149W416/goldman-sachs-value-opportunities-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GVLE",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-04)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-07)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$48.32",
-    "value": 48.32,
-    "asOfDate": "Dec 04 2026"
+    "display": "$47.96",
+    "value": 47.96,
+    "asOfDate": "Dec 07 2026"
   },
   "marketPrice": {
-    "display": "$48.32",
-    "value": 48.32,
-    "asOfDate": "Dec 04 2026",
+    "display": "$47.94",
+    "value": 47.94,
+    "asOfDate": "Dec 07 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "0.00%",
-    "value": 0,
-    "asOfDate": "Dec 04 2026",
+    "display": "-0.04%",
+    "value": -0.04,
+    "asOfDate": "Dec 07 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$40.32 M",
-    "value": 40320000,
-    "asOfDate": "Dec 04 2026",
+    "display": "$40.03 M",
+    "value": 40030000,
+    "asOfDate": "Dec 07 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 28,
-    "bidAskMidpoint": 48.31,
+    "bidAskMidpoint": 47.96,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 46,
@@ -168,49 +168,49 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 04 2026",
-    "asOf": "Dec 04 2026",
-    "top10Pct": 51.17,
+    "asOfDate": "Dec 07 2026",
+    "asOf": "Dec 07 2026",
+    "top10Pct": 51.47,
     "rows": [
       {
         "name": "Amazon.com Inc",
-        "weight": 7.91
+        "weight": 8
       },
       {
         "name": "Microsoft Corp",
-        "weight": 7.42
+        "weight": 7.62
       },
       {
         "name": "Merck & Co Inc",
-        "weight": 5.56
+        "weight": 5.54
       },
       {
         "name": "Berkshire Hathaway Inc",
-        "weight": 4.89
+        "weight": 4.88
       },
       {
         "name": "Walmart Inc",
-        "weight": 4.75
+        "weight": 4.74
       },
       {
         "name": "JPMorgan Chase & Co",
-        "weight": 4.49
+        "weight": 4.48
       },
       {
         "name": "Thermo Fisher Scientific Inc",
-        "weight": 4.39
+        "weight": 4.44
       },
       {
         "name": "ConocoPhillips",
-        "weight": 4.21
+        "weight": 4.2
       },
       {
         "name": "Procter & Gamble Co",
-        "weight": 3.93
+        "weight": 3.98
       },
       {
         "name": "Morgan Stanley",
-        "weight": 3.62
+        "weight": 3.59
       }
     ]
   },
@@ -220,9 +220,9 @@
     ],
     "pageSize": 250,
     "totalRows": 29,
-    "asOfDate": "2026-12-04",
-    "asOf": "Dec 04 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-04)",
+    "asOfDate": "2026-12-07",
+    "asOf": "Dec 07 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-07)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
     "publishedTotalHoldings": 28
   },

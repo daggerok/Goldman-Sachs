@@ -1,0 +1,63 @@
+{
+  "ticker": "GEMQ",
+  "page": 2,
+  "pageSize": 250,
+  "totalRows": 254,
+  "headers": [
+    "Name",
+    "Ticker",
+    "Identifier",
+    "Weight",
+    "Market Value",
+    "Shares Held",
+    "Asset Category",
+    "ISIN",
+    "SEDOL"
+  ],
+  "rows": [
+    {
+      "Name": "INDIAN RUPEE",
+      "Ticker": "-",
+      "Identifier": "CSH_INR",
+      "Weight": "-0.17",
+      "Market Value": "-14568.79",
+      "Shares Held": "0",
+      "Asset Category": "",
+      "ISIN": "CSH_INR",
+      "SEDOL": "CSH_INR"
+    },
+    {
+      "Name": "MEXICAN PESO",
+      "Ticker": "-",
+      "Identifier": "CSH_MXN",
+      "Weight": "0.03",
+      "Market Value": "2422.58",
+      "Shares Held": "0",
+      "Asset Category": "",
+      "ISIN": "CSH_MXN",
+      "SEDOL": "CSH_MXN"
+    },
+    {
+      "Name": "HONG KONG DOLLAR",
+      "Ticker": "-",
+      "Identifier": "CSH_HKD",
+      "Weight": "0.27",
+      "Market Value": "23206.9",
+      "Shares Held": "0",
+      "Asset Category": "",
+      "ISIN": "CSH_HKD",
+      "SEDOL": "CSH_HKD"
+    },
+    {
+      "Name": "BRAZILIAN REAL",
+      "Ticker": "-",
+      "Identifier": "CSH_BRL",
+      "Weight": "-0.23",
+      "Market Value": "-19474.83",
+      "Shares Held": "0",
+      "Asset Category": "",
+      "ISIN": "CSH_BRL",
+      "SEDOL": "CSH_BRL"
+    }
+  ]
+}

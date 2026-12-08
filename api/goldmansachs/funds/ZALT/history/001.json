@@ -2,7 +2,7 @@
   "ticker": "ZALT",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 799,
+  "totalRows": 800,
   "headers": [
     "Date",
     "Close",
@@ -4803,6 +4803,12 @@
       "Close": "34.150001525878906",
       "Adj Close": "34.15",
       "Volume": "162600"
+    },
+    {
+      "Date": "Dec 08 2026",
+      "Close": "34.22999954223633",
+      "Adj Close": "34.23",
+      "Volume": "974"
     }
   ]
 }

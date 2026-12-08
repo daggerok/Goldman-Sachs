@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV102746/381430453/goldman-sachs-access-high-yield-corporate-bond-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV102746/381430453/goldman-sachs-access-high-yield-corporate-bond-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 04 2026",
+    "productPageAsOf": "Dec 07 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV102746/381430453/goldman-sachs-access-high-yield-corporate-bond-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GHYB",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-04)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-07)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$42.65",
-    "value": 42.65,
-    "asOfDate": "Dec 04 2026"
+    "display": "$42.62",
+    "value": 42.62,
+    "asOfDate": "Dec 07 2026"
   },
   "marketPrice": {
-    "display": "$42.67",
-    "value": 42.67,
-    "asOfDate": "Dec 04 2026",
+    "display": "$42.59",
+    "value": 42.59,
+    "asOfDate": "Dec 07 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "0.05%",
-    "value": 0.05,
-    "asOfDate": "Dec 04 2026",
+    "display": "-0.08%",
+    "value": -0.08,
+    "asOfDate": "Dec 07 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$123.68 M",
-    "value": 123680000,
-    "asOfDate": "Dec 04 2026",
+    "display": "$123.60 M",
+    "value": 123600000,
+    "asOfDate": "Dec 07 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 838,
-    "bidAskMidpoint": 42.69,
+    "bidAskMidpoint": 42.59,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 13,
@@ -600,13 +600,13 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 04 2026",
-    "asOf": "Dec 04 2026",
-    "top10Pct": 5.04,
+    "asOfDate": "Dec 07 2026",
+    "asOf": "Dec 07 2026",
+    "top10Pct": 5.05,
     "rows": [
       {
         "name": "ECHOSTAR CORPORATION 10.75% 30 NOV 2029-26",
-        "weight": 0.97
+        "weight": 0.98
       },
       {
         "name": "SOFTBANK GROUP CORP. 9.25% 01 APR 2032-32 144A",
@@ -654,10 +654,10 @@
       "holdings/004.json"
     ],
     "pageSize": 250,
-    "totalRows": 840,
-    "asOfDate": "2026-12-04",
-    "asOf": "Dec 04 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-04)",
+    "totalRows": 839,
+    "asOfDate": "2026-12-07",
+    "asOf": "Dec 07 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-07)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
     "publishedTotalHoldings": 838
   },

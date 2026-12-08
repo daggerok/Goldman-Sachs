@@ -2,7 +2,7 @@
   "ticker": "PMAR",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1702,
+  "totalRows": 1703,
   "headers": [
     "Date",
     "Close",
@@ -4221,6 +4221,12 @@
       "Close": "47.900001525878906",
       "Adj Close": "47.9",
       "Volume": "10500"
+    },
+    {
+      "Date": "Dec 08 2026",
+      "Close": "48.05759811401367",
+      "Adj Close": "48.06",
+      "Volume": "607"
     }
   ]
 }

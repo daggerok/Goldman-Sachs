@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV109041/38149W465/goldman-sachs-corporate-bond-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV109041/38149W465/goldman-sachs-corporate-bond-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 04 2026",
+    "productPageAsOf": "Dec 07 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV109041/38149W465/goldman-sachs-corporate-bond-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GIGL",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-04)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-07)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$48.47",
-    "value": 48.47,
-    "asOfDate": "Dec 04 2026"
+    "display": "$48.45",
+    "value": 48.45,
+    "asOfDate": "Dec 07 2026"
   },
   "marketPrice": {
-    "display": "$48.50",
-    "value": 48.5,
-    "asOfDate": "Dec 04 2026",
+    "display": "$48.49",
+    "value": 48.49,
+    "asOfDate": "Dec 07 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "0.06%",
-    "value": 0.06,
-    "asOfDate": "Dec 04 2026",
+    "display": "0.08%",
+    "value": 0.08,
+    "asOfDate": "Dec 07 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$728.22 M",
-    "value": 728220000,
-    "asOfDate": "Dec 04 2026",
+    "display": "$731.58 M",
+    "value": 731580000,
+    "asOfDate": "Dec 07 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 772,
-    "bidAskMidpoint": 48.5,
+    "bidAskMidpoint": 48.49,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 54,
@@ -232,9 +232,9 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 04 2026",
-    "asOf": "Dec 04 2026",
-    "top10Pct": 5.03,
+    "asOfDate": "Dec 07 2026",
+    "asOf": "Dec 07 2026",
+    "top10Pct": 5.02,
     "rows": [
       {
         "name": "BACARDI LIMITED 4.7% 15 MAY 2028-28 144A",
@@ -242,23 +242,23 @@
       },
       {
         "name": "FORD MOTOR CREDIT COMPANY LLC 5.42% 09 APR 2031-31",
-        "weight": 0.57
+        "weight": 0.56
       },
       {
-        "name": "BANK OF AMERICA CORPORATION 4.456% 06 FEB 2032-31",
+        "name": "MORGAN STANLEY PRIVATE BANK, 4.213% 08 FEB 2030-29",
         "weight": 0.52
       },
       {
+        "name": "BANK OF AMERICA CORPORATION 4.456% 06 FEB 2032-31",
+        "weight": 0.51
+      },
+      {
         "name": "M&T BANK CORPORATION 5.385% 16 JAN 2036-35",
-        "weight": 0.5
+        "weight": 0.49
       },
       {
         "name": "KIOXIA HOLDINGS CORPORA 6.625% 24 JUL 2033-28 144A",
         "weight": 0.49
-      },
-      {
-        "name": "MORGAN STANLEY PRIVATE BANK, 4.213% 08 FEB 2030-29",
-        "weight": 0.48
       },
       {
         "name": "ALLY FINANCIAL INC. 5.737% 15 MAY 2029-28",
@@ -270,11 +270,11 @@
       },
       {
         "name": "MEXICAN GOVT 5.625% 22 SEP 2035",
-        "weight": 0.47
+        "weight": 0.46
       },
       {
         "name": "CVS HEALTH CORPORATION 5.45% 15 SEP 2035-35",
-        "weight": 0.47
+        "weight": 0.46
       }
     ]
   },
@@ -287,9 +287,9 @@
     ],
     "pageSize": 250,
     "totalRows": 788,
-    "asOfDate": "2026-12-04",
-    "asOf": "Dec 04 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-04)",
+    "asOfDate": "2026-12-07",
+    "asOf": "Dec 07 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-07)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
     "publishedTotalHoldings": 772
   },

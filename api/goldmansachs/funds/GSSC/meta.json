@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV102395/381430602/goldman-sachs-active-beta-u-s-small-cap-equity-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV102395/381430602/goldman-sachs-active-beta-u-s-small-cap-equity-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 04 2026",
+    "productPageAsOf": "Dec 07 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV102395/381430602/goldman-sachs-active-beta-u-s-small-cap-equity-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GSSC",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-04)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-07)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$86.19",
-    "value": 86.19,
-    "asOfDate": "Dec 04 2026"
+    "display": "$84.91",
+    "value": 84.91,
+    "asOfDate": "Dec 07 2026"
   },
   "marketPrice": {
-    "display": "$86.22",
-    "value": 86.22,
-    "asOfDate": "Dec 04 2026",
+    "display": "$84.99",
+    "value": 84.99,
+    "asOfDate": "Dec 07 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "0.03%",
-    "value": 0.03,
-    "asOfDate": "Dec 04 2026",
+    "display": "0.09%",
+    "value": 0.09,
+    "asOfDate": "Dec 07 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$1.05 B",
-    "value": 1051550000,
-    "asOfDate": "Dec 04 2026",
+    "display": "$1.04 B",
+    "value": 1035890000.0000001,
+    "asOfDate": "Dec 07 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
-    "publishedTotalHoldings": 1356,
-    "bidAskMidpoint": 86.18,
+    "publishedTotalHoldings": 1355,
+    "bidAskMidpoint": 84.94,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 53,
@@ -312,13 +312,13 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 04 2026",
-    "asOf": "Dec 04 2026",
-    "top10Pct": 4.05,
+    "asOfDate": "Dec 07 2026",
+    "asOf": "Dec 07 2026",
+    "top10Pct": 4.04,
     "rows": [
       {
         "name": "CareDx Inc",
-        "weight": 0.66
+        "weight": 0.69
       },
       {
         "name": "10X Genomics Inc",
@@ -329,31 +329,31 @@
         "weight": 0.43
       },
       {
-        "name": "Supernus Inc",
-        "weight": 0.4
+        "name": "Glaukos Corp",
+        "weight": 0.41
       },
       {
-        "name": "Glaukos Corp",
+        "name": "Supernus Inc",
         "weight": 0.39
       },
       {
-        "name": "AtriCure Inc",
-        "weight": 0.35
-      },
-      {
         "name": "Zeta Global Holdings Corp",
-        "weight": 0.35
-      },
-      {
-        "name": "TG Therapeutics Inc",
-        "weight": 0.34
+        "weight": 0.33
       },
       {
         "name": "Abercrombie & Fitch Co",
         "weight": 0.33
       },
       {
+        "name": "Travere Therapeutics Inc",
+        "weight": 0.33
+      },
+      {
         "name": "Acadian Asset Management Inc",
+        "weight": 0.33
+      },
+      {
+        "name": "AtriCure Inc",
         "weight": 0.33
       }
     ]
@@ -368,12 +368,12 @@
       "holdings/006.json"
     ],
     "pageSize": 250,
-    "totalRows": 1361,
-    "asOfDate": "2026-12-04",
-    "asOf": "Dec 04 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-04)",
+    "totalRows": 1360,
+    "asOfDate": "2026-12-07",
+    "asOf": "Dec 07 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-07)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
-    "publishedTotalHoldings": 1356
+    "publishedTotalHoldings": 1355
   },
   "history": {
     "pages": [

@@ -2,7 +2,7 @@
   "ticker": "PSEP",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1826,
+  "totalRows": 1827,
   "headers": [
     "Date",
     "Close",
@@ -4965,6 +4965,12 @@
       "Close": "45.5",
       "Adj Close": "45.5",
       "Volume": "17800"
+    },
+    {
+      "Date": "Dec 08 2026",
+      "Close": "45.600101470947266",
+      "Adj Close": "45.6",
+      "Volume": "922"
     }
   ]
 }

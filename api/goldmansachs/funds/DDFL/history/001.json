@@ -2,7 +2,7 @@
   "ticker": "DDFL",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 362,
+  "totalRows": 363,
   "headers": [
     "Date",
     "Close",
@@ -2181,6 +2181,12 @@
       "Close": "21.33799934387207",
       "Adj Close": "21.34",
       "Volume": "14100"
+    },
+    {
+      "Date": "Dec 08 2026",
+      "Close": "21.337799072265625",
+      "Adj Close": "21.34",
+      "Volume": "255"
     }
   ]
 }

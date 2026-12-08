@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV105611/38149W127/goldman-sachs-access-u-s-preferred-stock-and-hybrid-securities-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV105611/38149W127/goldman-sachs-access-u-s-preferred-stock-and-hybrid-securities-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 04 2026",
+    "productPageAsOf": "Dec 07 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV105611/38149W127/goldman-sachs-access-u-s-preferred-stock-and-hybrid-securities-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GPRF",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-04)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-07)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$47.40",
-    "value": 47.4,
-    "asOfDate": "Dec 04 2026"
+    "display": "$47.39",
+    "value": 47.39,
+    "asOfDate": "Dec 07 2026"
   },
   "marketPrice": {
-    "display": "$47.32",
-    "value": 47.32,
-    "asOfDate": "Dec 04 2026",
+    "display": "$47.30",
+    "value": 47.3,
+    "asOfDate": "Dec 07 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "-0.17%",
-    "value": -0.17,
-    "asOfDate": "Dec 04 2026",
+    "display": "-0.19%",
+    "value": -0.19,
+    "asOfDate": "Dec 07 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$158.79 M",
-    "value": 158790000,
-    "asOfDate": "Dec 04 2026",
+    "display": "$158.76 M",
+    "value": 158760000,
+    "asOfDate": "Dec 07 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 536,
-    "bidAskMidpoint": 47.32,
+    "bidAskMidpoint": 47.3,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 15,
@@ -276,9 +276,9 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 04 2026",
-    "asOf": "Dec 04 2026",
-    "top10Pct": 7.07,
+    "asOfDate": "Dec 07 2026",
+    "asOf": "Dec 07 2026",
+    "top10Pct": 6.94,
     "rows": [
       {
         "name": "BP CAPITAL MARKETS P.L.C. 4.875% 22 MAR 2049-30",
@@ -287,10 +287,6 @@
       {
         "name": "JPMORGAN CHASE & CO. 6.5% 01 APR 2049-30",
         "weight": 0.77
-      },
-      {
-        "name": "GOLDMAN SACHS TRUST - GOLDMAN SACHS CENTRAL GOVE",
-        "weight": 0.74
       },
       {
         "name": "CVS HEALTH CORPORATION 7% 10 MAR 2055-29",
@@ -319,6 +315,10 @@
       {
         "name": "WELLS FARGO & COMPANY 6.125% 15 JUN 2049-31",
         "weight": 0.64
+      },
+      {
+        "name": "JPMORGAN CHASE & CO. 6.1% 01 JUL 2049-31",
+        "weight": 0.61
       }
     ]
   },
@@ -330,9 +330,9 @@
     ],
     "pageSize": 250,
     "totalRows": 538,
-    "asOfDate": "2026-12-04",
-    "asOf": "Dec 04 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-04)",
+    "asOfDate": "2026-12-07",
+    "asOf": "Dec 07 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-07)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
     "publishedTotalHoldings": 536
   },
