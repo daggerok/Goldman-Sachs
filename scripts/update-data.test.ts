@@ -1416,6 +1416,23 @@ describe('pipeline 3', () => {
     expect(after).toEqual(snapshot(join(fresh.api, 'funds')));
   }, 30_000);
 
+  test('the dividend chart requests go oldest refresh first: no ranges entry, then the oldest asOf (review EB3)', async () => {
+    const world = mockWorld();
+    const dividendOrder = () => world.hits.map((hit) => /chart\/([^?]+)\?period1=0&.*includePrePost=false/.exec(hit.url)?.[1]).filter((ticker) => ticker && ticker !== 'SPY' && ticker !== 'QQQ');
+    await run({ TICKERS: THREE, CONCURRENCY: '1' });
+    expect(dividendOrder()).toEqual(['AAAU', 'GBIL', 'GSLC']); // every fund on the same asOf (none published yet): row order
+    // GBIL was never refreshed, GSLC on 2026-11-20, AAAU on 2026-12-08 (candles.json gone: ranges.json alone decides)
+    const ranges = readJson(world, 'ranges.json');
+    delete ranges.ranges.GBIL;
+    ranges.ranges.GSLC.asOf = '2026-11-20';
+    ranges.ranges.AAAU.asOf = '2026-12-08';
+    writeFileSync(join(world.api, 'ranges.json'), JSON.stringify(ranges));
+    rmSync(join(world.api, 'candles.json'));
+    world.hits.length = 0;
+    await run({ TICKERS: THREE, CONCURRENCY: '1' });
+    expect(dividendOrder()).toEqual(['GBIL', 'GSLC', 'AAAU']);
+  }, 30_000);
+
   test('a Yahoo 404 is an honest empty history, not a failed fund', async () => {
     const world = mockWorld({ handler: (url) => (url.includes('yahoo') ? new Response('{"chart":{"result":null}}', { status: 404 }) : undefined) });
     await run({ TICKERS: 'GBIL' });
