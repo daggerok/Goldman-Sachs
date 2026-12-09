@@ -641,7 +641,7 @@ describe('controls 2', () => {
     expect(config).toMatchObject({
       maxFetches: 0, requestSleep: 2, concurrency: 2, holdingsPageSize: 250, historyPageSize: 1000, historyRange: 'max', maxRetries: 2,
       tickers: null, performance: {}, totalReturn: {}, edgarFallback: true, skipYahoo: false, skipGoldmanSachs: false,
-      storeRawDownloads: false, secUa: 'daggerok ETF feed daggerok@gmail.com',
+      storeRawDownloads: false, secUa: '',
     });
     for (const key of ['aum', 'ter', 'dividendYield', 'secYield'] as const) expect(config[key]).toBeUndefined();
     const controls = await runtimeControls({ TICKERS: 'GSLC GBIL', SKIP_YAHOO: 'true', PERFORMANCE_1Y: '15:' });
@@ -718,7 +718,7 @@ describe('parsing', () => {
     const dates = ['Sep 17 2026', 'September 5 2026', 'Oct 24, 2026', '24 Oct 2026', '10/24/2026', '10/24/26', '2026-10-24', 'not a date'];
     const script = `import { toIsoDate } from ${JSON.stringify(new URL('./update-data.ts', import.meta.url).pathname)}; console.log(${JSON.stringify(dates)}.map((raw) => toIsoDate(raw)).join('|'));`;
     for (const tz of ['Pacific/Kiritimati', 'Asia/Tokyo', 'America/Los_Angeles', 'UTC']) {
-      const child = Bun.spawnSync([process.execPath, '-e', script], { env: { PATH: process.env.PATH ?? '', TZ: tz } });
+      const child = Bun.spawnSync([process.execPath, '-e', script], { env: { NODE_ENV: 'test', PATH: process.env.PATH ?? '', TZ: tz } });
       expect(new TextDecoder().decode(child.stdout).trim()).toBe('2026-09-17|2026-09-05|2026-10-24|2026-10-24|2026-10-24|2026-10-24|2026-10-24|not a date');
     }
   });
@@ -1161,7 +1161,7 @@ describe('pipeline', () => {
       const before = read();
       const child = Bun.spawn([process.execPath, '--preload', join(root, 'dead-fetch.ts'), join(root, 'scripts', 'update-data.ts')], {
         cwd: root, stdout: 'ignore', stderr: 'ignore',
-        env: { PATH: process.env.PATH ?? '', REQUEST_SLEEP: '0', MAX_RETRIES: '1', USE_SYSTEM_CA: 'false', ...env },
+        env: { NODE_ENV: 'test', PATH: process.env.PATH ?? '', REQUEST_SLEEP: '0', MAX_RETRIES: '1', USE_SYSTEM_CA: 'false', ...env },
       });
       await child.exited;
       return { before, after: read() };
