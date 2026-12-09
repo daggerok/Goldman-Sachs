@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV110153/45783Y756/innovator-laddered-allocation-buffer-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV110153/45783Y756/innovator-laddered-allocation-buffer-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 07 2026",
+    "productPageAsOf": "Dec 08 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV110153/45783Y756/innovator-laddered-allocation-buffer-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/BUFB",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-08)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-09)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "not available",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,26 +35,26 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$38.69",
-    "value": 38.69,
-    "asOfDate": "Dec 07 2026"
+    "display": "$38.86",
+    "value": 38.86,
+    "asOfDate": "Dec 08 2026"
   },
   "marketPrice": {
     "display": "$38.89",
     "value": 38.89,
-    "asOfDate": "Dec 07 2026",
+    "asOfDate": "Dec 08 2026",
     "source": "Yahoo Finance last regular-session price"
   },
   "premiumDiscount": {
-    "display": "0.11%",
-    "value": 0.11,
-    "asOfDate": "Dec 07 2026",
+    "display": "0.09%",
+    "value": 0.09,
+    "asOfDate": "Dec 08 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$311.44 M",
-    "value": 311440000,
-    "asOfDate": "Dec 07 2026",
+    "display": "$312.79 M",
+    "value": 312790000,
+    "asOfDate": "Dec 08 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
@@ -163,9 +163,9 @@
     "rows": []
   },
   "topHoldings": {
-    "asOfDate": "Dec 08 2026",
-    "asOf": "Dec 08 2026",
-    "top10Pct": 83.42,
+    "asOfDate": "Dec 09 2026",
+    "asOf": "Dec 09 2026",
+    "top10Pct": 83.45,
     "rows": [
       {
         "name": "Innovator U.S. Equity Buffer ETF April",
@@ -176,19 +176,19 @@
         "weight": 8.35
       },
       {
+        "name": "Innovator U.S. Equity Buffer ETF - August",
+        "weight": 8.34
+      },
+      {
         "name": "Innovator U.S. Equity Buffer ETF - May",
         "weight": 8.34
       },
       {
-        "name": "Innovator U.S. Equity Buffer ETF - October",
+        "name": "Innovator U.S. Equity Buffer ETF - September",
         "weight": 8.34
       },
       {
-        "name": "Innovator U.S. Equity Buffer ETF - August",
-        "weight": 8.33
-      },
-      {
-        "name": "Innovator U.S. Equity Buffer ETF - September",
+        "name": "Innovator U.S. Equity Buffer ETF - October",
         "weight": 8.33
       },
       {
@@ -197,11 +197,11 @@
       },
       {
         "name": "Innovator U.S. Equity Buffer ETF - July",
-        "weight": 8.32
+        "weight": 8.33
       },
       {
         "name": "Innovator U.S. Equity Buffer ETF - November",
-        "weight": 8.3
+        "weight": 8.31
       },
       {
         "name": "Innovator U.S. Equity Buffer ETF - February",
@@ -215,9 +215,9 @@
     ],
     "pageSize": 250,
     "totalRows": 14,
-    "asOfDate": "2026-12-08",
-    "asOf": "Dec 08 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-08)",
+    "asOfDate": "2026-12-09",
+    "asOf": "Dec 09 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-09)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
     "publishedTotalHoldings": 13
   },

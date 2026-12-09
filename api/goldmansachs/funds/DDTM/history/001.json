@@ -2,7 +2,7 @@
   "ticker": "DDTM",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 195,
+  "totalRows": 196,
   "headers": [
     "Date",
     "Close",
@@ -1179,6 +1179,12 @@
       "Close": "20.1200008392334",
       "Adj Close": "20.12",
       "Volume": "1800"
+    },
+    {
+      "Date": "Dec 08 2026",
+      "Close": "20.18000030517578",
+      "Adj Close": "20.18",
+      "Volume": "100"
     }
   ]
 }
