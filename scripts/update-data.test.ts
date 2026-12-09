@@ -1532,6 +1532,69 @@ describe('pipeline 5', () => {
     expect(readJson(world, 'funds/GBIL/meta.json').history.totalRows).toBe(400);
   }, 30_000);
 
+  test('a chart that does not join is asked once more from the last published day minus 10 days: joined it publishes, not joined twice keeps the history and updates the fund, a listing chart replaces a short stub', async () => {
+    const end = Date.UTC(2026, 8, 17) / 1000; // last day of the default 400-day chart
+    const day = (iso: string) => Date.UTC(Number(iso.slice(0, 4)), Number(iso.slice(5, 7)) - 1, Number(iso.slice(8, 10))) / 1000;
+    // one close per day in every answer, the same as the default chart's (100 + i * 0.05)
+    const chart = (timestamps: number[], firstTradeDate: number) => {
+      const close = timestamps.map((ts) => Math.round((100 + (399 - (end - ts) / 86_400) * 0.05) * 100) / 100);
+      return new Response(JSON.stringify({ chart: { result: [{ meta: { exchangeName: 'PCX', dataGranularity: '1d', regularMarketPrice: close[close.length - 1], regularMarketTime: timestamps[timestamps.length - 1], firstTradeDate }, timestamp: timestamps, indicators: { quote: [{ close, volume: close.map(() => 1000) }], adjclose: [{ adjclose: close }] }, events: {} }] } }));
+    };
+    let gbil: number[] | null = null;
+    let retry: number[] | null = null;
+    let gslc: number[] | null = null;
+    let page = FUND_PAGE_HTML;
+    const chartUrls: string[] = [];
+    const world = mockWorld({
+      handler: (url) => {
+        if (url.includes('/detail/')) return new Response(page);
+        if (!url.includes('query1.finance.yahoo.com')) return undefined;
+        chartUrls.push(url);
+        if (url.includes('/GSLC?') && gslc) return chart(gslc, gslc[0]);
+        if (url.includes('/GBIL?') && gbil) return chart(url.includes('period1=0&') ? gbil : retry ?? gbil, end - 399 * 86_400);
+        return undefined;
+      },
+    });
+    const warned: string[] = [];
+    const log: string[] = [];
+    const realWarn = console.warn;
+    console.warn = (...args: unknown[]) => { warned.push(args.join(' ')); };
+    try {
+      await run({ TICKERS: 'GBIL' });
+      const history = () => snapshot(join(world.api, 'funds', 'GBIL', 'history'));
+      const published = history();
+      const meta = readFileSync(join(world.api, 'funds', 'GBIL', 'meta.json'), 'utf8');
+
+      // no overlap twice (Yahoo serves one bar of Sep 30): the history stays byte for byte, the new NAV is published, not failed
+      gbil = [day('2026-09-30')];
+      page = FUND_PAGE_HTML.replace('145.45USD', '150.00USD');
+      chartUrls.length = 0;
+      await run({ TICKERS: 'GBIL' }, { log });
+      expect(history()).toEqual(published);
+      expect(readFileSync(join(world.api, 'funds', 'GBIL', 'meta.json'), 'utf8')).not.toBe(meta);
+      expect(chartUrls.some((url) => url.includes(`period1=${day('2026-09-07')}&`))).toBe(true); // Sep 17 minus 10 days
+      expect(warned.filter((line) => line.startsWith('[ chart    ] GBIL:'))).toHaveLength(1);
+      expect(warned[warned.length - 1]).toContain('kept the published history');
+      expect(process.exitCode ?? 0).toBe(0);
+
+      // the request from Sep 7 overlaps the published days: joined, the history grows
+      retry = [day('2026-09-16'), day('2026-09-17'), day('2026-09-30')];
+      await run({ TICKERS: 'GBIL' });
+      expect(readJson(world, 'funds/GBIL/meta.json').history.totalRows).toBe(401);
+      expect(warned[warned.length - 1]).toContain('joined it');
+
+      // GSCZ shape: two published bars, then Yahoo lists the fund from a later day: the listing chart replaces the stub
+      gslc = [day('2026-10-01'), day('2026-10-02')];
+      await run({ TICKERS: 'GSLC' });
+      gslc = [day('2026-10-08'), day('2026-10-09'), day('2026-10-12')];
+      await run({ TICKERS: 'GSLC' });
+      expect(readJson(world, 'funds/GSLC/meta.json').history.totalRows).toBe(3);
+      expect(warned[warned.length - 1]).toBe('[ chart    ] GSLC: Yahoo lists the fund from 2026-10-08: the chart (3 days 2026-10-08..2026-10-12) replaces the 2 published days 2026-10-01..2026-10-02');
+    } finally {
+      console.warn = realWarn;
+    }
+  }, 30_000);
+
   test('a relaxed guard still keeps numeric published weights from an all-blank sheet (Q24)', async () => {
     let answer = detailWithHoldings(ALL_HOLDINGS);
     const world = mockWorld({ handler: (url) => (url.includes('/services/funds/detail/PV102645/') ? new Response(answer) : undefined) });
