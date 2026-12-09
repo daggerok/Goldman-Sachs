@@ -1,10 +1,10 @@
 {
 "schemaVersion": 1,
-"generatedAt": "2026-12-09T06:05:57Z",
+"generatedAt": "2026-12-09T06:41:13Z",
 "basis": "Close",
 "source": "Yahoo Finance public chart API (split-adjusted daily close)",
 "windows": ["1W","1M","1Q","6M","1Y","2Y","3Y","5Y","10Y"],
-"counts": {"symbols":77},
+"counts": {"symbols":78},
 "ranges": {
 "AAAU": {"asOf":"2026-12-08","close":37.07,"since":"2018-08-15","low":[35.57,34.73,34.73,34.73,34.73,25.63,19.61,16.12,null],"high":[37.31,40.79,43.36,46,53.21,53.21,53.21,53.21,null]},
 "AAPR": {"asOf":"2026-12-08","close":29.788,"since":"2024-04-01","low":[29.75,29.393,29.393,29.26,28.236,25.142,null,null,null],"high":[29.889,29.95,30.025,30.025,30.025,30.025,null,null,null]},
@@ -60,6 +60,7 @@
 "EOCT": {"asOf":"2026-12-08","close":32.7,"since":"2021-10-01","low":[32.69,31.069,31.069,31.069,30.94,24.924,22.736,20.41,null],"high":[33.5,33.947,35.81,35.81,35.81,35.81,35.81,35.81,null]},
 "GEMQ": {"asOf":"2026-12-08","close":21.18,"since":"2026-10-22","low":[21.05,19.45,null,null,null,null,null,null,null],"high":[21.91,22.43,null,null,null,null,null,null,null]},
 "GIEQ": {"asOf":"2026-12-08","close":40.41,"since":"2026-05-21","low":[40.05,38.19,38.19,38.19,null,null,null,null,null],"high":[40.45,41.46,42.79,43.38,null,null,null,null,null]},
+"GSCZ": {"asOf":"2026-12-08","close":50.19,"since":"2026-11-25","low":[50.07,null,null,null,null,null,null,null,null],"high":[50.19,null,null,null,null,null,null,null,null]},
 "GSGO": {"asOf":"2026-12-08","close":39.64,"since":"2025-11-17","low":[39.434,36.461,36.461,36.461,35.127,null,null,null,null],"high":[41.12,41.748,46.758,46.758,46.758,null,null,null,null]},
 "GTOP": {"asOf":"2026-12-08","close":43.435,"since":"2025-12-08","low":[43.228,40.085,40.085,40.085,34.631,null,null,null,null],"high":[45.13,46.474,53.14,53.14,53.14,null,null,null,null]},
 "GTPE": {"asOf":"2026-12-08","close":55.98,"since":"2025-10-23","low":[55.883,52.982,52.982,52.982,49.241,null,null,null,null],"high":[57.184,58.799,61.69,62.907,62.907,null,null,null,null]},

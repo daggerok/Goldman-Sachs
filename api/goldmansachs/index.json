@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T06:05:57Z",
+  "generatedAt": "2026-12-09T06:41:13Z",
   "source": {
     "provider": "Goldman Sachs Asset Management, U.S.-listed ETFs",
     "market": "us",
@@ -12,8 +12,8 @@
   },
   "counts": {
     "funds": 200,
-    "holdings": 35519,
-    "history": 205898
+    "holdings": 35528,
+    "history": 205905
   },
   "funds": [
     {
@@ -11565,17 +11565,17 @@
       "terValue": 0.4,
       "terGross": "0.4%",
       "terGrossValue": 0.4,
-      "nav": "$50.16",
-      "navValue": 50.16,
-      "aum": "$20.06 M",
-      "aumValue": 20060000,
-      "asOfDate": "Nov 24 2026",
+      "nav": "$50.17",
+      "navValue": 50.17,
+      "aum": "$20.07 M",
+      "aumValue": 20070000,
+      "asOfDate": "Dec 07 2026",
       "inceptionDate": "Nov 17 2026",
       "exchange": "NYSE Arca",
-      "closePrice": "$50.20",
-      "closePriceValue": 50.2,
-      "premiumDiscount": "0.08%",
-      "premiumDiscountValue": 0.08,
+      "closePrice": "$50.18",
+      "closePriceValue": 50.18,
+      "premiumDiscount": "0.02%",
+      "premiumDiscountValue": 0.02,
       "frequencyCode": "01 - Monthly",
       "distributions": {
         "frequency": "Monthly",
@@ -11585,7 +11585,7 @@
       "returns": {
         "derivedFrom": "estimated from Yahoo Finance adjusted market-price closes (chart API), not official Goldman Sachs NAV returns; performanceAsOf is the last close date",
         "monthEnd": {
-          "asOfDate": "Nov 20 2026",
+          "asOfDate": "Dec 08 2026",
           "mo1": null,
           "mo1Text": "—",
           "mo3": null,
@@ -11630,18 +11630,18 @@
         "dividendYieldBasis": null,
         "secYield": null,
         "secYieldText": "—",
-        "week52Low": 50.0095,
-        "week52High": 50.12,
-        "range52w": 100,
-        "range52wClose": 50.12,
-        "range52wAsOf": "2026-11-20",
-        "range52wSince": "2026-11-19",
+        "week52Low": 50.07,
+        "week52High": 50.67,
+        "range52w": 20,
+        "range52wClose": 50.19,
+        "range52wAsOf": "2026-12-08",
+        "range52wSince": "2026-11-25",
         "range52wBasis": "Close",
-        "pctFrom52wHigh": 0,
-        "athPrice": 50.12,
-        "athDate": "2026-11-20",
-        "athBasis": "daily closes since 2026-11-19",
-        "pctFromAth": 0,
+        "pctFrom52wHigh": -0.95,
+        "athPrice": 50.67,
+        "athDate": "2026-11-25",
+        "athBasis": "daily closes since 2026-11-25",
+        "pctFromAth": -0.95,
         "volatility1y": null,
         "sigmaFromMean60d": null,
         "high60d": null,
@@ -11685,12 +11685,12 @@
         "relStrength3mQqq": null,
         "stressReturnQqq": null,
         "stressBasisQqq": null,
-        "benchmarkAsOf": "2026-11-20",
+        "benchmarkAsOf": "2026-12-08",
         "returnsBasis": "estimated from Yahoo Finance adjusted market-price closes (chart API), not official Goldman Sachs NAV returns; performanceAsOf is the last close date",
-        "performanceAsOf": "2026-11-20"
+        "performanceAsOf": "2026-12-08"
       },
-      "holdings": 102,
-      "history": 2
+      "holdings": 111,
+      "history": 9
     },
     {
       "ticker": "GSEE",
