@@ -40,7 +40,7 @@ bun scripts/update-data.ts
 
 Every supported control has a default in `scripts/update-data.config.json`, so a plain run and the scheduled workflow use exactly the same settings. Run `bun scripts/update-data.ts --help` to print every control with its default and examples
 
-Precedence, lowest to highest: file defaults < `advanced` JSON < nonblank workflow inputs < protected Actions variable/environment. The **Update Goldman Sachs ETF data** workflow runs weekly (Sunday 00:00 UTC) and on manual dispatch. It exposes 24 controls as individual inputs plus an `advanced` JSON object that can set any other control (for example `{"SEC_UA": "...", "VERBOSE": true}`); the CLI and the workflow resolve controls through the same exported `resolveControls`. The workflow only writes `api/goldmansachs`
+Precedence, lowest to highest: file defaults < `advanced` JSON < nonblank workflow inputs < environment variable (`SEC_UA`: the repository secret in the workflow). The **Update Goldman Sachs ETF data** workflow runs weekly (Sunday 00:00 UTC) and on manual dispatch. It exposes 24 controls as individual inputs plus an `advanced` JSON object that can set any other control (for example `{"SEC_UA": "...", "VERBOSE": true}`); the CLI and the workflow resolve controls through the same exported `resolveControls`. The workflow only writes `api/goldmansachs`
 
 ### Data sources
 
@@ -138,7 +138,7 @@ Defaults below are the values in `scripts/update-data.config.json`. Environment 
 | `HISTORY_RANGE` | `max` | History window: `max` or `Ny` (the last N years, for example `5y`). It becomes an explicit Yahoo `period1`/`period2`, so the request and the stored history really shrink (`1mo`, `ytd` and other Yahoo ranges are rejected); a window keeps the older published history (rescaled by the overlapping days), and a window that does not join it keeps the fund as published |
 | `STORE_RAW_DOWNLOADS` | `false` | Store the official fund finder and fund pages under `api/goldmansachs/raw` |
 | `MAX_RETRIES` | `2` | Retries after the initial request (integer >= 1); network errors, timeouts and HTTP 403/408/425/429/5xx are retried with exponential backoff. Every attempt has a 45 s timeout that also covers reading the body |
-| `SEC_UA` | `daggerok ETF feed daggerok@gmail.com` | SEC User-Agent; SEC policy requires automated tools to declare a contact. The workflow takes it from the protected `SEC_UA` Actions variable when that is set |
+| `SEC_UA` | the line of `~/.config/daggerok/sec-ua` | SEC User-Agent with your contact (`<your name> <your email>`); SEC policy requires automated tools to declare one. Never in a repo file. Order: the environment variable `SEC_UA` (your shell; in the workflow the repository secret `SEC_UA`, masked, passed only to the updater step, never a workflow input), else the one line of `~/.config/daggerok/sec-ua` (outside every repo: the first run of `investments/scripts/update-data.sh` asks for it once and saves it there), else blank: no request reaches SEC EDGAR, the EDGAR fallback is skipped with one `[ notice   ]` line and the published data is kept. Redacted in logs |
 | `EDGAR_FALLBACK` | `true` | Use SEC EDGAR Form N-PORT-P for full holdings when the fund data API list is missing (only when strictly newer than the published holdings); `false` disables it |
 | `SKIP_YAHOO` | `false` | Keep previous history and distributions, skip Yahoo Finance |
 | `SKIP_GOLDMANSACHS` | `false` | Skip the Goldman Sachs fund finder and detail pages (SEC EDGAR + Yahoo Finance only) |
