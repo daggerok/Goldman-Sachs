@@ -40,8 +40,8 @@
     "asOfDate": "Dec 07 2026"
   },
   "marketPrice": {
-    "display": "$20.05",
-    "value": 20.05,
+    "display": "$20.09",
+    "value": 20.09,
     "asOfDate": "Dec 07 2026",
     "source": "Yahoo Finance last regular-session price"
   },
@@ -81,13 +81,13 @@
   "returns": {
     "derivedFrom": "official Goldman Sachs fund-page NAV returns (month-end table; performanceAsOf is its date); periods the page does not publish stay null and are never estimated from market prices",
     "monthEnd": {
-      "asOfDate": "Oct 31 2026",
-      "mo1": 0.21,
-      "mo1Text": "0.21%",
-      "mo3": 1.53,
-      "mo3Text": "1.53%",
-      "qtd": -0.3,
-      "qtdText": "-0.30%",
+      "asOfDate": "Nov 30 2026",
+      "mo1": -0.39,
+      "mo1Text": "-0.39%",
+      "mo3": 0.11,
+      "mo3Text": "0.11%",
+      "qtd": -0.1,
+      "qtdText": "-0.10%",
       "ytd": null,
       "ytdText": "—",
       "yr1": null,
@@ -113,11 +113,11 @@
   },
   "officialMarketPriceReturns": {
     "monthEnd": {
-      "asOfDate": "Oct 31 2026",
-      "mo1": -0.02,
-      "mo1Text": "-0.02%",
-      "mo3": 1.26,
-      "mo3Text": "1.26%",
+      "asOfDate": "Nov 30 2026",
+      "mo1": -0.18,
+      "mo1Text": "-0.18%",
+      "mo3": 0.09,
+      "mo3Text": "0.09%",
       "ytd": null,
       "ytdText": "—",
       "yr1": null,
@@ -128,8 +128,8 @@
       "yr5Text": "—",
       "yr10": null,
       "yr10Text": "—",
-      "sinceInception": 5.61,
-      "sinceInceptionText": "5.61%"
+      "sinceInception": 5.43,
+      "sinceInceptionText": "5.43%"
     },
     "quarterEnd": {
       "asOfDate": "Sep 30 2026",
@@ -179,8 +179,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 195,
-    "asOf": "Dec 07 2026",
+    "totalRows": 196,
+    "asOf": "Dec 08 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

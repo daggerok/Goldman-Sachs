@@ -40,8 +40,8 @@
     "asOfDate": "Dec 07 2026"
   },
   "marketPrice": {
-    "display": "$30.01",
-    "value": 30.01,
+    "display": "$30.02",
+    "value": 30.015,
     "asOfDate": "Dec 07 2026",
     "source": "Yahoo Finance last regular-session price"
   },
@@ -81,25 +81,25 @@
   "returns": {
     "derivedFrom": "official Goldman Sachs fund-page NAV returns (month-end table; performanceAsOf is its date); periods the page does not publish stay null and are never estimated from market prices",
     "monthEnd": {
-      "asOfDate": "Oct 31 2026",
-      "mo1": 0.42,
-      "mo1Text": "0.42%",
-      "mo3": 1.11,
-      "mo3Text": "1.11%",
+      "asOfDate": "Nov 30 2026",
+      "mo1": -0.89,
+      "mo1Text": "-0.89%",
+      "mo3": -0.48,
+      "mo3Text": "-0.48%",
       "qtd": -1.02,
       "qtdText": "-1.02%",
-      "ytd": 4.31,
-      "ytdText": "4.31%",
-      "yr1": 5.18,
-      "yr1Text": "5.18%",
+      "ytd": 3.39,
+      "ytdText": "3.39%",
+      "yr1": 3.93,
+      "yr1Text": "3.93%",
       "yr3": null,
       "yr3Text": "—",
       "yr5": null,
       "yr5Text": "—",
       "yr10": null,
       "yr10Text": "—",
-      "sinceInception": 6.98,
-      "sinceInceptionText": "6.98%"
+      "sinceInception": 6.34,
+      "sinceInceptionText": "6.34%"
     },
     "quarterEnd": {
       "asOfDate": "Sep 30 2026",
@@ -113,23 +113,23 @@
   },
   "officialMarketPriceReturns": {
     "monthEnd": {
-      "asOfDate": "Oct 31 2026",
-      "mo1": 0.05,
-      "mo1Text": "0.05%",
-      "mo3": 0.8,
-      "mo3Text": "0.80%",
-      "ytd": 4.15,
-      "ytdText": "4.15%",
-      "yr1": 4.96,
-      "yr1Text": "4.96%",
+      "asOfDate": "Nov 30 2026",
+      "mo1": -0.48,
+      "mo1Text": "-0.48%",
+      "mo3": -0.44,
+      "mo3Text": "-0.44%",
+      "ytd": 3.65,
+      "ytdText": "3.65%",
+      "yr1": 4.1,
+      "yr1Text": "4.10%",
       "yr3": null,
       "yr3Text": "—",
       "yr5": null,
       "yr5Text": "—",
       "yr10": null,
       "yr10Text": "—",
-      "sinceInception": 6.85,
-      "sinceInceptionText": "6.85%"
+      "sinceInception": 6.4,
+      "sinceInceptionText": "6.40%"
     },
     "quarterEnd": {
       "asOfDate": "Sep 30 2026",

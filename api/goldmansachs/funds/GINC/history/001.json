@@ -2,7 +2,7 @@
   "ticker": "GINC",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 84,
+  "totalRows": 85,
   "headers": [
     "Date",
     "Close",
@@ -513,6 +513,12 @@
       "Close": "48.25",
       "Adj Close": "48.25",
       "Volume": "5000"
+    },
+    {
+      "Date": "Dec 08 2026",
+      "Close": "48.25910186767578",
+      "Adj Close": "48.26",
+      "Volume": "3289"
     }
   ]
 }

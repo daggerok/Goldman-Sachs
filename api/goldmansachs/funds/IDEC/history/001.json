@@ -2,7 +2,7 @@
   "ticker": "IDEC",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 756,
+  "totalRows": 757,
   "headers": [
     "Date",
     "Close",
@@ -4545,6 +4545,12 @@
       "Close": "33.499000549316406",
       "Adj Close": "33.5",
       "Volume": "28100"
+    },
+    {
+      "Date": "Dec 08 2026",
+      "Close": "33.46419906616211",
+      "Adj Close": "33.46",
+      "Volume": "15318"
     }
   ]
 }

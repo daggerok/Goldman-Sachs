@@ -40,8 +40,8 @@
     "asOfDate": "Dec 07 2026"
   },
   "marketPrice": {
-    "display": "$19.96",
-    "value": 19.96,
+    "display": "$20.02",
+    "value": 20.015,
     "asOfDate": "Dec 07 2026",
     "source": "Yahoo Finance last regular-session price"
   },
@@ -81,15 +81,15 @@
   "returns": {
     "derivedFrom": "official Goldman Sachs fund-page NAV returns (month-end table; performanceAsOf is its date); periods the page does not publish stay null and are never estimated from market prices",
     "monthEnd": {
-      "asOfDate": "Oct 31 2026",
-      "mo1": 0.24,
-      "mo1Text": "0.24%",
-      "mo3": 1.51,
-      "mo3Text": "1.51%",
-      "qtd": -0.89,
-      "qtdText": "-0.89%",
-      "ytd": 6.44,
-      "ytdText": "6.44%",
+      "asOfDate": "Nov 30 2026",
+      "mo1": -0.41,
+      "mo1Text": "-0.41%",
+      "mo3": 0.17,
+      "mo3Text": "0.17%",
+      "qtd": -0.65,
+      "qtdText": "-0.65%",
+      "ytd": 6,
+      "ytdText": "6.00%",
       "yr1": null,
       "yr1Text": "—",
       "yr3": null,
@@ -113,13 +113,13 @@
   },
   "officialMarketPriceReturns": {
     "monthEnd": {
-      "asOfDate": "Oct 31 2026",
-      "mo1": 0.2,
-      "mo1Text": "0.20%",
-      "mo3": 1.48,
-      "mo3Text": "1.48%",
-      "ytd": 6.49,
-      "ytdText": "6.49%",
+      "asOfDate": "Nov 30 2026",
+      "mo1": -0.44,
+      "mo1Text": "-0.44%",
+      "mo3": 0.18,
+      "mo3Text": "0.18%",
+      "ytd": 6.02,
+      "ytdText": "6.02%",
       "yr1": null,
       "yr1Text": "—",
       "yr3": null,
@@ -128,8 +128,8 @@
       "yr5Text": "—",
       "yr10": null,
       "yr10Text": "—",
-      "sinceInception": 6.49,
-      "sinceInceptionText": "6.49%"
+      "sinceInception": 6.02,
+      "sinceInceptionText": "6.02%"
     },
     "quarterEnd": {
       "asOfDate": "Sep 30 2026",
@@ -179,8 +179,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 234,
-    "asOf": "Dec 07 2026",
+    "totalRows": 235,
+    "asOf": "Dec 08 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

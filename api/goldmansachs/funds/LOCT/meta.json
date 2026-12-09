@@ -40,8 +40,8 @@
     "asOfDate": "Dec 07 2026"
   },
   "marketPrice": {
-    "display": "$23.53",
-    "value": 23.53,
+    "display": "$23.57",
+    "value": 23.572,
     "asOfDate": "Dec 07 2026",
     "source": "Yahoo Finance last regular-session price"
   },
@@ -81,25 +81,25 @@
   "returns": {
     "derivedFrom": "official Goldman Sachs fund-page NAV returns (month-end table; performanceAsOf is its date); periods the page does not publish stay null and are never estimated from market prices",
     "monthEnd": {
-      "asOfDate": "Oct 31 2026",
-      "mo1": 0.33,
-      "mo1Text": "0.33%",
-      "mo3": 0.93,
-      "mo3Text": "0.93%",
-      "qtd": -0.17,
-      "qtdText": "-0.17%",
-      "ytd": 4.02,
-      "ytdText": "4.02%",
-      "yr1": 5.28,
-      "yr1Text": "5.28%",
-      "yr3": 5.92,
-      "yr3Text": "5.92%",
+      "asOfDate": "Nov 30 2026",
+      "mo1": -0.37,
+      "mo1Text": "-0.37%",
+      "mo3": 0.22,
+      "mo3Text": "0.22%",
+      "qtd": 0,
+      "qtdText": "0.00%",
+      "ytd": 3.64,
+      "ytdText": "3.64%",
+      "yr1": 4.33,
+      "yr1Text": "4.33%",
+      "yr3": 5.13,
+      "yr3Text": "5.13%",
       "yr5": null,
       "yr5Text": "—",
       "yr10": null,
       "yr10Text": "—",
-      "sinceInception": 5.85,
-      "sinceInceptionText": "5.85%"
+      "sinceInception": 5.57,
+      "sinceInceptionText": "5.57%"
     },
     "quarterEnd": {
       "asOfDate": "Sep 30 2026",
@@ -113,23 +113,23 @@
   },
   "officialMarketPriceReturns": {
     "monthEnd": {
-      "asOfDate": "Oct 31 2026",
-      "mo1": 0.4,
-      "mo1Text": "0.40%",
-      "mo3": 0.99,
-      "mo3Text": "0.99%",
-      "ytd": 4.1,
-      "ytdText": "4.10%",
-      "yr1": 5.34,
-      "yr1Text": "5.34%",
-      "yr3": 5.87,
-      "yr3Text": "5.87%",
+      "asOfDate": "Nov 30 2026",
+      "mo1": -0.41,
+      "mo1Text": "-0.41%",
+      "mo3": 0.25,
+      "mo3Text": "0.25%",
+      "ytd": 3.67,
+      "ytdText": "3.67%",
+      "yr1": 4.4,
+      "yr1Text": "4.40%",
+      "yr3": 5.05,
+      "yr3Text": "5.05%",
       "yr5": null,
       "yr5Text": "—",
       "yr10": null,
       "yr10Text": "—",
-      "sinceInception": 5.87,
-      "sinceInceptionText": "5.87%"
+      "sinceInception": 5.58,
+      "sinceInceptionText": "5.58%"
     },
     "quarterEnd": {
       "asOfDate": "Sep 30 2026",
@@ -332,8 +332,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 799,
-    "asOf": "Dec 07 2026",
+    "totalRows": 800,
+    "asOf": "Dec 08 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

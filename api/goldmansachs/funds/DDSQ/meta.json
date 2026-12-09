@@ -40,8 +40,8 @@
     "asOfDate": "Dec 07 2026"
   },
   "marketPrice": {
-    "display": "$21.30",
-    "value": 21.3,
+    "display": "$21.41",
+    "value": 21.41,
     "asOfDate": "Dec 07 2026",
     "source": "Yahoo Finance last regular-session price"
   },
@@ -81,15 +81,15 @@
   "returns": {
     "derivedFrom": "official Goldman Sachs fund-page NAV returns (month-end table; performanceAsOf is its date); periods the page does not publish stay null and are never estimated from market prices",
     "monthEnd": {
-      "asOfDate": "Oct 31 2026",
-      "mo1": -0.01,
-      "mo1Text": "-0.01%",
-      "mo3": 1.34,
-      "mo3Text": "1.34%",
-      "qtd": -0.84,
-      "qtdText": "-0.84%",
-      "ytd": 12.47,
-      "ytdText": "12.47%",
+      "asOfDate": "Nov 30 2026",
+      "mo1": -0.48,
+      "mo1Text": "-0.48%",
+      "mo3": -0.61,
+      "mo3Text": "-0.61%",
+      "qtd": -0.33,
+      "qtdText": "-0.33%",
+      "ytd": 11.92,
+      "ytdText": "11.92%",
       "yr1": null,
       "yr1Text": "—",
       "yr3": null,
@@ -113,13 +113,13 @@
   },
   "officialMarketPriceReturns": {
     "monthEnd": {
-      "asOfDate": "Oct 31 2026",
-      "mo1": 0,
-      "mo1Text": "0.00%",
-      "mo3": 1.27,
-      "mo3Text": "1.27%",
-      "ytd": 12.7,
-      "ytdText": "12.70%",
+      "asOfDate": "Nov 30 2026",
+      "mo1": -0.56,
+      "mo1Text": "-0.56%",
+      "mo3": -0.58,
+      "mo3Text": "-0.58%",
+      "ytd": 12.07,
+      "ytdText": "12.07%",
       "yr1": null,
       "yr1Text": "—",
       "yr3": null,
@@ -128,8 +128,8 @@
       "yr5Text": "—",
       "yr10": null,
       "yr10Text": "—",
-      "sinceInception": 12.7,
-      "sinceInceptionText": "12.70%"
+      "sinceInception": 12.07,
+      "sinceInceptionText": "12.07%"
     },
     "quarterEnd": {
       "asOfDate": "Sep 30 2026",
@@ -179,8 +179,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 234,
-    "asOf": "Dec 07 2026",
+    "totalRows": 235,
+    "asOf": "Dec 08 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

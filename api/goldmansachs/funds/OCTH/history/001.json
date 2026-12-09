@@ -2,7 +2,7 @@
   "ticker": "OCTH",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 799,
+  "totalRows": 800,
   "headers": [
     "Date",
     "Close",
@@ -4803,6 +4803,12 @@
       "Close": "23.674999237060547",
       "Adj Close": "23.67",
       "Volume": "500"
+    },
+    {
+      "Date": "Dec 08 2026",
+      "Close": "23.744699478149414",
+      "Adj Close": "23.74",
+      "Volume": "3253"
     }
   ]
 }

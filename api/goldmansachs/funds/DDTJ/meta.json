@@ -40,8 +40,8 @@
     "asOfDate": "Dec 07 2026"
   },
   "marketPrice": {
-    "display": "$20.02",
-    "value": 20.0198,
+    "display": "$20.11",
+    "value": 20.11,
     "asOfDate": "Dec 07 2026",
     "source": "Yahoo Finance last regular-session price"
   },
@@ -81,15 +81,15 @@
   "returns": {
     "derivedFrom": "official Goldman Sachs fund-page NAV returns (month-end table; performanceAsOf is its date); periods the page does not publish stay null and are never estimated from market prices",
     "monthEnd": {
-      "asOfDate": "Oct 31 2026",
-      "mo1": 0.07,
-      "mo1Text": "0.07%",
-      "mo3": 1.87,
-      "mo3Text": "1.87%",
-      "qtd": -2.82,
-      "qtdText": "-2.82%",
-      "ytd": 8.64,
-      "ytdText": "8.64%",
+      "asOfDate": "Nov 30 2026",
+      "mo1": -1.54,
+      "mo1Text": "-1.54%",
+      "mo3": -1.16,
+      "mo3Text": "-1.16%",
+      "qtd": -2.38,
+      "qtdText": "-2.38%",
+      "ytd": 6.97,
+      "ytdText": "6.97%",
       "yr1": null,
       "yr1Text": "—",
       "yr3": null,
@@ -113,13 +113,13 @@
   },
   "officialMarketPriceReturns": {
     "monthEnd": {
-      "asOfDate": "Oct 31 2026",
-      "mo1": -0.07,
-      "mo1Text": "-0.07%",
-      "mo3": 1.81,
-      "mo3Text": "1.81%",
-      "ytd": 8.63,
-      "ytdText": "8.63%",
+      "asOfDate": "Nov 30 2026",
+      "mo1": -1.29,
+      "mo1Text": "-1.29%",
+      "mo3": -0.93,
+      "mo3Text": "-0.93%",
+      "ytd": 7.23,
+      "ytdText": "7.23%",
       "yr1": null,
       "yr1Text": "—",
       "yr3": null,
@@ -128,8 +128,8 @@
       "yr5Text": "—",
       "yr10": null,
       "yr10Text": "—",
-      "sinceInception": 8.63,
-      "sinceInceptionText": "8.63%"
+      "sinceInception": 7.23,
+      "sinceInceptionText": "7.23%"
     },
     "quarterEnd": {
       "asOfDate": "Sep 30 2026",
@@ -179,8 +179,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 234,
-    "asOf": "Dec 07 2026",
+    "totalRows": 235,
+    "asOf": "Dec 08 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

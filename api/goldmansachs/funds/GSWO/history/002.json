@@ -2,7 +2,7 @@
   "ticker": "GSWO",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1185,
+  "totalRows": 1186,
   "headers": [
     "Date",
     "Close",
@@ -1119,6 +1119,12 @@
       "Close": "61.268001556396484",
       "Adj Close": "61.27",
       "Volume": "73100"
+    },
+    {
+      "Date": "Dec 08 2026",
+      "Close": "61.55390167236328",
+      "Adj Close": "61.55",
+      "Volume": "46901"
     }
   ]
 }

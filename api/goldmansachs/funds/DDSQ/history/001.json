@@ -2,7 +2,7 @@
   "ticker": "DDSQ",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 234,
+  "totalRows": 235,
   "headers": [
     "Date",
     "Close",
@@ -1413,6 +1413,12 @@
       "Close": "21.299999237060547",
       "Adj Close": "21.3",
       "Volume": "20100"
+    },
+    {
+      "Date": "Dec 08 2026",
+      "Close": "21.40999984741211",
+      "Adj Close": "21.41",
+      "Volume": "11883"
     }
   ]
 }
