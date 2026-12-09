@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV109040/38149W473/goldman-sachs-core-bond-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV109040/38149W473/goldman-sachs-core-bond-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 07 2026",
+    "productPageAsOf": "Dec 08 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV109040/38149W473/goldman-sachs-core-bond-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GBND",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-07)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-08)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$48.54",
-    "value": 48.54,
-    "asOfDate": "Dec 07 2026"
+    "display": "$48.48",
+    "value": 48.48,
+    "asOfDate": "Dec 08 2026"
   },
   "marketPrice": {
-    "display": "$48.53",
-    "value": 48.53,
-    "asOfDate": "Dec 07 2026",
+    "display": "$48.48",
+    "value": 48.48,
+    "asOfDate": "Dec 08 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "-0.02%",
-    "value": -0.02,
-    "asOfDate": "Dec 07 2026",
+    "display": "0.00%",
+    "value": 0,
+    "asOfDate": "Dec 08 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$590.94 M",
-    "value": 590940000,
-    "asOfDate": "Dec 07 2026",
+    "display": "$590.29 M",
+    "value": 590290000,
+    "asOfDate": "Dec 08 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
-    "publishedTotalHoldings": 655,
-    "bidAskMidpoint": 48.54,
+    "publishedTotalHoldings": 656,
+    "bidAskMidpoint": 48.51,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 62,
@@ -86,8 +86,8 @@
       "mo1Text": "0.13%",
       "mo3": -0.38,
       "mo3Text": "-0.38%",
-      "qtd": 1.38,
-      "qtdText": "1.38%",
+      "qtd": 1.76,
+      "qtdText": "1.76%",
       "ytd": -0.65,
       "ytdText": "-0.65%",
       "yr1": -0.9,
@@ -232,9 +232,9 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 07 2026",
-    "asOf": "Dec 07 2026",
-    "top10Pct": 25.93,
+    "asOfDate": "Dec 08 2026",
+    "asOf": "Dec 08 2026",
+    "top10Pct": 25.73,
     "rows": [
       {
         "name": "US GOVT 4.625% 30 APR 2029",
@@ -242,7 +242,7 @@
       },
       {
         "name": "FNCL 2.50 01/27 TBA",
-        "weight": 3.64
+        "weight": 3.63
       },
       {
         "name": "US GOVT 5% 15 MAY 2056",
@@ -250,7 +250,7 @@
       },
       {
         "name": "US GOVT 5% 15 MAY 2046",
-        "weight": 2.5
+        "weight": 2.49
       },
       {
         "name": "US GOVT 4.375% 15 SEP 2029",
@@ -262,19 +262,19 @@
       },
       {
         "name": "US GOVT 4.25% 15 AUG 2054",
-        "weight": 2.34
-      },
-      {
-        "name": "US GOVT 4.25% 31 JUL 2028",
-        "weight": 1.96
+        "weight": 2.33
       },
       {
         "name": "FNCL 6.00 01/27 TBA",
-        "weight": 1.85
+        "weight": 1.84
       },
       {
         "name": "US GOVT 4.625% 15 FEB 2046",
         "weight": 1.84
+      },
+      {
+        "name": "FNCL 2.00 01/27 TBA",
+        "weight": 1.8
       }
     ]
   },
@@ -285,20 +285,20 @@
       "holdings/003.json"
     ],
     "pageSize": 250,
-    "totalRows": 676,
-    "asOfDate": "2026-12-07",
-    "asOf": "Dec 07 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-07)",
+    "totalRows": 677,
+    "asOfDate": "2026-12-08",
+    "asOf": "Dec 08 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-08)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
-    "publishedTotalHoldings": 655
+    "publishedTotalHoldings": 656
   },
   "history": {
     "pages": [
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 366,
-    "asOf": "Dec 08 2026",
+    "totalRows": 367,
+    "asOf": "Dec 09 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

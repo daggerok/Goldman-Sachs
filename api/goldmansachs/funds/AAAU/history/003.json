@@ -2,7 +2,7 @@
   "ticker": "AAAU",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2090,
+  "totalRows": 2091,
   "headers": [
     "Date",
     "Close",
@@ -549,6 +549,12 @@
       "Close": "37.06999969482422",
       "Adj Close": "37.07",
       "Volume": "800300"
+    },
+    {
+      "Date": "Dec 09 2026",
+      "Close": "37.310001373291016",
+      "Adj Close": "37.31",
+      "Volume": "503314"
     }
   ]
 }

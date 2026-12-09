@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV102746/381430453/goldman-sachs-access-high-yield-corporate-bond-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV102746/381430453/goldman-sachs-access-high-yield-corporate-bond-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 07 2026",
+    "productPageAsOf": "Dec 08 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV102746/381430453/goldman-sachs-access-high-yield-corporate-bond-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GHYB",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-07)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-08)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -37,31 +37,31 @@
   "nav": {
     "display": "$42.62",
     "value": 42.62,
-    "asOfDate": "Dec 07 2026"
+    "asOfDate": "Dec 08 2026"
   },
   "marketPrice": {
-    "display": "$42.59",
-    "value": 42.59,
-    "asOfDate": "Dec 07 2026",
+    "display": "$42.62",
+    "value": 42.62,
+    "asOfDate": "Dec 08 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "-0.08%",
-    "value": -0.08,
-    "asOfDate": "Dec 07 2026",
+    "display": "0.00%",
+    "value": 0,
+    "asOfDate": "Dec 08 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
     "display": "$123.60 M",
     "value": 123600000,
-    "asOfDate": "Dec 07 2026",
+    "asOfDate": "Dec 08 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 838,
-    "bidAskMidpoint": 42.59,
+    "bidAskMidpoint": 42.61,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 13,
@@ -86,8 +86,8 @@
       "mo1Text": "0.42%",
       "mo3": -1.09,
       "mo3Text": "-1.09%",
-      "qtd": -0.58,
-      "qtdText": "-0.58%",
+      "qtd": -0.4,
+      "qtdText": "-0.40%",
       "ytd": 0.3,
       "ytdText": "0.30%",
       "yr1": 1.35,
@@ -600,21 +600,21 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 07 2026",
-    "asOf": "Dec 07 2026",
+    "asOfDate": "Dec 08 2026",
+    "asOf": "Dec 08 2026",
     "top10Pct": 5.05,
     "rows": [
       {
         "name": "ECHOSTAR CORPORATION 10.75% 30 NOV 2029-26",
-        "weight": 0.98
+        "weight": 0.97
       },
       {
         "name": "SOFTBANK GROUP CORP. 9.25% 01 APR 2032-32 144A",
         "weight": 0.56
       },
       {
-        "name": "PARAMOUNT SKYDANCE CORP 4.875% 15 MAY 2030-30 144A",
-        "weight": 0.48
+        "name": "SKYDANCE CORPORATION 4.875% 15 MAY 2030-30 144A",
+        "weight": 0.49
       },
       {
         "name": "CLOUD SOFTWARE GROUP, LLC 6.5% 31 MAR 2029-27 144A",
@@ -625,7 +625,7 @@
         "weight": 0.46
       },
       {
-        "name": "PARAMOUNT SKYDANCE CORP 4.904% 15 MAR 2032-31 144A",
+        "name": "SKYDANCE CORPORATION 4.904% 15 MAR 2032-31 144A",
         "weight": 0.44
       },
       {
@@ -655,9 +655,9 @@
     ],
     "pageSize": 250,
     "totalRows": 839,
-    "asOfDate": "2026-12-07",
-    "asOf": "Dec 07 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-07)",
+    "asOfDate": "2026-12-08",
+    "asOf": "Dec 08 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-08)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
     "publishedTotalHoldings": 838
   },
@@ -668,8 +668,8 @@
       "history/003.json"
     ],
     "pageSize": 1000,
-    "totalRows": 2314,
-    "asOf": "Dec 08 2026",
+    "totalRows": 2315,
+    "asOf": "Dec 09 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

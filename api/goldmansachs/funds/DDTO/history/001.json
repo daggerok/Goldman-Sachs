@@ -2,7 +2,7 @@
   "ticker": "DDTO",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 299,
+  "totalRows": 300,
   "headers": [
     "Date",
     "Close",
@@ -1803,6 +1803,12 @@
       "Close": "23.07900047302246",
       "Adj Close": "23.08",
       "Volume": "1200"
+    },
+    {
+      "Date": "Dec 09 2026",
+      "Close": "23.1299991607666",
+      "Adj Close": "23.13",
+      "Volume": "149"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "EPRF",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2651,
+  "totalRows": 2652,
   "headers": [
     "Date",
     "Close",
@@ -3915,6 +3915,12 @@
       "Close": "15.15999984741211",
       "Adj Close": "15.16",
       "Volume": "60700"
+    },
+    {
+      "Date": "Dec 09 2026",
+      "Close": "15.1850004196167",
+      "Adj Close": "15.19",
+      "Volume": "37619"
     }
   ]
 }

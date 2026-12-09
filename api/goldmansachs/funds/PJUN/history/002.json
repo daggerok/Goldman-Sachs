@@ -2,7 +2,7 @@
   "ticker": "PJUN",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1891,
+  "totalRows": 1892,
   "headers": [
     "Date",
     "Close",
@@ -5355,6 +5355,12 @@
       "Close": "42.81100082397461",
       "Adj Close": "42.81",
       "Volume": "22700"
+    },
+    {
+      "Date": "Dec 09 2026",
+      "Close": "42.75",
+      "Adj Close": "42.75",
+      "Volume": "2949"
     }
   ]
 }

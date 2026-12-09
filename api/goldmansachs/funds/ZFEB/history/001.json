@@ -2,7 +2,7 @@
   "ticker": "ZFEB",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 465,
+  "totalRows": 466,
   "headers": [
     "Date",
     "Close",
@@ -2799,6 +2799,12 @@
       "Close": "26.31100082397461",
       "Adj Close": "26.31",
       "Volume": "4100"
+    },
+    {
+      "Date": "Dec 09 2026",
+      "Close": "26.311100006103516",
+      "Adj Close": "26.31",
+      "Volume": "308"
     }
   ]
 }

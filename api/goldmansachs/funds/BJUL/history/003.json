@@ -2,7 +2,7 @@
   "ticker": "BJUL",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2080,
+  "totalRows": 2081,
   "headers": [
     "Date",
     "Close",
@@ -489,6 +489,12 @@
       "Close": "53.459999084472656",
       "Adj Close": "53.46",
       "Volume": "56100"
+    },
+    {
+      "Date": "Dec 09 2026",
+      "Close": "53.41999816894531",
+      "Adj Close": "53.42",
+      "Volume": "4860"
     }
   ]
 }

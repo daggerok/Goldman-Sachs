@@ -2,7 +2,7 @@
   "ticker": "BDEC",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1764,
+  "totalRows": 1765,
   "headers": [
     "Date",
     "Close",
@@ -4593,6 +4593,12 @@
       "Close": "52.125999450683594",
       "Adj Close": "52.13",
       "Volume": "27600"
+    },
+    {
+      "Date": "Dec 09 2026",
+      "Close": "52.119998931884766",
+      "Adj Close": "52.12",
+      "Volume": "9306"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "XTOC",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1302,
+  "totalRows": 1303,
   "headers": [
     "Date",
     "Close",
@@ -1821,6 +1821,12 @@
       "Close": "35.875",
       "Adj Close": "35.88",
       "Volume": "5500"
+    },
+    {
+      "Date": "Dec 09 2026",
+      "Close": "35.91999816894531",
+      "Adj Close": "35.92",
+      "Volume": "652"
     }
   ]
 }

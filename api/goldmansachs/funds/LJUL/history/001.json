@@ -2,7 +2,7 @@
   "ticker": "LJUL",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 613,
+  "totalRows": 614,
   "headers": [
     "Date",
     "Close",
@@ -3687,6 +3687,12 @@
       "Close": "23.709999084472656",
       "Adj Close": "23.71",
       "Volume": "300"
+    },
+    {
+      "Date": "Dec 09 2026",
+      "Close": "23.709999084472656",
+      "Adj Close": "23.71",
+      "Volume": "108"
     }
   ]
 }

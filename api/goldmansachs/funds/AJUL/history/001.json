@@ -2,7 +2,7 @@
   "ticker": "AJUL",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 613,
+  "totalRows": 614,
   "headers": [
     "Date",
     "Close",
@@ -3687,6 +3687,12 @@
       "Close": "29.972000122070312",
       "Adj Close": "29.97",
       "Volume": "5200"
+    },
+    {
+      "Date": "Dec 09 2026",
+      "Close": "29.971900939941406",
+      "Adj Close": "29.97",
+      "Volume": "8"
     }
   ]
 }

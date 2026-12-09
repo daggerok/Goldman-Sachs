@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV105332/38149W614/goldman-sachs-small-cap-equity-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV105332/38149W614/goldman-sachs-small-cap-equity-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 07 2026",
+    "productPageAsOf": "Dec 08 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV105332/38149W614/goldman-sachs-small-cap-equity-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GSC",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-07)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-08)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$62.64",
-    "value": 62.64,
-    "asOfDate": "Dec 07 2026"
+    "display": "$62.76",
+    "value": 62.76,
+    "asOfDate": "Dec 08 2026"
   },
   "marketPrice": {
-    "display": "$62.66",
-    "value": 62.66,
-    "asOfDate": "Dec 07 2026",
+    "display": "$62.72",
+    "value": 62.72,
+    "asOfDate": "Dec 08 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "0.03%",
-    "value": 0.03,
-    "asOfDate": "Dec 07 2026",
+    "display": "-0.01%",
+    "value": -0.01,
+    "asOfDate": "Dec 08 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$319.45 M",
-    "value": 319450000,
-    "asOfDate": "Dec 07 2026",
+    "display": "$324.76 M",
+    "value": 324760000,
+    "asOfDate": "Dec 08 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 95,
-    "bidAskMidpoint": 62.65,
+    "bidAskMidpoint": 62.76,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 48,
@@ -86,8 +86,8 @@
       "mo1Text": "-0.92%",
       "mo3": -3.43,
       "mo3Text": "-3.43%",
-      "qtd": 0.69,
-      "qtdText": "0.69%",
+      "qtd": 0.37,
+      "qtdText": "0.37%",
       "ytd": 15.34,
       "ytdText": "15.34%",
       "yr1": 14.6,
@@ -216,49 +216,49 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 07 2026",
-    "asOf": "Dec 07 2026",
-    "top10Pct": 16.92,
+    "asOfDate": "Dec 08 2026",
+    "asOf": "Dec 08 2026",
+    "top10Pct": 16.58,
     "rows": [
       {
         "name": "Life Time Group Holdings Inc",
-        "weight": 2.04
+        "weight": 1.91
       },
       {
         "name": "Glaukos Corp",
-        "weight": 1.98
+        "weight": 1.91
       },
       {
         "name": "Manhattan Associates Inc",
-        "weight": 1.78
+        "weight": 1.79
       },
       {
         "name": "Skyward Specialty Insurance Group Inc",
-        "weight": 1.72
-      },
-      {
-        "name": "Alkermes PLC",
-        "weight": 1.68
+        "weight": 1.69
       },
       {
         "name": "Terex Corp",
-        "weight": 1.66
+        "weight": 1.64
       },
       {
-        "name": "Terreno Realty Corp",
-        "weight": 1.57
-      },
-      {
-        "name": "Lindblad Expeditions Holdings Inc",
-        "weight": 1.52
-      },
-      {
-        "name": "Teleflex Inc",
-        "weight": 1.49
+        "name": "Alkermes PLC",
+        "weight": 1.59
       },
       {
         "name": "JFrog Ltd",
-        "weight": 1.48
+        "weight": 1.57
+      },
+      {
+        "name": "Terreno Realty Corp",
+        "weight": 1.54
+      },
+      {
+        "name": "Lindblad Expeditions Holdings Inc",
+        "weight": 1.49
+      },
+      {
+        "name": "Valley National Bancorp",
+        "weight": 1.45
       }
     ]
   },
@@ -268,9 +268,9 @@
     ],
     "pageSize": 250,
     "totalRows": 97,
-    "asOfDate": "2026-12-07",
-    "asOf": "Dec 07 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-07)",
+    "asOfDate": "2026-12-08",
+    "asOf": "Dec 08 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-08)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
     "publishedTotalHoldings": 95
   },
@@ -279,8 +279,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 796,
-    "asOf": "Dec 08 2026",
+    "totalRows": 797,
+    "asOf": "Dec 09 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

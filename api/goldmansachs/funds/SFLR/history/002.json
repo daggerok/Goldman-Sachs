@@ -2,7 +2,7 @@
   "ticker": "SFLR",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1023,
+  "totalRows": 1024,
   "headers": [
     "Date",
     "Close",
@@ -147,6 +147,12 @@
       "Close": "37.779998779296875",
       "Adj Close": "37.78",
       "Volume": "234000"
+    },
+    {
+      "Date": "Dec 09 2026",
+      "Close": "37.63489532470703",
+      "Adj Close": "37.63",
+      "Volume": "41607"
     }
   ]
 }

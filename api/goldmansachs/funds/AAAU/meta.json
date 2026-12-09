@@ -7,7 +7,7 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV103623/38150K103/goldman-sachs-physical-gold-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV103623/38150K103/goldman-sachs-physical-gold-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 07 2026",
+    "productPageAsOf": "Dec 08 2026",
     "holdingsDownload": null,
     "distributionsDownload": null,
     "navHistoryDownload": null,
@@ -35,35 +35,35 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$37.27",
-    "value": 37.27,
-    "asOfDate": "Dec 07 2026"
+    "display": "$37.31",
+    "value": 37.31,
+    "asOfDate": "Dec 08 2026"
   },
   "marketPrice": {
-    "display": "$37.25",
-    "value": 37.25,
-    "asOfDate": "Dec 07 2026",
+    "display": "$37.07",
+    "value": 37.07,
+    "asOfDate": "Dec 08 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "-0.07%",
-    "value": -0.07,
-    "asOfDate": "Dec 07 2026",
+    "display": "-0.64%",
+    "value": -0.64,
+    "asOfDate": "Dec 08 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
     "display": "$2.37 B",
-    "value": 2368580000,
-    "asOfDate": "Dec 07 2026",
+    "value": 2371320000,
+    "asOfDate": "Dec 08 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": null,
-    "bidAskMidpoint": 37.25,
-    "lbmaGoldPrice": 3725.6,
-    "lbmaGoldPriceAsOf": "Dec 04 2026",
+    "bidAskMidpoint": 37.07,
+    "lbmaGoldPrice": 3782.95,
+    "lbmaGoldPriceAsOf": "Dec 07 2026",
     "premiumDays": 32,
     "atNavDays": 1,
     "discountDays": 31
@@ -86,8 +86,8 @@
       "mo1Text": "-6.66%",
       "mo3": -19.97,
       "mo3Text": "-19.97%",
-      "qtd": -9.91,
-      "qtdText": "-9.91%",
+      "qtd": -9.33,
+      "qtdText": "-9.33%",
       "ytd": -15.34,
       "ytdText": "-15.34%",
       "yr1": -13,
@@ -178,8 +178,8 @@
       "history/003.json"
     ],
     "pageSize": 1000,
-    "totalRows": 2090,
-    "asOf": "Dec 08 2026",
+    "totalRows": 2091,
+    "asOf": "Dec 09 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }
