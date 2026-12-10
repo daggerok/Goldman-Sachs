@@ -2,7 +2,7 @@
   "ticker": "QTJL",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1367,
+  "totalRows": 1368,
   "headers": [
     "Date",
     "Close",
@@ -2208,9 +2208,15 @@
     },
     {
       "Date": "Dec 09 2026",
-      "Close": "38.18539810180664",
+      "Close": "38.185001373291016",
       "Adj Close": "38.19",
       "Volume": "300"
+    },
+    {
+      "Date": "Dec 10 2026",
+      "Close": "38.18539810180664",
+      "Adj Close": "38.19",
+      "Volume": "15"
     }
   ]
 }

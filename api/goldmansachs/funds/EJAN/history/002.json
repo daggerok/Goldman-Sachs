@@ -2,7 +2,7 @@
   "ticker": "EJAN",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1744,
+  "totalRows": 1745,
   "headers": [
     "Date",
     "Close",
@@ -4470,9 +4470,15 @@
     },
     {
       "Date": "Dec 09 2026",
-      "Close": "35.45029830932617",
+      "Close": "35.45000076293945",
       "Adj Close": "35.45",
-      "Volume": "56460"
+      "Volume": "56500"
+    },
+    {
+      "Date": "Dec 10 2026",
+      "Close": "34.810001373291016",
+      "Adj Close": "34.81",
+      "Volume": "25284"
     }
   ]
 }

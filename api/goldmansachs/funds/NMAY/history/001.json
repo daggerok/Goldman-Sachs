@@ -2,7 +2,7 @@
   "ticker": "NMAY",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 405,
+  "totalRows": 406,
   "headers": [
     "Date",
     "Close",
@@ -2438,7 +2438,13 @@
       "Date": "Dec 09 2026",
       "Close": "28.770000457763672",
       "Adj Close": "28.77",
-      "Volume": "114185"
+      "Volume": "114200"
+    },
+    {
+      "Date": "Dec 10 2026",
+      "Close": "28.469999313354492",
+      "Adj Close": "28.47",
+      "Volume": "1131"
     }
   ]
 }

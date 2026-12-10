@@ -2,7 +2,7 @@
   "ticker": "ZOCT",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 550,
+  "totalRows": 551,
   "headers": [
     "Date",
     "Close",
@@ -3306,9 +3306,15 @@
     },
     {
       "Date": "Dec 09 2026",
-      "Close": "27.90049934387207",
+      "Close": "27.900999069213867",
       "Adj Close": "27.9",
-      "Volume": "25637"
+      "Volume": "25600"
+    },
+    {
+      "Date": "Dec 10 2026",
+      "Close": "27.767000198364258",
+      "Adj Close": "27.77",
+      "Volume": "41920"
     }
   ]
 }

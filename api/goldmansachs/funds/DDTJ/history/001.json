@@ -2,7 +2,7 @@
   "ticker": "DDTJ",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 236,
+  "totalRows": 237,
   "headers": [
     "Date",
     "Close",
@@ -1424,7 +1424,13 @@
       "Date": "Dec 09 2026",
       "Close": "20.100000381469727",
       "Adj Close": "20.1",
-      "Volume": "1221"
+      "Volume": "1200"
+    },
+    {
+      "Date": "Dec 10 2026",
+      "Close": "19.770000457763672",
+      "Adj Close": "19.77",
+      "Volume": "5193"
     }
   ]
 }

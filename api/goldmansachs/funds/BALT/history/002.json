@@ -2,7 +2,7 @@
   "ticker": "BALT",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1367,
+  "totalRows": 1368,
   "headers": [
     "Date",
     "Close",
@@ -2211,6 +2211,12 @@
       "Close": "34.77000045776367",
       "Adj Close": "34.77",
       "Volume": "393000"
+    },
+    {
+      "Date": "Dec 10 2026",
+      "Close": "34.727298736572266",
+      "Adj Close": "34.73",
+      "Volume": "278674"
     }
   ]
 }

@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV109508/38149W424/goldman-sachs-enhanced-u-s-equity-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV109508/38149W424/goldman-sachs-enhanced-u-s-equity-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 08 2026",
+    "productPageAsOf": "Dec 09 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV109508/38149W424/goldman-sachs-enhanced-u-s-equity-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GUSE",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-08)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-09)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -37,31 +37,31 @@
   "nav": {
     "display": "$43.68",
     "value": 43.68,
-    "asOfDate": "Dec 08 2026"
+    "asOfDate": "Dec 09 2026"
   },
   "marketPrice": {
-    "display": "$43.73",
-    "value": 43.73,
-    "asOfDate": "Dec 08 2026",
+    "display": "$43.67",
+    "value": 43.67,
+    "asOfDate": "Dec 09 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "0.10%",
-    "value": 0.1,
-    "asOfDate": "Dec 08 2026",
+    "display": "-0.02%",
+    "value": -0.02,
+    "asOfDate": "Dec 09 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$457.70 M",
-    "value": 457700000,
-    "asOfDate": "Dec 08 2026",
+    "display": "$470.75 M",
+    "value": 470750000,
+    "asOfDate": "Dec 09 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 121,
-    "bidAskMidpoint": 43.71,
+    "bidAskMidpoint": 43.68,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 20,
@@ -86,8 +86,8 @@
       "mo1Text": "-1.03%",
       "mo3": 0.6,
       "mo3Text": "0.60%",
-      "qtd": -4.61,
-      "qtdText": "-4.61%",
+      "qtd": -6.99,
+      "qtdText": "-6.99%",
       "ytd": 11.87,
       "ytdText": "11.87%",
       "yr1": 12.48,
@@ -168,49 +168,49 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 08 2026",
-    "asOf": "Dec 08 2026",
-    "top10Pct": 36.45,
+    "asOfDate": "Dec 09 2026",
+    "asOf": "Dec 09 2026",
+    "top10Pct": 36.17,
     "rows": [
       {
         "name": "Apple Inc",
-        "weight": 8.19
+        "weight": 8.15
       },
       {
         "name": "Microsoft Corp",
-        "weight": 5.64
+        "weight": 5.42
       },
       {
         "name": "NVIDIA Corp",
-        "weight": 4.71
+        "weight": 4.81
       },
       {
         "name": "Amazon.com Inc",
-        "weight": 4.38
+        "weight": 4.35
       },
       {
         "name": "Alphabet Inc",
-        "weight": 2.94
+        "weight": 2.92
       },
       {
         "name": "Meta Platforms Inc",
-        "weight": 2.4
+        "weight": 2.36
       },
       {
         "name": "Broadcom Inc",
-        "weight": 2.28
+        "weight": 2.31
       },
       {
         "name": "Eli Lilly & Co",
-        "weight": 2.21
+        "weight": 2.18
       },
       {
         "name": "Coca-Cola Co",
-        "weight": 1.88
+        "weight": 1.87
       },
       {
         "name": "Berkshire Hathaway Inc",
-        "weight": 1.82
+        "weight": 1.8
       }
     ]
   },
@@ -220,9 +220,9 @@
     ],
     "pageSize": 250,
     "totalRows": 122,
-    "asOfDate": "2026-12-08",
-    "asOf": "Dec 08 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-08)",
+    "asOfDate": "2026-12-09",
+    "asOf": "Dec 09 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-09)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
     "publishedTotalHoldings": 121
   },
@@ -231,8 +231,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 267,
-    "asOf": "Dec 09 2026",
+    "totalRows": 268,
+    "asOf": "Dec 10 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

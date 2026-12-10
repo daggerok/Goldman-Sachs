@@ -2,7 +2,7 @@
   "ticker": "GVLE",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 267,
+  "totalRows": 268,
   "headers": [
     "Date",
     "Close",
@@ -1611,6 +1611,12 @@
       "Close": "48.005001068115234",
       "Adj Close": "48",
       "Volume": "1300"
+    },
+    {
+      "Date": "Dec 10 2026",
+      "Close": "47.4900016784668",
+      "Adj Close": "47.49",
+      "Volume": "915"
     }
   ]
 }

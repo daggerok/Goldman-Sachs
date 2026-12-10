@@ -2,7 +2,7 @@
   "ticker": "NJUL",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1618,
+  "totalRows": 1619,
   "headers": [
     "Date",
     "Close",
@@ -3714,9 +3714,15 @@
     },
     {
       "Date": "Dec 09 2026",
-      "Close": "73.36840057373047",
+      "Close": "73.36799621582031",
       "Adj Close": "73.37",
-      "Volume": "6063"
+      "Volume": "6100"
+    },
+    {
+      "Date": "Dec 10 2026",
+      "Close": "72.6500015258789",
+      "Adj Close": "72.65",
+      "Volume": "2150"
     }
   ]
 }

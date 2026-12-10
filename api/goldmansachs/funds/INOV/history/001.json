@@ -2,7 +2,7 @@
   "ticker": "INOV",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 779,
+  "totalRows": 780,
   "headers": [
     "Date",
     "Close",
@@ -4680,9 +4680,15 @@
     },
     {
       "Date": "Dec 09 2026",
-      "Close": "36.31520080566406",
+      "Close": "36.314998626708984",
       "Adj Close": "36.32",
-      "Volume": "3244"
+      "Volume": "3200"
+    },
+    {
+      "Date": "Dec 10 2026",
+      "Close": "35.84199905395508",
+      "Adj Close": "35.84",
+      "Volume": "2418"
     }
   ]
 }

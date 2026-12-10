@@ -2,7 +2,7 @@
   "ticker": "XTJL",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1367,
+  "totalRows": 1368,
   "headers": [
     "Date",
     "Close",
@@ -2208,9 +2208,15 @@
     },
     {
       "Date": "Dec 09 2026",
+      "Close": "40.7140007019043",
+      "Adj Close": "40.71",
+      "Volume": "1200"
+    },
+    {
+      "Date": "Dec 10 2026",
       "Close": "40.71390151977539",
       "Adj Close": "40.71",
-      "Volume": "1166"
+      "Volume": "13"
     }
   ]
 }

@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV109507/38149W432/goldman-sachs-technology-opportunities-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV109507/38149W432/goldman-sachs-technology-opportunities-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 08 2026",
+    "productPageAsOf": "Dec 09 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV109507/38149W432/goldman-sachs-technology-opportunities-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GTOP",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-08)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-09)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "Yahoo Finance chart dividend events (fund-page Distributions table unavailable)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$43.53",
-    "value": 43.53,
-    "asOfDate": "Dec 08 2026"
+    "display": "$41.84",
+    "value": 41.84,
+    "asOfDate": "Dec 09 2026"
   },
   "marketPrice": {
-    "display": "$41.31",
-    "value": 41.31,
-    "asOfDate": "Dec 08 2026",
+    "display": "$41.74",
+    "value": 41.74,
+    "asOfDate": "Dec 09 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "-0.22%",
-    "value": -0.22,
-    "asOfDate": "Dec 08 2026",
+    "display": "-0.24%",
+    "value": -0.24,
+    "asOfDate": "Dec 09 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$631.60 M",
-    "value": 631600000,
-    "asOfDate": "Dec 08 2026",
+    "display": "$1.77 B",
+    "value": 1768450000,
+    "asOfDate": "Dec 09 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 37,
-    "bidAskMidpoint": 43.42,
+    "bidAskMidpoint": 41.77,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 5,
@@ -86,8 +86,8 @@
       "mo1Text": "-8.30%",
       "mo3": -0.45,
       "mo3Text": "-0.45%",
-      "qtd": -15.18,
-      "qtdText": "-15.18%",
+      "qtd": -17.29,
+      "qtdText": "-17.29%",
       "ytd": 18.8,
       "ytdText": "18.80%",
       "yr1": 12.56,
@@ -168,49 +168,49 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 08 2026",
-    "asOf": "Dec 08 2026",
-    "top10Pct": 49.06,
+    "asOfDate": "Dec 09 2026",
+    "asOf": "Dec 09 2026",
+    "top10Pct": 51.27,
     "rows": [
       {
         "name": "Alphabet Inc",
-        "weight": 9.73
+        "weight": 10.07
       },
       {
         "name": "NVIDIA Corp",
-        "weight": 6.31
+        "weight": 6.71
       },
       {
         "name": "Amazon.com Inc",
-        "weight": 5.26
+        "weight": 5.44
       },
       {
         "name": "Apple Inc",
-        "weight": 4.98
-      },
-      {
-        "name": "Microsoft Corp",
-        "weight": 4.59
+        "weight": 5.15
       },
       {
         "name": "Meta Platforms Inc",
-        "weight": 4.53
+        "weight": 4.65
+      },
+      {
+        "name": "Microsoft Corp",
+        "weight": 4.58
       },
       {
         "name": "Advanced Micro Devices Inc",
-        "weight": 4.03
+        "weight": 4.38
       },
       {
         "name": "KLA Corp",
-        "weight": 3.23
+        "weight": 3.46
       },
       {
         "name": "Texas Instruments Inc",
-        "weight": 3.22
+        "weight": 3.45
       },
       {
-        "name": "Palo Alto Networks Inc",
-        "weight": 3.18
+        "name": "Micron Technology Inc",
+        "weight": 3.38
       }
     ]
   },
@@ -220,9 +220,9 @@
     ],
     "pageSize": 250,
     "totalRows": 37,
-    "asOfDate": "2026-12-08",
-    "asOf": "Dec 08 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-08)",
+    "asOfDate": "2026-12-09",
+    "asOf": "Dec 09 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-09)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
     "publishedTotalHoldings": 37
   },
@@ -231,8 +231,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 253,
-    "asOf": "Dec 09 2026",
+    "totalRows": 254,
+    "asOf": "Dec 10 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

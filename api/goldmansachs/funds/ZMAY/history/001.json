@@ -2,7 +2,7 @@
   "ticker": "ZMAY",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 405,
+  "totalRows": 406,
   "headers": [
     "Date",
     "Close",
@@ -2436,9 +2436,15 @@
     },
     {
       "Date": "Dec 09 2026",
-      "Close": "26.180500030517578",
+      "Close": "26.180999755859375",
       "Adj Close": "26.18",
-      "Volume": "8350"
+      "Volume": "8400"
+    },
+    {
+      "Date": "Dec 10 2026",
+      "Close": "26.059200286865234",
+      "Adj Close": "26.06",
+      "Volume": "489"
     }
   ]
 }

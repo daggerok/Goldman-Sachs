@@ -2,7 +2,7 @@
   "ticker": "GSUS",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1649,
+  "totalRows": 1650,
   "headers": [
     "Date",
     "Close",
@@ -3903,6 +3903,12 @@
       "Close": "100.0999984741211",
       "Adj Close": "100.1",
       "Volume": "56200"
+    },
+    {
+      "Date": "Dec 10 2026",
+      "Close": "97.47000122070312",
+      "Adj Close": "97.47",
+      "Volume": "34220"
     }
   ]
 }

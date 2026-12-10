@@ -2,7 +2,7 @@
   "ticker": "XDQQ",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1430,
+  "totalRows": 1431,
   "headers": [
     "Date",
     "Close",
@@ -2586,9 +2586,15 @@
     },
     {
       "Date": "Dec 09 2026",
-      "Close": "36.03969955444336",
+      "Close": "36.040000915527344",
       "Adj Close": "36.04",
-      "Volume": "6434"
+      "Volume": "6400"
+    },
+    {
+      "Date": "Dec 10 2026",
+      "Close": "35.400001525878906",
+      "Adj Close": "35.4",
+      "Volume": "1251"
     }
   ]
 }

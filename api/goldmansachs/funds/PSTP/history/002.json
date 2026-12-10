@@ -2,7 +2,7 @@
   "ticker": "PSTP",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1195,
+  "totalRows": 1196,
   "headers": [
     "Date",
     "Close",
@@ -1176,9 +1176,15 @@
     },
     {
       "Date": "Dec 09 2026",
-      "Close": "36.5181999206543",
+      "Close": "36.518001556396484",
       "Adj Close": "36.52",
-      "Volume": "6415"
+      "Volume": "6400"
+    },
+    {
+      "Date": "Dec 10 2026",
+      "Close": "36.154998779296875",
+      "Adj Close": "36.15",
+      "Volume": "2411"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "ZAPR",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 426,
+  "totalRows": 427,
   "headers": [
     "Date",
     "Close",
@@ -2564,7 +2564,13 @@
       "Date": "Dec 09 2026",
       "Close": "27.139999389648438",
       "Adj Close": "27.14",
-      "Volume": "3452"
+      "Volume": "3500"
+    },
+    {
+      "Date": "Dec 10 2026",
+      "Close": "26.989999771118164",
+      "Adj Close": "26.99",
+      "Volume": "1415"
     }
   ]
 }

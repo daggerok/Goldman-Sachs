@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV103362/381430180/goldman-sachs-market-beta-international-equity-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV103362/381430180/goldman-sachs-market-beta-international-equity-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 08 2026",
+    "productPageAsOf": "Dec 09 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV103362/381430180/goldman-sachs-market-beta-international-equity-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GSID",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-08)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-09)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$72.76",
-    "value": 72.76,
-    "asOfDate": "Dec 08 2026"
+    "display": "$72.79",
+    "value": 72.79,
+    "asOfDate": "Dec 09 2026"
   },
   "marketPrice": {
-    "display": "$72.92",
-    "value": 72.92,
-    "asOfDate": "Dec 08 2026",
+    "display": "$73.06",
+    "value": 73.06,
+    "asOfDate": "Dec 09 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "0.21%",
-    "value": 0.21,
-    "asOfDate": "Dec 08 2026",
+    "display": "0.38%",
+    "value": 0.38,
+    "asOfDate": "Dec 09 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
     "display": "$1.05 B",
-    "value": 1047760000,
-    "asOfDate": "Dec 08 2026",
+    "value": 1048119999.9999999,
+    "asOfDate": "Dec 09 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 890,
-    "bidAskMidpoint": 72.94,
+    "bidAskMidpoint": 73.08,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 42,
@@ -86,8 +86,8 @@
       "mo1Text": "-3.33%",
       "mo3": -7.03,
       "mo3Text": "-7.03%",
-      "qtd": -1.55,
-      "qtdText": "-1.55%",
+      "qtd": -4.02,
+      "qtdText": "-4.02%",
       "ytd": 6.05,
       "ytdText": "6.05%",
       "yr1": 9.22,
@@ -264,13 +264,13 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 08 2026",
-    "asOf": "Dec 08 2026",
-    "top10Pct": 13.28,
+    "asOfDate": "Dec 09 2026",
+    "asOf": "Dec 09 2026",
+    "top10Pct": 13.25,
     "rows": [
       {
         "name": "ASML Holding NV",
-        "weight": 2.33
+        "weight": 2.29
       },
       {
         "name": "Roche Holding AG",
@@ -281,32 +281,32 @@
         "weight": 1.32
       },
       {
+        "name": "Shell PLC",
+        "weight": 1.3
+      },
+      {
         "name": "AstraZeneca PLC",
         "weight": 1.3
       },
       {
-        "name": "Shell PLC",
+        "name": "HSBC Holdings PLC",
         "weight": 1.29
       },
       {
-        "name": "HSBC Holdings PLC",
-        "weight": 1.28
-      },
-      {
         "name": "Nestle SA",
-        "weight": 1.21
+        "weight": 1.2
       },
       {
         "name": "Mitsubishi UFJ Financial Group Inc",
-        "weight": 1.06
+        "weight": 1.03
       },
       {
         "name": "SAP SE",
-        "weight": 0.97
+        "weight": 0.99
       },
       {
         "name": "Siemens AG",
-        "weight": 0.96
+        "weight": 0.97
       }
     ]
   },
@@ -318,10 +318,10 @@
       "holdings/004.json"
     ],
     "pageSize": 250,
-    "totalRows": 903,
-    "asOfDate": "2026-12-08",
-    "asOf": "Dec 08 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-08)",
+    "totalRows": 904,
+    "asOfDate": "2026-12-09",
+    "asOf": "Dec 09 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-09)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
     "publishedTotalHoldings": 890
   },
@@ -331,8 +331,8 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1649,
-    "asOf": "Dec 09 2026",
+    "totalRows": 1650,
+    "asOf": "Dec 10 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

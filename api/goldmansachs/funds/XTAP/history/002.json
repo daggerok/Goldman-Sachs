@@ -2,7 +2,7 @@
   "ticker": "XTAP",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1430,
+  "totalRows": 1431,
   "headers": [
     "Date",
     "Close",
@@ -2589,6 +2589,12 @@
       "Close": "46.51300048828125",
       "Adj Close": "46.51",
       "Volume": "300"
+    },
+    {
+      "Date": "Dec 10 2026",
+      "Close": "45.869998931884766",
+      "Adj Close": "45.87",
+      "Volume": "1120"
     }
   ]
 }

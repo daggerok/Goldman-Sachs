@@ -2,7 +2,7 @@
   "ticker": "IMAR",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 697,
+  "totalRows": 698,
   "headers": [
     "Date",
     "Close",
@@ -4190,7 +4190,13 @@
       "Date": "Dec 09 2026",
       "Close": "30.172000885009766",
       "Adj Close": "30.17",
-      "Volume": "1864"
+      "Volume": "1900"
+    },
+    {
+      "Date": "Dec 10 2026",
+      "Close": "29.93000030517578",
+      "Adj Close": "29.93",
+      "Volume": "2679"
     }
   ]
 }

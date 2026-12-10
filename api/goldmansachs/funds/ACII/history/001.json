@@ -2,7 +2,7 @@
   "ticker": "ACII",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 304,
+  "totalRows": 305,
   "headers": [
     "Date",
     "Close",
@@ -1833,6 +1833,12 @@
       "Close": "24.670000076293945",
       "Adj Close": "24.67",
       "Volume": "178500"
+    },
+    {
+      "Date": "Dec 10 2026",
+      "Close": "24.440000534057617",
+      "Adj Close": "24.44",
+      "Volume": "50768"
     }
   ]
 }
