@@ -15,7 +15,7 @@
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GSGO",
     "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-08)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
-    "distributionsSource": "not available",
+    "distributionsSource": "Yahoo Finance chart dividend events (fund-page Distributions table unavailable)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
   },
   "identifiers": {
@@ -86,8 +86,8 @@
       "mo1Text": "-7.25%",
       "mo3": -1.66,
       "mo3Text": "-1.66%",
-      "qtd": -17.52,
-      "qtdText": "-17.52%",
+      "qtd": -12.86,
+      "qtdText": "-12.86%",
       "ytd": 4.88,
       "ytdText": "4.88%",
       "yr1": 2.33,
@@ -155,12 +155,17 @@
     "frequency": "Annually",
     "frequencyCode": "12 - Annually",
     "paymentsPerYear": 1,
-    "source": "not available",
+    "source": "Yahoo Finance chart dividend events (fund-page Distributions table unavailable)",
     "headers": [
       "Ex-Date",
       "Amount"
     ],
-    "rows": []
+    "rows": [
+      [
+        "12/09/2026",
+        "2.107"
+      ]
+    ]
   },
   "topHoldings": {
     "asOfDate": "Dec 08 2026",
