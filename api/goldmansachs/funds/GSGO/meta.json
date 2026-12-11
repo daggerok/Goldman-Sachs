@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV109510/38149W440/goldman-sachs-growth-opportunities-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV109510/38149W440/goldman-sachs-growth-opportunities-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 09 2026",
+    "productPageAsOf": "Dec 10 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV109510/38149W440/goldman-sachs-growth-opportunities-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GSGO",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-09)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-10)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "Yahoo Finance chart dividend events (fund-page Distributions table unavailable)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$37.69",
-    "value": 37.69,
-    "asOfDate": "Dec 09 2026"
+    "display": "$36.35",
+    "value": 36.35,
+    "asOfDate": "Dec 10 2026"
   },
   "marketPrice": {
-    "display": "$37.67",
-    "value": 37.67,
-    "asOfDate": "Dec 09 2026",
+    "display": "$36.34",
+    "value": 36.34,
+    "asOfDate": "Dec 10 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "-0.06%",
-    "value": -0.06,
-    "asOfDate": "Dec 09 2026",
+    "display": "-0.03%",
+    "value": -0.03,
+    "asOfDate": "Dec 10 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$159.98 M",
-    "value": 159980000,
-    "asOfDate": "Dec 09 2026",
+    "display": "$162.26 M",
+    "value": 162260000,
+    "asOfDate": "Dec 10 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 53,
-    "bidAskMidpoint": 37.71,
+    "bidAskMidpoint": 36.36,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 28,
@@ -86,8 +86,8 @@
       "mo1Text": "-7.25%",
       "mo3": -1.66,
       "mo3Text": "-1.66%",
-      "qtd": -15.94,
-      "qtdText": "-15.94%",
+      "qtd": -14.71,
+      "qtdText": "-14.71%",
       "ytd": 4.88,
       "ytdText": "4.88%",
       "yr1": 2.33,
@@ -168,49 +168,49 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 09 2026",
-    "asOf": "Dec 09 2026",
-    "top10Pct": 49.12,
+    "asOfDate": "Dec 10 2026",
+    "asOf": "Dec 10 2026",
+    "top10Pct": 49.14,
     "rows": [
       {
         "name": "Alphabet Inc",
-        "weight": 9.47
+        "weight": 9.46
       },
       {
         "name": "NVIDIA Corp",
-        "weight": 7.69
+        "weight": 7.55
       },
       {
         "name": "Microsoft Corp",
-        "weight": 6.81
+        "weight": 6.82
       },
       {
         "name": "Meta Platforms Inc",
-        "weight": 5.36
+        "weight": 5.55
       },
       {
         "name": "Advanced Micro Devices Inc",
-        "weight": 3.9
+        "weight": 3.77
       },
       {
         "name": "Eli Lilly & Co",
-        "weight": 3.59
+        "weight": 3.64
       },
       {
         "name": "Micron Technology Inc",
-        "weight": 3.48
+        "weight": 3.46
       },
       {
         "name": "Alphabet Inc",
-        "weight": 3.07
+        "weight": 3.06
       },
       {
         "name": "Mastercard Inc",
-        "weight": 2.91
+        "weight": 2.96
       },
       {
-        "name": "Palo Alto Networks Inc",
-        "weight": 2.84
+        "name": "Broadcom Inc",
+        "weight": 2.87
       }
     ]
   },
@@ -220,9 +220,9 @@
     ],
     "pageSize": 250,
     "totalRows": 54,
-    "asOfDate": "2026-12-09",
-    "asOf": "Dec 09 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-09)",
+    "asOfDate": "2026-12-10",
+    "asOf": "Dec 10 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-10)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
     "publishedTotalHoldings": 53
   },
@@ -231,8 +231,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 268,
-    "asOf": "Dec 10 2026",
+    "totalRows": 269,
+    "asOf": "Dec 11 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

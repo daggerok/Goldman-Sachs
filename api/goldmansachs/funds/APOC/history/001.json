@@ -2,7 +2,7 @@
   "ticker": "APOC",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 551,
+  "totalRows": 552,
   "headers": [
     "Date",
     "Close",
@@ -3315,6 +3315,12 @@
       "Close": "26.389999389648438",
       "Adj Close": "26.39",
       "Volume": "20400"
+    },
+    {
+      "Date": "Dec 11 2026",
+      "Close": "26.38800048828125",
+      "Adj Close": "26.39",
+      "Volume": "15698"
     }
   ]
 }

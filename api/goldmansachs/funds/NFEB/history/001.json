@@ -2,7 +2,7 @@
   "ticker": "NFEB",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 467,
+  "totalRows": 468,
   "headers": [
     "Date",
     "Close",
@@ -2811,6 +2811,12 @@
       "Close": "29.361000061035156",
       "Adj Close": "29.36",
       "Volume": "3400"
+    },
+    {
+      "Date": "Dec 11 2026",
+      "Close": "29.510000228881836",
+      "Adj Close": "29.51",
+      "Volume": "700"
     }
   ]
 }

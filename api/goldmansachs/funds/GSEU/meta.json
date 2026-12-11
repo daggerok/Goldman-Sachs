@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV102392/381430305/goldman-sachs-active-beta-europe-equity-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV102392/381430305/goldman-sachs-active-beta-europe-equity-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 09 2026",
+    "productPageAsOf": "Dec 10 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV102392/381430305/goldman-sachs-active-beta-europe-equity-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GSEU",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-09)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-10)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$47.56",
-    "value": 47.56,
-    "asOfDate": "Dec 09 2026"
+    "display": "$46.48",
+    "value": 46.48,
+    "asOfDate": "Dec 10 2026"
   },
   "marketPrice": {
-    "display": "$47.68",
-    "value": 47.68,
-    "asOfDate": "Dec 09 2026",
+    "display": "$46.21",
+    "value": 46.21,
+    "asOfDate": "Dec 10 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "0.25%",
-    "value": 0.25,
-    "asOfDate": "Dec 09 2026",
+    "display": "-0.59%",
+    "value": -0.59,
+    "asOfDate": "Dec 10 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$168.82 M",
-    "value": 168820000,
-    "asOfDate": "Dec 09 2026",
+    "display": "$165.00 M",
+    "value": 165000000,
+    "asOfDate": "Dec 10 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
-    "publishedTotalHoldings": 336,
-    "bidAskMidpoint": 47.71,
+    "publishedTotalHoldings": 335,
+    "bidAskMidpoint": 46.16,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 54,
@@ -86,8 +86,8 @@
       "mo1Text": "0.46%",
       "mo3": -2.68,
       "mo3Text": "-2.68%",
-      "qtd": -1.35,
-      "qtdText": "-1.35%",
+      "qtd": -1.32,
+      "qtdText": "-1.32%",
       "ytd": 6.84,
       "ytdText": "6.84%",
       "yr1": 13.04,
@@ -300,17 +300,17 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 09 2026",
-    "asOf": "Dec 09 2026",
+    "asOfDate": "Dec 10 2026",
+    "asOf": "Dec 10 2026",
     "top10Pct": 17.97,
     "rows": [
       {
         "name": "ASML Holding NV",
-        "weight": 3.49
+        "weight": 3.5
       },
       {
         "name": "Roche Holding AG",
-        "weight": 2.32
+        "weight": 2.28
       },
       {
         "name": "Novartis AG",
@@ -318,11 +318,11 @@
       },
       {
         "name": "AstraZeneca PLC",
-        "weight": 1.81
+        "weight": 1.82
       },
       {
         "name": "HSBC Holdings PLC",
-        "weight": 1.73
+        "weight": 1.75
       },
       {
         "name": "Shell PLC",
@@ -330,19 +330,19 @@
       },
       {
         "name": "Nestle SA",
-        "weight": 1.28
+        "weight": 1.29
       },
       {
         "name": "Allianz SE",
-        "weight": 1.25
+        "weight": 1.24
       },
       {
         "name": "Siemens AG",
-        "weight": 1.2
+        "weight": 1.21
       },
       {
         "name": "Banco Santander SA",
-        "weight": 1.19
+        "weight": 1.18
       }
     ]
   },
@@ -352,12 +352,12 @@
       "holdings/002.json"
     ],
     "pageSize": 250,
-    "totalRows": 343,
-    "asOfDate": "2026-12-09",
-    "asOf": "Dec 09 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-09)",
+    "totalRows": 342,
+    "asOfDate": "2026-12-10",
+    "asOf": "Dec 10 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-10)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
-    "publishedTotalHoldings": 336
+    "publishedTotalHoldings": 335
   },
   "history": {
     "pages": [
@@ -366,8 +366,8 @@
       "history/003.json"
     ],
     "pageSize": 1000,
-    "totalRows": 2709,
-    "asOf": "Dec 10 2026",
+    "totalRows": 2710,
+    "asOf": "Dec 11 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

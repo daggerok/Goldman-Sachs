@@ -2,7 +2,7 @@
   "ticker": "XBOC",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1304,
+  "totalRows": 1305,
   "headers": [
     "Date",
     "Close",
@@ -1833,6 +1833,12 @@
       "Close": "34.79899978637695",
       "Adj Close": "34.8",
       "Volume": "500"
+    },
+    {
+      "Date": "Dec 11 2026",
+      "Close": "34.79930114746094",
+      "Adj Close": "34.8",
+      "Volume": "105"
     }
   ]
 }

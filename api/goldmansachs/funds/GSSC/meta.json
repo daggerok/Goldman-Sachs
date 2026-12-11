@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV102395/381430602/goldman-sachs-active-beta-u-s-small-cap-equity-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV102395/381430602/goldman-sachs-active-beta-u-s-small-cap-equity-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 09 2026",
+    "productPageAsOf": "Dec 10 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV102395/381430602/goldman-sachs-active-beta-u-s-small-cap-equity-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GSSC",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-09)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-10)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$85.29",
-    "value": 85.29,
-    "asOfDate": "Dec 09 2026"
+    "display": "$82.74",
+    "value": 82.74,
+    "asOfDate": "Dec 10 2026"
   },
   "marketPrice": {
-    "display": "$85.25",
-    "value": 85.25,
-    "asOfDate": "Dec 09 2026",
+    "display": "$82.83",
+    "value": 82.83,
+    "asOfDate": "Dec 10 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "-0.05%",
-    "value": -0.05,
-    "asOfDate": "Dec 09 2026",
+    "display": "0.11%",
+    "value": 0.11,
+    "asOfDate": "Dec 10 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$1.04 B",
-    "value": 1044839999.9999999,
-    "asOfDate": "Dec 09 2026",
+    "display": "$1.05 B",
+    "value": 1054930000.0000001,
+    "asOfDate": "Dec 10 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 1355,
-    "bidAskMidpoint": 85.33,
+    "bidAskMidpoint": 82.73,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 53,
@@ -86,8 +86,8 @@
       "mo1Text": "-1.98%",
       "mo3": -4.42,
       "mo3Text": "-4.42%",
-      "qtd": -3.86,
-      "qtdText": "-3.86%",
+      "qtd": -3.92,
+      "qtdText": "-3.92%",
       "ytd": 14.02,
       "ytdText": "14.02%",
       "yr1": 14.28,
@@ -312,41 +312,41 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 09 2026",
-    "asOf": "Dec 09 2026",
-    "top10Pct": 4.03,
+    "asOfDate": "Dec 10 2026",
+    "asOf": "Dec 10 2026",
+    "top10Pct": 4,
     "rows": [
       {
         "name": "CareDx Inc",
-        "weight": 0.68
+        "weight": 0.65
       },
       {
         "name": "10X Genomics Inc",
-        "weight": 0.5
+        "weight": 0.47
       },
       {
         "name": "Alkermes PLC",
         "weight": 0.42
       },
       {
-        "name": "Supernus Inc",
+        "name": "Glaukos Corp",
         "weight": 0.39
       },
       {
-        "name": "Glaukos Corp",
+        "name": "Supernus Inc",
         "weight": 0.38
       },
       {
         "name": "Zeta Global Holdings Corp",
-        "weight": 0.34
+        "weight": 0.35
       },
       {
         "name": "TG Therapeutics Inc",
         "weight": 0.34
       },
       {
-        "name": "Acadian Asset Management Inc",
-        "weight": 0.33
+        "name": "Abercrombie & Fitch Co",
+        "weight": 0.34
       },
       {
         "name": "Travere Therapeutics Inc",
@@ -354,7 +354,7 @@
       },
       {
         "name": "Bright Horizon Energy Corp",
-        "weight": 0.32
+        "weight": 0.33
       }
     ]
   },
@@ -369,9 +369,9 @@
     ],
     "pageSize": 250,
     "totalRows": 1360,
-    "asOfDate": "2026-12-09",
-    "asOf": "Dec 09 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-09)",
+    "asOfDate": "2026-12-10",
+    "asOf": "Dec 10 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-10)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
     "publishedTotalHoldings": 1355
   },
@@ -382,8 +382,8 @@
       "history/003.json"
     ],
     "pageSize": 1000,
-    "totalRows": 2370,
-    "asOf": "Dec 10 2026",
+    "totalRows": 2371,
+    "asOf": "Dec 11 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

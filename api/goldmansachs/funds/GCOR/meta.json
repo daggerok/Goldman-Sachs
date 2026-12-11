@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV103404/38149W101/goldman-sachs-access-u-s-aggregate-bond-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV103404/38149W101/goldman-sachs-access-u-s-aggregate-bond-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 09 2026",
+    "productPageAsOf": "Dec 10 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV103404/38149W101/goldman-sachs-access-u-s-aggregate-bond-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GCOR",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-09)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-10)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$39.71",
-    "value": 39.71,
-    "asOfDate": "Dec 09 2026"
+    "display": "$39.79",
+    "value": 39.79,
+    "asOfDate": "Dec 10 2026"
   },
   "marketPrice": {
-    "display": "$39.70",
-    "value": 39.7,
-    "asOfDate": "Dec 09 2026",
+    "display": "$39.75",
+    "value": 39.75,
+    "asOfDate": "Dec 10 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "-0.03%",
-    "value": -0.03,
-    "asOfDate": "Dec 09 2026",
+    "display": "-0.10%",
+    "value": -0.1,
+    "asOfDate": "Dec 10 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$557.88 M",
-    "value": 557880000,
-    "asOfDate": "Dec 09 2026",
+    "display": "$559.10 M",
+    "value": 559100000,
+    "asOfDate": "Dec 10 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
-    "publishedTotalHoldings": 1434,
-    "bidAskMidpoint": 39.72,
+    "publishedTotalHoldings": 1433,
+    "bidAskMidpoint": 39.78,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 49,
@@ -86,8 +86,8 @@
       "mo1Text": "0.05%",
       "mo3": -0.26,
       "mo3Text": "-0.26%",
-      "qtd": 2.29,
-      "qtdText": "2.29%",
+      "qtd": 2.52,
+      "qtdText": "2.52%",
       "ytd": -0.55,
       "ytdText": "-0.55%",
       "yr1": -0.76,
@@ -456,13 +456,13 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 09 2026",
-    "asOf": "Dec 09 2026",
-    "top10Pct": 14.86,
+    "asOfDate": "Dec 10 2026",
+    "asOf": "Dec 10 2026",
+    "top10Pct": 14.85,
     "rows": [
       {
         "name": "US GOVT 0.75% 31 JAN 2028",
-        "weight": 2.57
+        "weight": 2.56
       },
       {
         "name": "US GOVT 3.75% 15 APR 2028",
@@ -489,7 +489,7 @@
         "weight": 1.03
       },
       {
-        "name": "G2SF 5.00 12/26 TBA",
+        "name": "G2SF 5.00 01/27 TBA",
         "weight": 1.02
       },
       {
@@ -512,12 +512,12 @@
       "holdings/006.json"
     ],
     "pageSize": 250,
-    "totalRows": 1442,
-    "asOfDate": "2026-12-09",
-    "asOf": "Dec 09 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-09)",
+    "totalRows": 1441,
+    "asOfDate": "2026-12-10",
+    "asOf": "Dec 10 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-10)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
-    "publishedTotalHoldings": 1434
+    "publishedTotalHoldings": 1433
   },
   "history": {
     "pages": [
@@ -525,8 +525,8 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1566,
-    "asOf": "Dec 10 2026",
+    "totalRows": 1567,
+    "asOf": "Dec 11 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

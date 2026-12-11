@@ -2,7 +2,7 @@
   "ticker": "GCOR",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1566,
+  "totalRows": 1567,
   "headers": [
     "Date",
     "Close",
@@ -3405,6 +3405,12 @@
       "Close": "39.75",
       "Adj Close": "39.75",
       "Volume": "79600"
+    },
+    {
+      "Date": "Dec 11 2026",
+      "Close": "39.84000015258789",
+      "Adj Close": "39.84",
+      "Volume": "59593"
     }
   ]
 }

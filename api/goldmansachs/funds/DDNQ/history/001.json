@@ -2,7 +2,7 @@
   "ticker": "DDNQ",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 237,
+  "totalRows": 238,
   "headers": [
     "Date",
     "Close",
@@ -1431,6 +1431,12 @@
       "Close": "18.785999298095703",
       "Adj Close": "18.79",
       "Volume": "5000"
+    },
+    {
+      "Date": "Dec 11 2026",
+      "Close": "19.059999465942383",
+      "Adj Close": "19.06",
+      "Volume": "362"
     }
   ]
 }

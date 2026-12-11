@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV102787/381430438/goldman-sachs-equal-weight-u-s-large-cap-equity-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV102787/381430438/goldman-sachs-equal-weight-u-s-large-cap-equity-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 09 2026",
+    "productPageAsOf": "Dec 10 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV102787/381430438/goldman-sachs-equal-weight-u-s-large-cap-equity-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GSEW",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-09)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-10)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$96.52",
-    "value": 96.52,
-    "asOfDate": "Dec 09 2026"
+    "display": "$93.60",
+    "value": 93.6,
+    "asOfDate": "Dec 10 2026"
   },
   "marketPrice": {
-    "display": "$96.58",
-    "value": 96.58,
-    "asOfDate": "Dec 09 2026",
+    "display": "$93.62",
+    "value": 93.62,
+    "asOfDate": "Dec 10 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "0.06%",
-    "value": 0.06,
-    "asOfDate": "Dec 09 2026",
+    "display": "0.02%",
+    "value": 0.02,
+    "asOfDate": "Dec 10 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$2.24 B",
-    "value": 2244010000,
-    "asOfDate": "Dec 09 2026",
+    "display": "$2.18 B",
+    "value": 2176100000,
+    "asOfDate": "Dec 10 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 495,
-    "bidAskMidpoint": 96.52,
+    "bidAskMidpoint": 93.64,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 48,
@@ -86,8 +86,8 @@
       "mo1Text": "-0.42%",
       "mo3": -0.78,
       "mo3Text": "-0.78%",
-      "qtd": -0.11,
-      "qtdText": "-0.11%",
+      "qtd": 0.05,
+      "qtdText": "0.05%",
       "ytd": 14.17,
       "ytdText": "14.17%",
       "yr1": 14.64,
@@ -308,28 +308,28 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 09 2026",
-    "asOf": "Dec 09 2026",
-    "top10Pct": 2.39,
+    "asOfDate": "Dec 10 2026",
+    "asOf": "Dec 10 2026",
+    "top10Pct": 2.41,
     "rows": [
       {
         "name": "ROBLOX Corp",
-        "weight": 0.25
+        "weight": 0.26
       },
       {
         "name": "Fortinet Inc",
         "weight": 0.25
       },
       {
-        "name": "F5 Inc",
+        "name": "Biogen Inc",
         "weight": 0.25
       },
       {
-        "name": "Charter Communications Inc",
+        "name": "F5 Inc",
         "weight": 0.24
       },
       {
-        "name": "Axon Enterprise Inc",
+        "name": "Charter Communications Inc",
         "weight": 0.24
       },
       {
@@ -337,20 +337,20 @@
         "weight": 0.24
       },
       {
-        "name": "Biogen Inc",
+        "name": "Axon Enterprise Inc",
         "weight": 0.24
-      },
-      {
-        "name": "Palo Alto Networks Inc",
-        "weight": 0.23
       },
       {
         "name": "International Business Machines Corp",
         "weight": 0.23
       },
       {
-        "name": "Rubrik Inc",
-        "weight": 0.22
+        "name": "Palo Alto Networks Inc",
+        "weight": 0.23
+      },
+      {
+        "name": "Broadridge Financial Solutions Inc",
+        "weight": 0.23
       }
     ]
   },
@@ -361,9 +361,9 @@
     ],
     "pageSize": 250,
     "totalRows": 496,
-    "asOfDate": "2026-12-09",
-    "asOf": "Dec 09 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-09)",
+    "asOfDate": "2026-12-10",
+    "asOf": "Dec 10 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-10)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
     "publishedTotalHoldings": 495
   },
@@ -374,8 +374,8 @@
       "history/003.json"
     ],
     "pageSize": 1000,
-    "totalRows": 2322,
-    "asOf": "Dec 10 2026",
+    "totalRows": 2323,
+    "asOf": "Dec 11 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

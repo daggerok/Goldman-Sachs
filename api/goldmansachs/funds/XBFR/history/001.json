@@ -2,7 +2,7 @@
   "ticker": "XBFR",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 202,
+  "totalRows": 203,
   "headers": [
     "Date",
     "Close",
@@ -1221,6 +1221,12 @@
       "Close": "25.399999618530273",
       "Adj Close": "25.4",
       "Volume": "5500"
+    },
+    {
+      "Date": "Dec 11 2026",
+      "Close": "25.538999557495117",
+      "Adj Close": "25.54",
+      "Volume": "7561"
     }
   ]
 }

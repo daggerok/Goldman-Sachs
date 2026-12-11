@@ -2,7 +2,7 @@
   "ticker": "PFEB",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1724,
+  "totalRows": 1725,
   "headers": [
     "Date",
     "Close",
@@ -4353,6 +4353,12 @@
       "Close": "42.220001220703125",
       "Adj Close": "42.22",
       "Volume": "9000"
+    },
+    {
+      "Date": "Dec 11 2026",
+      "Close": "42.38999938964844",
+      "Adj Close": "42.39",
+      "Volume": "6362"
     }
   ]
 }

@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV102979/381430388/goldman-sachs-access-emerging-markets-usd-bond-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV102979/381430388/goldman-sachs-access-emerging-markets-usd-bond-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 09 2026",
+    "productPageAsOf": "Dec 10 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV102979/381430388/goldman-sachs-access-emerging-markets-usd-bond-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GEMD",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-09)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-10)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$39.66",
-    "value": 39.66,
-    "asOfDate": "Dec 09 2026"
+    "display": "$39.68",
+    "value": 39.68,
+    "asOfDate": "Dec 10 2026"
   },
   "marketPrice": {
-    "display": "$39.60",
-    "value": 39.6,
-    "asOfDate": "Dec 09 2026",
+    "display": "$39.46",
+    "value": 39.46,
+    "asOfDate": "Dec 10 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "-0.16%",
-    "value": -0.16,
-    "asOfDate": "Dec 09 2026",
+    "display": "-0.56%",
+    "value": -0.56,
+    "asOfDate": "Dec 10 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$33.71 M",
-    "value": 33710000,
-    "asOfDate": "Dec 09 2026",
+    "display": "$33.73 M",
+    "value": 33730000,
+    "asOfDate": "Dec 10 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 202,
-    "bidAskMidpoint": 39.59,
+    "bidAskMidpoint": 39.45,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 1,
@@ -86,8 +86,8 @@
       "mo1Text": "1.37%",
       "mo3": -1.38,
       "mo3Text": "-1.38%",
-      "qtd": 0.97,
-      "qtdText": "0.97%",
+      "qtd": 0.87,
+      "qtdText": "0.87%",
       "ytd": -0.84,
       "ytdText": "-0.84%",
       "yr1": -0.28,
@@ -392,9 +392,9 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 09 2026",
-    "asOf": "Dec 09 2026",
-    "top10Pct": 10.93,
+    "asOfDate": "Dec 10 2026",
+    "asOf": "Dec 10 2026",
+    "top10Pct": 10.91,
     "rows": [
       {
         "name": "ARGENTINIAN GOVT 4.125% 09 JUL 2035",
@@ -402,7 +402,7 @@
       },
       {
         "name": "BRAZILIAN GOVT 4.625% 13 JAN 2028",
-        "weight": 1.15
+        "weight": 1.14
       },
       {
         "name": "KUWAITI GOVT 4.136% 09 OCT 2030 REGS",
@@ -422,7 +422,7 @@
       },
       {
         "name": "ARGENTINIAN GOVT 5% 09 JAN 2038",
-        "weight": 1.05
+        "weight": 1.04
       },
       {
         "name": "PERUVIAN GOVT 8.75% 21 NOV 2033",
@@ -444,9 +444,9 @@
     ],
     "pageSize": 250,
     "totalRows": 205,
-    "asOfDate": "2026-12-09",
-    "asOf": "Dec 09 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-09)",
+    "asOfDate": "2026-12-10",
+    "asOf": "Dec 10 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-10)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
     "publishedTotalHoldings": 202
   },
@@ -456,8 +456,8 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1207,
-    "asOf": "Dec 10 2026",
+    "totalRows": 1208,
+    "asOf": "Dec 11 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

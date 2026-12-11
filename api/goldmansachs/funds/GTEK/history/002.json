@@ -2,7 +2,7 @@
   "ticker": "GTEK",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1315,
+  "totalRows": 1316,
   "headers": [
     "Date",
     "Close",
@@ -1899,6 +1899,12 @@
       "Close": "46.40999984741211",
       "Adj Close": "46.41",
       "Volume": "10800"
+    },
+    {
+      "Date": "Dec 11 2026",
+      "Close": "46.75",
+      "Adj Close": "46.75",
+      "Volume": "3984"
     }
   ]
 }

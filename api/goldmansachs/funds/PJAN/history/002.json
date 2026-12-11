@@ -2,7 +2,7 @@
   "ticker": "PJAN",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1996,
+  "totalRows": 1997,
   "headers": [
     "Date",
     "Close",
@@ -5985,6 +5985,12 @@
       "Close": "48.540000915527344",
       "Adj Close": "48.54",
       "Volume": "52600"
+    },
+    {
+      "Date": "Dec 11 2026",
+      "Close": "48.60380172729492",
+      "Adj Close": "48.6",
+      "Volume": "35064"
     }
   ]
 }

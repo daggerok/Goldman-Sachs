@@ -2,7 +2,7 @@
   "ticker": "NSEP",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 571,
+  "totalRows": 572,
   "headers": [
     "Date",
     "Close",
@@ -3435,6 +3435,12 @@
       "Close": "29.881999969482422",
       "Adj Close": "29.88",
       "Volume": "13800"
+    },
+    {
+      "Date": "Dec 11 2026",
+      "Close": "30.179000854492188",
+      "Adj Close": "30.18",
+      "Volume": "2348"
     }
   ]
 }
