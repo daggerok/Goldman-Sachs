@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV110153/45783Y756/innovator-laddered-allocation-buffer-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV110153/45783Y756/innovator-laddered-allocation-buffer-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 09 2026",
+    "productPageAsOf": "Dec 10 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV110153/45783Y756/innovator-laddered-allocation-buffer-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/BUFB",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-10)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-11)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "not available",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,26 +35,26 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$38.83",
-    "value": 38.83,
-    "asOfDate": "Dec 09 2026"
+    "display": "$38.02",
+    "value": 38.02,
+    "asOfDate": "Dec 10 2026"
   },
   "marketPrice": {
     "display": "$37.97",
     "value": 37.97,
-    "asOfDate": "Dec 09 2026",
+    "asOfDate": "Dec 10 2026",
     "source": "Yahoo Finance last regular-session price"
   },
   "premiumDiscount": {
-    "display": "-0.08%",
-    "value": -0.08,
-    "asOfDate": "Dec 09 2026",
+    "display": "-0.13%",
+    "value": -0.13,
+    "asOfDate": "Dec 10 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$314.53 M",
-    "value": 314530000,
-    "asOfDate": "Dec 09 2026",
+    "display": "$307.97 M",
+    "value": 307970000,
+    "asOfDate": "Dec 10 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
@@ -86,8 +86,8 @@
       "mo1Text": "-2.09%",
       "mo3": -2.44,
       "mo3Text": "-2.44%",
-      "qtd": -3.89,
-      "qtdText": "-3.89%",
+      "qtd": -5.95,
+      "qtdText": "-5.95%",
       "ytd": 7.24,
       "ytdText": "7.24%",
       "yr1": 8.14,
@@ -163,49 +163,49 @@
     "rows": []
   },
   "topHoldings": {
-    "asOfDate": "Dec 10 2026",
-    "asOf": "Dec 10 2026",
-    "top10Pct": 83.42,
+    "asOfDate": "Dec 11 2026",
+    "asOf": "Dec 11 2026",
+    "top10Pct": 83.45,
     "rows": [
       {
         "name": "Innovator U.S. Equity Buffer ETF April",
         "weight": 8.48
       },
       {
-        "name": "Innovator U.S. Equity Buffer ETF - October",
-        "weight": 8.35
-      },
-      {
-        "name": "Innovator U.S. Equity Buffer ETF - March",
-        "weight": 8.34
-      },
-      {
         "name": "Innovator U.S. Equity Buffer ETF - August",
-        "weight": 8.34
+        "weight": 8.35
       },
       {
         "name": "Innovator U.S. Equity Buffer ETF - May",
         "weight": 8.34
       },
       {
-        "name": "Innovator U.S. Equity Buffer ETF - September",
-        "weight": 8.33
+        "name": "Innovator U.S. Equity Buffer ETF - March",
+        "weight": 8.34
       },
       {
         "name": "Innovator U.S. Equity Buffer ETF - June",
-        "weight": 8.32
+        "weight": 8.34
+      },
+      {
+        "name": "Innovator U.S. Equity Buffer ETF - September",
+        "weight": 8.34
       },
       {
         "name": "Innovator U.S. Equity Buffer ETF - July",
-        "weight": 8.32
+        "weight": 8.33
+      },
+      {
+        "name": "Innovator U.S. Equity Buffer ETF - October",
+        "weight": 8.33
       },
       {
         "name": "Innovator U.S. Equity Buffer ETF - November",
-        "weight": 8.31
+        "weight": 8.3
       },
       {
         "name": "Innovator U.S. Equity Buffer ETF - February",
-        "weight": 8.29
+        "weight": 8.3
       }
     ]
   },
@@ -215,9 +215,9 @@
     ],
     "pageSize": 250,
     "totalRows": 14,
-    "asOfDate": "2026-12-10",
-    "asOf": "Dec 10 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-10)",
+    "asOfDate": "2026-12-11",
+    "asOf": "Dec 11 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-11)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
     "publishedTotalHoldings": 13
   },
@@ -227,8 +227,8 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1213,
-    "asOf": "Dec 09 2026",
+    "totalRows": 1214,
+    "asOf": "Dec 10 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }
