@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV110812/45784N171/innovator-equity-dual-directional-15-buffer-etf-august",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV110812/45784N171/innovator-equity-dual-directional-15-buffer-etf-august",
-    "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
+    "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
     "productPageAsOf": "Dec 09 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV110812/45784N171/innovator-equity-dual-directional-15-buffer-etf-august",
     "distributionsDownload": null,
@@ -40,16 +40,16 @@
     "asOfDate": "Dec 09 2026"
   },
   "marketPrice": {
-    "display": "$18.97",
-    "value": 18.9701,
-    "asOfDate": "Dec 09 2026",
+    "display": "$19.01",
+    "value": 19.0083,
+    "asOfDate": "Dec 10 2026",
     "source": "Yahoo Finance last regular-session price"
   },
   "premiumDiscount": {
-    "display": "0.00%",
-    "value": 0,
+    "display": "-1.10%",
+    "value": -1.1,
     "asOfDate": "Dec 09 2026",
-    "source": "official fund page Pricing Table"
+    "source": "computed from market price / fund-page NAV"
   },
   "aum": {
     "display": "$65.83 M",
@@ -64,9 +64,9 @@
     "bidAskMidpoint": null,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
-    "premiumDays": 39,
-    "atNavDays": 0,
-    "discountDays": 3
+    "premiumDays": null,
+    "atNavDays": null,
+    "discountDays": null
   },
   "yields": {
     "dividendYield": null,
@@ -86,8 +86,8 @@
       "mo1Text": "-0.95%",
       "mo3": -0.65,
       "mo3Text": "-0.65%",
-      "qtd": -2.57,
-      "qtdText": "-2.57%",
+      "qtd": -2.36,
+      "qtdText": "-2.36%",
       "ytd": null,
       "ytdText": "—",
       "yr1": null,

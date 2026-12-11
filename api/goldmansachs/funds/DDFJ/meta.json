@@ -6,7 +6,7 @@
   "source": {
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV110169/45784N544/innovator-equity-dual-directional-15-buffer-etf-january",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV110169/45784N544/innovator-equity-dual-directional-15-buffer-etf-january",
-    "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
+    "productPageRendering": "read-only rendering proxy (r.jina.ai) of the official fund page",
     "productPageAsOf": "Dec 09 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV110169/45784N544/innovator-equity-dual-directional-15-buffer-etf-january",
     "distributionsDownload": null,
@@ -40,10 +40,10 @@
     "asOfDate": "Dec 09 2026"
   },
   "marketPrice": {
-    "display": "$19.74",
-    "value": 19.7401,
+    "display": "$6.02",
+    "value": 6.02,
     "asOfDate": "Dec 09 2026",
-    "source": "Yahoo Finance last regular-session price"
+    "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
     "display": "-0.05%",
@@ -61,12 +61,12 @@
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": null,
-    "bidAskMidpoint": null,
+    "bidAskMidpoint": 19.7,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
-    "premiumDays": 36,
-    "atNavDays": 6,
-    "discountDays": 22
+    "premiumDays": null,
+    "atNavDays": null,
+    "discountDays": null
   },
   "yields": {
     "dividendYield": null,
@@ -86,8 +86,8 @@
       "mo1Text": "-0.41%",
       "mo3": 0.17,
       "mo3Text": "0.17%",
-      "qtd": -1.99,
-      "qtdText": "-1.99%",
+      "qtd": -1.74,
+      "qtdText": "-1.74%",
       "ytd": 6,
       "ytdText": "6.00%",
       "yr1": null,
@@ -128,8 +128,8 @@
       "yr5Text": "—",
       "yr10": null,
       "yr10Text": "—",
-      "sinceInception": 6.02,
-      "sinceInceptionText": "6.02%"
+      "sinceInception": null,
+      "sinceInceptionText": "—"
     },
     "quarterEnd": {
       "asOfDate": "Sep 30 2026",
