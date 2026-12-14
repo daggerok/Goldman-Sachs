@@ -2,7 +2,7 @@
   "ticker": "OCTJ",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 803,
+  "totalRows": 804,
   "headers": [
     "Date",
     "Close",
@@ -4827,6 +4827,12 @@
       "Close": "23.71500015258789",
       "Adj Close": "23.72",
       "Volume": "400"
+    },
+    {
+      "Date": "Dec 14 2026",
+      "Close": "23.679500579833984",
+      "Adj Close": "23.68",
+      "Volume": "510355"
     }
   ]
 }

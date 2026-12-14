@@ -2,7 +2,7 @@
   "ticker": "XBJA",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1241,
+  "totalRows": 1242,
   "headers": [
     "Date",
     "Close",
@@ -1455,6 +1455,12 @@
       "Close": "33.92499923706055",
       "Adj Close": "33.92",
       "Volume": "6400"
+    },
+    {
+      "Date": "Dec 14 2026",
+      "Close": "33.5880012512207",
+      "Adj Close": "33.59",
+      "Volume": "2285"
     }
   ]
 }

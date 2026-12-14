@@ -2,7 +2,7 @@
   "ticker": "GVUS",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 761,
+  "totalRows": 762,
   "headers": [
     "Date",
     "Close",
@@ -4575,6 +4575,12 @@
       "Close": "63.84199905395508",
       "Adj Close": "63.84",
       "Volume": "13300"
+    },
+    {
+      "Date": "Dec 14 2026",
+      "Close": "63.279998779296875",
+      "Adj Close": "63.28",
+      "Volume": "21299"
     }
   ]
 }

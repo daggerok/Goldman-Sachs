@@ -2,7 +2,7 @@
   "ticker": "DDFA",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 177,
+  "totalRows": 178,
   "headers": [
     "Date",
     "Close",
@@ -1071,6 +1071,12 @@
       "Close": "20.3700008392334",
       "Adj Close": "20.37",
       "Volume": "6800"
+    },
+    {
+      "Date": "Dec 14 2026",
+      "Close": "20.296100616455078",
+      "Adj Close": "20.3",
+      "Volume": "3144"
     }
   ]
 }

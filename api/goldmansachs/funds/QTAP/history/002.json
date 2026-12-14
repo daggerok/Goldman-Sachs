@@ -2,7 +2,7 @@
   "ticker": "QTAP",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1432,
+  "totalRows": 1433,
   "headers": [
     "Date",
     "Close",
@@ -2601,6 +2601,12 @@
       "Close": "51.00600051879883",
       "Adj Close": "51.01",
       "Volume": "3700"
+    },
+    {
+      "Date": "Dec 14 2026",
+      "Close": "50.77579879760742",
+      "Adj Close": "50.78",
+      "Volume": "1511"
     }
   ]
 }

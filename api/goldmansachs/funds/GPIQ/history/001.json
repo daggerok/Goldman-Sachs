@@ -2,7 +2,7 @@
   "ticker": "GPIQ",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 784,
+  "totalRows": 785,
   "headers": [
     "Date",
     "Close",
@@ -4713,6 +4713,12 @@
       "Close": "49.939998626708984",
       "Adj Close": "49.94",
       "Volume": "1916600"
+    },
+    {
+      "Date": "Dec 14 2026",
+      "Close": "49.34000015258789",
+      "Adj Close": "49.34",
+      "Volume": "2076259"
     }
   ]
 }

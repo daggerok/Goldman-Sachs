@@ -2,7 +2,7 @@
   "ticker": "QFLR",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 724,
+  "totalRows": 725,
   "headers": [
     "Date",
     "Close",
@@ -4353,6 +4353,12 @@
       "Close": "32.61000061035156",
       "Adj Close": "32.61",
       "Volume": "55400"
+    },
+    {
+      "Date": "Dec 14 2026",
+      "Close": "32.310001373291016",
+      "Adj Close": "32.31",
+      "Volume": "53254"
     }
   ]
 }

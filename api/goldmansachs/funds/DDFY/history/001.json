@@ -2,7 +2,7 @@
   "ticker": "DDFY",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 156,
+  "totalRows": 157,
   "headers": [
     "Date",
     "Close",
@@ -945,6 +945,12 @@
       "Close": "20.049999237060547",
       "Adj Close": "20.05",
       "Volume": "13800"
+    },
+    {
+      "Date": "Dec 14 2026",
+      "Close": "19.969999313354492",
+      "Adj Close": "19.97",
+      "Volume": "107222"
     }
   ]
 }

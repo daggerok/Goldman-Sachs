@@ -2,7 +2,7 @@
   "ticker": "DDFO",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 302,
+  "totalRows": 303,
   "headers": [
     "Date",
     "Close",
@@ -1821,6 +1821,12 @@
       "Close": "22.434999465942383",
       "Adj Close": "22.43",
       "Volume": "17400"
+    },
+    {
+      "Date": "Dec 14 2026",
+      "Close": "22.309999465942383",
+      "Adj Close": "22.31",
+      "Volume": "38671"
     }
   ]
 }

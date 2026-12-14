@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV102957/381430396/goldman-sachs-just-u-s-large-cap-equity-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV102957/381430396/goldman-sachs-just-u-s-large-cap-equity-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 10 2026",
+    "productPageAsOf": "Dec 11 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV102957/381430396/goldman-sachs-just-u-s-large-cap-equity-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/JUST",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-10)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-11)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$100.62",
-    "value": 100.62,
-    "asOfDate": "Dec 10 2026"
+    "display": "$100.78",
+    "value": 100.78,
+    "asOfDate": "Dec 11 2026"
   },
   "marketPrice": {
-    "display": "$100.66",
-    "value": 100.66,
-    "asOfDate": "Dec 10 2026",
+    "display": "$100.82",
+    "value": 100.82,
+    "asOfDate": "Dec 11 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
     "display": "0.04%",
     "value": 0.04,
-    "asOfDate": "Dec 10 2026",
+    "asOfDate": "Dec 11 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$513.18 M",
-    "value": 513179999.99999994,
-    "asOfDate": "Dec 10 2026",
+    "display": "$513.96 M",
+    "value": 513960000.00000006,
+    "asOfDate": "Dec 11 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
-    "publishedTotalHoldings": 457,
-    "bidAskMidpoint": 100.57,
+    "publishedTotalHoldings": 455,
+    "bidAskMidpoint": 100.7,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 24,
@@ -86,8 +86,8 @@
       "mo1Text": "-3.16%",
       "mo3": -4.64,
       "mo3Text": "-4.64%",
-      "qtd": -7.5,
-      "qtdText": "-7.50%",
+      "qtd": -8.69,
+      "qtdText": "-8.69%",
       "ytd": 9.41,
       "ytdText": "9.41%",
       "yr1": 9.51,
@@ -296,49 +296,49 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 10 2026",
-    "asOf": "Dec 10 2026",
-    "top10Pct": 38.42,
+    "asOfDate": "Dec 11 2026",
+    "asOf": "Dec 11 2026",
+    "top10Pct": 38.58,
     "rows": [
       {
         "name": "Apple Inc",
-        "weight": 8.81
+        "weight": 8.73
       },
       {
         "name": "Microsoft Corp",
-        "weight": 5.86
+        "weight": 5.83
       },
       {
         "name": "Amazon.com Inc",
-        "weight": 5.33
+        "weight": 5.38
       },
       {
         "name": "NVIDIA Corp",
-        "weight": 5.23
-      },
-      {
-        "name": "Alphabet Inc",
-        "weight": 2.83
+        "weight": 5.31
       },
       {
         "name": "Broadcom Inc",
-        "weight": 2.68
+        "weight": 2.91
       },
       {
         "name": "Alphabet Inc",
-        "weight": 2.28
+        "weight": 2.79
+      },
+      {
+        "name": "Alphabet Inc",
+        "weight": 2.24
       },
       {
         "name": "Eli Lilly & Co",
-        "weight": 1.95
+        "weight": 1.96
       },
       {
         "name": "JPMorgan Chase & Co",
-        "weight": 1.92
+        "weight": 1.91
       },
       {
-        "name": "ExxonMobil Holdings Corp",
-        "weight": 1.53
+        "name": "Micron Technology Inc",
+        "weight": 1.52
       }
     ]
   },
@@ -348,12 +348,12 @@
       "holdings/002.json"
     ],
     "pageSize": 250,
-    "totalRows": 458,
-    "asOfDate": "2026-12-10",
-    "asOf": "Dec 10 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-10)",
+    "totalRows": 456,
+    "asOfDate": "2026-12-11",
+    "asOf": "Dec 11 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-11)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
-    "publishedTotalHoldings": 457
+    "publishedTotalHoldings": 455
   },
   "history": {
     "pages": [
@@ -362,8 +362,8 @@
       "history/003.json"
     ],
     "pageSize": 1000,
-    "totalRows": 2136,
-    "asOf": "Dec 11 2026",
+    "totalRows": 2137,
+    "asOf": "Dec 14 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

@@ -2,7 +2,7 @@
   "ticker": "GBND",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 369,
+  "totalRows": 370,
   "headers": [
     "Date",
     "Close",
@@ -2223,6 +2223,12 @@
       "Close": "48.83000183105469",
       "Adj Close": "48.83",
       "Volume": "55400"
+    },
+    {
+      "Date": "Dec 14 2026",
+      "Close": "48.94499969482422",
+      "Adj Close": "48.94",
+      "Volume": "36157"
     }
   ]
 }

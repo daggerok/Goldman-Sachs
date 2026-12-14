@@ -2,7 +2,7 @@
   "ticker": "GUSE",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 269,
+  "totalRows": 270,
   "headers": [
     "Date",
     "Close",
@@ -1623,6 +1623,12 @@
       "Close": "42.569000244140625",
       "Adj Close": "42.57",
       "Volume": "13700"
+    },
+    {
+      "Date": "Dec 14 2026",
+      "Close": "42.13990020751953",
+      "Adj Close": "42.14",
+      "Volume": "30103"
     }
   ]
 }

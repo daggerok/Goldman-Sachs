@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV102634/381430545/goldman-sachs-hedge-industry-vip-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV102634/381430545/goldman-sachs-hedge-industry-vip-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 10 2026",
+    "productPageAsOf": "Dec 11 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV102634/381430545/goldman-sachs-hedge-industry-vip-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GVIP",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-10)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-11)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$149.48",
-    "value": 149.48,
-    "asOfDate": "Dec 10 2026"
+    "display": "$151.05",
+    "value": 151.05,
+    "asOfDate": "Dec 11 2026"
   },
   "marketPrice": {
-    "display": "$149.59",
-    "value": 149.59,
-    "asOfDate": "Dec 10 2026",
+    "display": "$151.11",
+    "value": 151.11,
+    "asOfDate": "Dec 11 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "0.07%",
-    "value": 0.07,
-    "asOfDate": "Dec 10 2026",
+    "display": "0.04%",
+    "value": 0.04,
+    "asOfDate": "Dec 11 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$493.30 M",
-    "value": 493300000,
-    "asOfDate": "Dec 10 2026",
+    "display": "$498.45 M",
+    "value": 498450000,
+    "asOfDate": "Dec 11 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 51,
-    "bidAskMidpoint": 149.61,
+    "bidAskMidpoint": 151.27,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 37,
@@ -86,8 +86,8 @@
       "mo1Text": "-2.82%",
       "mo3": -9.52,
       "mo3Text": "-9.52%",
-      "qtd": -11.38,
-      "qtdText": "-11.38%",
+      "qtd": -12.37,
+      "qtdText": "-12.37%",
       "ytd": -0.25,
       "ytdText": "-0.25%",
       "yr1": 0.58,
@@ -240,24 +240,36 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 10 2026",
-    "asOf": "Dec 10 2026",
-    "top10Pct": 21.72,
+    "asOfDate": "Dec 11 2026",
+    "asOf": "Dec 11 2026",
+    "top10Pct": 22.06,
     "rows": [
       {
-        "name": "Revolution Medicines Inc",
+        "name": "Carvana Co",
+        "weight": 2.27
+      },
+      {
+        "name": "Meta Platforms Inc",
         "weight": 2.26
       },
       {
         "name": "AppLovin Corp",
-        "weight": 2.2
+        "weight": 2.23
       },
       {
-        "name": "Carvana Co",
-        "weight": 2.19
+        "name": "Revolution Medicines Inc",
+        "weight": 2.21
       },
       {
         "name": "TransDigm Group Inc",
+        "weight": 2.2
+      },
+      {
+        "name": "Somnigroup International Inc",
+        "weight": 2.19
+      },
+      {
+        "name": "Compass Inc",
         "weight": 2.18
       },
       {
@@ -265,24 +277,12 @@
         "weight": 2.18
       },
       {
-        "name": "Spotify Technology SA",
-        "weight": 2.16
+        "name": "Space Exploration Technologies Corp",
+        "weight": 2.17
       },
       {
-        "name": "Meta Platforms Inc",
-        "weight": 2.16
-      },
-      {
-        "name": "Compass Inc",
-        "weight": 2.14
-      },
-      {
-        "name": "Somnigroup International Inc",
-        "weight": 2.14
-      },
-      {
-        "name": "Liberty Media Corp",
-        "weight": 2.11
+        "name": "Micron Technology Inc",
+        "weight": 2.17
       }
     ]
   },
@@ -292,9 +292,9 @@
     ],
     "pageSize": 250,
     "totalRows": 52,
-    "asOfDate": "2026-12-10",
-    "asOf": "Dec 10 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-10)",
+    "asOfDate": "2026-12-11",
+    "asOf": "Dec 11 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-11)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
     "publishedTotalHoldings": 51
   },
@@ -305,8 +305,8 @@
       "history/003.json"
     ],
     "pageSize": 1000,
-    "totalRows": 2534,
-    "asOf": "Dec 11 2026",
+    "totalRows": 2535,
+    "asOf": "Dec 14 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }
