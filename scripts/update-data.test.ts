@@ -1590,7 +1590,7 @@ describe('pipeline 5', () => {
       expect(history()).toEqual(published);
       expect(readFileSync(join(world.api, 'funds', 'GBIL', 'meta.json'), 'utf8')).not.toBe(meta);
       expect(chartUrls.some((url) => url.includes(`period1=${day('2026-09-07')}&`))).toBe(true); // Sep 17 minus 10 days
-      expect(warned.filter((line) => line.startsWith('[ chart    ] GBIL:'))).toHaveLength(1);
+      expect(warned.filter((line) => line.startsWith('[ chart     ] GBIL:'))).toHaveLength(1);
       expect(warned[warned.length - 1]).toContain('kept the published history');
       expect(process.exitCode ?? 0).toBe(0);
 
@@ -1606,7 +1606,7 @@ describe('pipeline 5', () => {
       gslc = [day('2026-10-08'), day('2026-10-09'), day('2026-10-12')];
       await run({ TICKERS: 'GSLC' });
       expect(readJson(world, 'funds/GSLC/meta.json').history.totalRows).toBe(3);
-      expect(warned[warned.length - 1]).toBe('[ chart    ] GSLC: Yahoo lists the fund from 2026-10-08: the chart (3 days 2026-10-08..2026-10-12) replaces the 2 published days 2026-10-01..2026-10-02');
+      expect(warned[warned.length - 1]).toBe('[ chart     ] GSLC: Yahoo lists the fund from 2026-10-08: the chart (3 days 2026-10-08..2026-10-12) replaces the 2 published days 2026-10-01..2026-10-02');
     } finally {
       console.warn = realWarn;
     }
