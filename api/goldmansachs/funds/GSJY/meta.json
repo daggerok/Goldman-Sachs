@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV102393/381430404/goldman-sachs-active-beta-japan-equity-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV102393/381430404/goldman-sachs-active-beta-japan-equity-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 11 2026",
+    "productPageAsOf": "Dec 14 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV102393/381430404/goldman-sachs-active-beta-japan-equity-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GSJY",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-11)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-14)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$49.27",
-    "value": 49.27,
-    "asOfDate": "Dec 11 2026"
+    "display": "$49.48",
+    "value": 49.48,
+    "asOfDate": "Dec 14 2026"
   },
   "marketPrice": {
-    "display": "$49.75",
-    "value": 49.75,
-    "asOfDate": "Dec 11 2026",
+    "display": "$49.33",
+    "value": 49.33,
+    "asOfDate": "Dec 14 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "0.98%",
-    "value": 0.98,
-    "asOfDate": "Dec 11 2026",
+    "display": "-0.31%",
+    "value": -0.31,
+    "asOfDate": "Dec 14 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$88.68 M",
-    "value": 88680000,
-    "asOfDate": "Dec 11 2026",
+    "display": "$89.07 M",
+    "value": 89070000,
+    "asOfDate": "Dec 14 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 158,
-    "bidAskMidpoint": 49.73,
+    "bidAskMidpoint": 49.23,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 43,
@@ -272,49 +272,49 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 11 2026",
-    "asOf": "Dec 11 2026",
-    "top10Pct": 27.58,
+    "asOfDate": "Dec 14 2026",
+    "asOf": "Dec 14 2026",
+    "top10Pct": 27.71,
     "rows": [
       {
         "name": "Mitsubishi UFJ Financial Group Inc",
-        "weight": 4.07
+        "weight": 4
       },
       {
         "name": "Toyota Motor Corp",
-        "weight": 3.42
+        "weight": 3.48
       },
       {
         "name": "Advantest Corp",
-        "weight": 2.92
+        "weight": 3.02
       },
       {
         "name": "Hitachi Ltd",
-        "weight": 2.89
+        "weight": 2.92
       },
       {
         "name": "Recruit Holdings Co Ltd",
-        "weight": 2.73
+        "weight": 2.78
       },
       {
         "name": "Sony Group Corp",
-        "weight": 2.71
+        "weight": 2.75
       },
       {
         "name": "Sumitomo Mitsui Financial Group Inc",
-        "weight": 2.47
+        "weight": 2.44
       },
       {
         "name": "Tokyo Electron Ltd",
-        "weight": 2.29
+        "weight": 2.31
       },
       {
         "name": "Mizuho Financial Group Inc",
-        "weight": 2.11
+        "weight": 2.06
       },
       {
         "name": "Mitsubishi Corp",
-        "weight": 1.97
+        "weight": 1.95
       }
     ]
   },
@@ -324,9 +324,9 @@
     ],
     "pageSize": 250,
     "totalRows": 160,
-    "asOfDate": "2026-12-11",
-    "asOf": "Dec 11 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-11)",
+    "asOfDate": "2026-12-14",
+    "asOf": "Dec 14 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-14)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
     "publishedTotalHoldings": 158
   },
