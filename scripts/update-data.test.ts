@@ -76,6 +76,7 @@ import {
   yieldBasisFromKind,
   yieldBasisFromYields,
   yahooChartQuery,
+  cliFlags, CLI_FLAGS_HELP,
 } from './update-data';
 import { GOLDMAN_SACHS_FUNDS } from './update-data';
 
@@ -630,6 +631,7 @@ describe('controls', () => {
     expect(postFetchFilterReasons(fund, { tr10y: null, cagr5y: null }, readConfig({}))).toEqual([]);
     expect(postFetchFilterReasons({ ...fund, ter: null } as typeof fund, {}, readConfig({ TER: ':0.5' }))).toEqual(['TER']);
   });
+  test('cli flags set their env vars', () => { expect(cliFlags(['-l', '3', '-p', '2']).env).toEqual({ MAX_FETCHES: '3', CONCURRENCY: '2' }); expect(CLI_FLAGS_HELP).toContain('--limit'); expect(CLI_FLAGS_HELP).toContain('for tests'); });
 });
 
 describe('controls 2', () => {
