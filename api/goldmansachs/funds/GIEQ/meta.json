@@ -7,7 +7,7 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV110311/38149W382/goldman-sachs-data-enhanced-international-equity-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV110311/38149W382/goldman-sachs-data-enhanced-international-equity-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 11 2026",
+    "productPageAsOf": "Dec 14 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV110311/38149W382/goldman-sachs-data-enhanced-international-equity-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$39.05",
-    "value": 39.05,
-    "asOfDate": "Dec 11 2026"
+    "display": "$38.91",
+    "value": 38.91,
+    "asOfDate": "Dec 14 2026"
   },
   "marketPrice": {
-    "display": "$39.16",
-    "value": 39.16,
-    "asOfDate": "Dec 11 2026",
+    "display": "$38.80",
+    "value": 38.8,
+    "asOfDate": "Dec 14 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "0.28%",
-    "value": 0.28,
-    "asOfDate": "Dec 11 2026",
+    "display": "-0.29%",
+    "value": -0.29,
+    "asOfDate": "Dec 14 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$337.80 M",
-    "value": 337800000,
-    "asOfDate": "Dec 11 2026",
+    "display": "$336.58 M",
+    "value": 336580000,
+    "asOfDate": "Dec 14 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 327,
-    "bidAskMidpoint": 39.16,
+    "bidAskMidpoint": 38.78,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 42,
@@ -163,9 +163,9 @@
     "rows": []
   },
   "topHoldings": {
-    "asOfDate": "Dec 11 2026",
-    "asOf": "Dec 11 2026",
-    "top10Pct": 15.53,
+    "asOfDate": "Dec 14 2026",
+    "asOf": "Dec 14 2026",
+    "top10Pct": 15.43,
     "rows": [
       {
         "name": "ASML Holding NV",
@@ -173,11 +173,11 @@
       },
       {
         "name": "Roche Holding AG",
-        "weight": 2.27
+        "weight": 2.23
       },
       {
         "name": "Novartis AG",
-        "weight": 1.55
+        "weight": 1.52
       },
       {
         "name": "BHP Group Ltd",
@@ -189,7 +189,7 @@
       },
       {
         "name": "Unilever PLC",
-        "weight": 1.3
+        "weight": 1.31
       },
       {
         "name": "Nestle SA",
@@ -197,7 +197,7 @@
       },
       {
         "name": "Mitsubishi UFJ Financial Group Inc",
-        "weight": 1.23
+        "weight": 1.21
       },
       {
         "name": "Sanofi SA",
@@ -205,7 +205,7 @@
       },
       {
         "name": "UBS Group AG",
-        "weight": 1.14
+        "weight": 1.12
       }
     ]
   },

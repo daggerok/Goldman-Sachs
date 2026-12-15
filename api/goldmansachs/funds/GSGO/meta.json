@@ -7,7 +7,7 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV109510/38149W440/goldman-sachs-growth-opportunities-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV109510/38149W440/goldman-sachs-growth-opportunities-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 11 2026",
+    "productPageAsOf": "Dec 14 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV109510/38149W440/goldman-sachs-growth-opportunities-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$36.84",
-    "value": 36.84,
-    "asOfDate": "Dec 11 2026"
+    "display": "$36.36",
+    "value": 36.36,
+    "asOfDate": "Dec 14 2026"
   },
   "marketPrice": {
-    "display": "$36.85",
-    "value": 36.85,
-    "asOfDate": "Dec 11 2026",
+    "display": "$36.39",
+    "value": 36.39,
+    "asOfDate": "Dec 14 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "0.03%",
-    "value": 0.03,
-    "asOfDate": "Dec 11 2026",
+    "display": "0.07%",
+    "value": 0.07,
+    "asOfDate": "Dec 14 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$157.12 M",
-    "value": 157120000,
-    "asOfDate": "Dec 11 2026",
+    "display": "$155.04 M",
+    "value": 155040000,
+    "asOfDate": "Dec 14 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 53,
-    "bidAskMidpoint": 36.83,
+    "bidAskMidpoint": 36.35,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 28,
@@ -168,49 +168,49 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 11 2026",
-    "asOf": "Dec 11 2026",
-    "top10Pct": 49.33,
+    "asOfDate": "Dec 14 2026",
+    "asOf": "Dec 14 2026",
+    "top10Pct": 48.97,
     "rows": [
       {
         "name": "Alphabet Inc",
-        "weight": 9.23
+        "weight": 9.27
       },
       {
         "name": "NVIDIA Corp",
-        "weight": 7.56
+        "weight": 7.43
       },
       {
         "name": "Microsoft Corp",
-        "weight": 6.7
+        "weight": 6.61
       },
       {
         "name": "Meta Platforms Inc",
-        "weight": 5.79
+        "weight": 5.63
       },
       {
         "name": "Advanced Micro Devices Inc",
-        "weight": 3.83
-      },
-      {
-        "name": "Micron Technology Inc",
-        "weight": 3.64
+        "weight": 3.77
       },
       {
         "name": "Eli Lilly & Co",
-        "weight": 3.6
+        "weight": 3.62
+      },
+      {
+        "name": "Micron Technology Inc",
+        "weight": 3.61
       },
       {
         "name": "Broadcom Inc",
-        "weight": 3.08
+        "weight": 3.1
       },
       {
         "name": "Alphabet Inc",
-        "weight": 2.98
+        "weight": 3
       },
       {
         "name": "Mastercard Inc",
-        "weight": 2.92
+        "weight": 2.93
       }
     ]
   },

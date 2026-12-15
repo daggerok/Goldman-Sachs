@@ -7,7 +7,7 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV105611/38149W127/goldman-sachs-access-u-s-preferred-stock-and-hybrid-securities-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV105611/38149W127/goldman-sachs-access-u-s-preferred-stock-and-hybrid-securities-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 11 2026",
+    "productPageAsOf": "Dec 14 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV105611/38149W127/goldman-sachs-access-u-s-preferred-stock-and-hybrid-securities-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
@@ -37,31 +37,31 @@
   "nav": {
     "display": "$47.06",
     "value": 47.06,
-    "asOfDate": "Dec 11 2026"
+    "asOfDate": "Dec 14 2026"
   },
   "marketPrice": {
-    "display": "$46.94",
-    "value": 46.94,
-    "asOfDate": "Dec 11 2026",
+    "display": "$46.88",
+    "value": 46.88,
+    "asOfDate": "Dec 14 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "-0.27%",
-    "value": -0.27,
-    "asOfDate": "Dec 11 2026",
+    "display": "-0.38%",
+    "value": -0.38,
+    "asOfDate": "Dec 14 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
     "display": "$145.88 M",
     "value": 145880000,
-    "asOfDate": "Dec 11 2026",
+    "asOfDate": "Dec 14 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 529,
-    "bidAskMidpoint": 46.94,
+    "bidAskMidpoint": 46.88,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 15,
@@ -276,9 +276,9 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 11 2026",
-    "asOf": "Dec 11 2026",
-    "top10Pct": 7.19,
+    "asOfDate": "Dec 14 2026",
+    "asOf": "Dec 14 2026",
+    "top10Pct": 7.17,
     "rows": [
       {
         "name": "JPMORGAN CHASE & CO. 6.5% 01 APR 2049-30",
@@ -302,7 +302,7 @@
       },
       {
         "name": "BANK OF AMERICA CORPORATION 6.25% 26 JUL 2049-30",
-        "weight": 0.7
+        "weight": 0.69
       },
       {
         "name": "WELLS FARGO & COMPANY 6.125% 15 JUN 2049-31",
@@ -317,8 +317,8 @@
         "weight": 0.66
       },
       {
-        "name": "VERIZON COMMUNICATIONS INC. 6.05% 14 MAY 2058-33",
-        "weight": 0.66
+        "name": "WELLS FARGO & COMPANY 6.55% 15 SEP 2049-31",
+        "weight": 0.65
       }
     ]
   },

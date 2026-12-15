@@ -7,7 +7,7 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV110834/38149W366/goldman-sachs-securitized-income-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV110834/38149W366/goldman-sachs-securitized-income-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 11 2026",
+    "productPageAsOf": "Dec 14 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV110834/38149W366/goldman-sachs-securitized-income-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$50.30",
-    "value": 50.3,
-    "asOfDate": "Dec 11 2026"
+    "display": "$50.37",
+    "value": 50.37,
+    "asOfDate": "Dec 14 2026"
   },
   "marketPrice": {
-    "display": "$50.31",
-    "value": 50.31,
-    "asOfDate": "Dec 11 2026",
+    "display": "$50.37",
+    "value": 50.37,
+    "asOfDate": "Dec 14 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "0.02%",
-    "value": 0.02,
-    "asOfDate": "Dec 11 2026",
+    "display": "-0.01%",
+    "value": -0.01,
+    "asOfDate": "Dec 14 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$20.12 M",
-    "value": 20120000,
-    "asOfDate": "Dec 11 2026",
+    "display": "$20.15 M",
+    "value": 20150000,
+    "asOfDate": "Dec 14 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 105,
-    "bidAskMidpoint": 50.31,
+    "bidAskMidpoint": 50.37,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": null,
@@ -127,9 +127,9 @@
     "rows": []
   },
   "topHoldings": {
-    "asOfDate": "Dec 11 2026",
-    "asOf": "Dec 11 2026",
-    "top10Pct": 16.66,
+    "asOfDate": "Dec 14 2026",
+    "asOf": "Dec 14 2026",
+    "top10Pct": 16.64,
     "rows": [
       {
         "name": "CEDAR FUNDING VI AR3 2025-6A FRN 20 APR 2034 144A",
@@ -137,7 +137,7 @@
       },
       {
         "name": "GOLDENTREE LOAN MA A 2026-29A FRN 20 APR 2038 144A",
-        "weight": 2.01
+        "weight": 2
       },
       {
         "name": "CIFC FUNDING 2021- AR 2025-7A FRN 23 JAN 2035 144A",
@@ -145,11 +145,11 @@
       },
       {
         "name": "DRYDEN 43 SENIOR AR3 2024-43A FRN 20 APR 2034 144A",
-        "weight": 1.84
+        "weight": 1.83
       },
       {
         "name": "DRYDEN 121 CLO, A2 2024-121A FRN 15 JAN 2037 144A",
-        "weight": 1.51
+        "weight": 1.5
       },
       {
         "name": "WIND RIVER 2023-1 BR 2025-1A FRN 25 JUL 2038 144A",
@@ -161,7 +161,7 @@
       },
       {
         "name": "CSMC 2021-NQM7 A1 2021-NQM7 FRN 25 OCT 2066 144A",
-        "weight": 1.44
+        "weight": 1.45
       },
       {
         "name": "ARINI US CLO VII LI C 2026-7A FRN 15 JUL 2039 144A",

@@ -7,7 +7,7 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV102746/381430453/goldman-sachs-access-high-yield-corporate-bond-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV102746/381430453/goldman-sachs-access-high-yield-corporate-bond-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 11 2026",
+    "productPageAsOf": "Dec 14 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV102746/381430453/goldman-sachs-access-high-yield-corporate-bond-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$42.59",
-    "value": 42.59,
-    "asOfDate": "Dec 11 2026"
+    "display": "$42.60",
+    "value": 42.6,
+    "asOfDate": "Dec 14 2026"
   },
   "marketPrice": {
     "display": "$42.54",
     "value": 42.54,
-    "asOfDate": "Dec 11 2026",
+    "asOfDate": "Dec 14 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "-0.11%",
-    "value": -0.11,
-    "asOfDate": "Dec 11 2026",
+    "display": "-0.14%",
+    "value": -0.14,
+    "asOfDate": "Dec 14 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$123.51 M",
-    "value": 123510000,
-    "asOfDate": "Dec 11 2026",
+    "display": "$123.54 M",
+    "value": 123540000,
+    "asOfDate": "Dec 14 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
-    "publishedTotalHoldings": 837,
-    "bidAskMidpoint": 42.55,
+    "publishedTotalHoldings": 840,
+    "bidAskMidpoint": 42.56,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 13,
@@ -600,8 +600,8 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 11 2026",
-    "asOf": "Dec 11 2026",
+    "asOfDate": "Dec 14 2026",
+    "asOf": "Dec 14 2026",
     "top10Pct": 5.07,
     "rows": [
       {
@@ -659,7 +659,7 @@
     "asOf": "Dec 14 2026",
     "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-14)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
-    "publishedTotalHoldings": 837
+    "publishedTotalHoldings": 840
   },
   "history": {
     "pages": [

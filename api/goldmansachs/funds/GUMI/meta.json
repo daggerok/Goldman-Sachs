@@ -7,7 +7,7 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV105931/38149W572/goldman-sachs-ultra-short-municipal-income-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV105931/38149W572/goldman-sachs-ultra-short-municipal-income-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 11 2026",
+    "productPageAsOf": "Dec 14 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV105931/38149W572/goldman-sachs-ultra-short-municipal-income-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$50.31",
-    "value": 50.31,
-    "asOfDate": "Dec 11 2026"
+    "display": "$50.32",
+    "value": 50.32,
+    "asOfDate": "Dec 14 2026"
   },
   "marketPrice": {
-    "display": "$50.33",
-    "value": 50.33,
-    "asOfDate": "Dec 11 2026",
+    "display": "$50.35",
+    "value": 50.35,
+    "asOfDate": "Dec 14 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "0.04%",
-    "value": 0.04,
-    "asOfDate": "Dec 11 2026",
+    "display": "0.06%",
+    "value": 0.06,
+    "asOfDate": "Dec 14 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$110.69 M",
-    "value": 110690000,
-    "asOfDate": "Dec 11 2026",
+    "display": "$114.47 M",
+    "value": 114470000,
+    "asOfDate": "Dec 14 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
-    "publishedTotalHoldings": 202,
-    "bidAskMidpoint": 50.33,
+    "publishedTotalHoldings": 203,
+    "bidAskMidpoint": 50.36,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 37,
@@ -286,7 +286,7 @@
     "asOf": "Dec 14 2026",
     "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-14)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
-    "publishedTotalHoldings": 202
+    "publishedTotalHoldings": 203
   },
   "history": {
     "pages": [

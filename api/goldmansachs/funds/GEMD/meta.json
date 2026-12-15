@@ -7,7 +7,7 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV102979/381430388/goldman-sachs-access-emerging-markets-usd-bond-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV102979/381430388/goldman-sachs-access-emerging-markets-usd-bond-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 11 2026",
+    "productPageAsOf": "Dec 14 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV102979/381430388/goldman-sachs-access-emerging-markets-usd-bond-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$39.63",
-    "value": 39.63,
-    "asOfDate": "Dec 11 2026"
+    "display": "$39.61",
+    "value": 39.61,
+    "asOfDate": "Dec 14 2026"
   },
   "marketPrice": {
-    "display": "$39.40",
-    "value": 39.4,
-    "asOfDate": "Dec 11 2026",
+    "display": "$39.39",
+    "value": 39.39,
+    "asOfDate": "Dec 14 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "-0.58%",
-    "value": -0.58,
-    "asOfDate": "Dec 11 2026",
+    "display": "-0.55%",
+    "value": -0.55,
+    "asOfDate": "Dec 14 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$33.68 M",
-    "value": 33680000,
-    "asOfDate": "Dec 11 2026",
+    "display": "$33.67 M",
+    "value": 33670000,
+    "asOfDate": "Dec 14 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 202,
-    "bidAskMidpoint": 39.41,
+    "bidAskMidpoint": 39.4,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 1,
@@ -392,13 +392,13 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 11 2026",
-    "asOf": "Dec 11 2026",
-    "top10Pct": 10.91,
+    "asOfDate": "Dec 14 2026",
+    "asOf": "Dec 14 2026",
+    "top10Pct": 10.89,
     "rows": [
       {
         "name": "ARGENTINIAN GOVT 4.125% 09 JUL 2035",
-        "weight": 1.43
+        "weight": 1.42
       },
       {
         "name": "BRAZILIAN GOVT 4.625% 13 JAN 2028",
@@ -422,7 +422,7 @@
       },
       {
         "name": "ARGENTINIAN GOVT 5% 09 JAN 2038",
-        "weight": 1.04
+        "weight": 1.03
       },
       {
         "name": "PERUVIAN GOVT 8.75% 21 NOV 2033",
