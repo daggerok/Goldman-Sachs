@@ -2,7 +2,7 @@
   "ticker": "GDOC",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1276,
+  "totalRows": 1277,
   "headers": [
     "Date",
     "Close",
@@ -1664,6 +1664,12 @@
       "Date": "Dec 11 2026",
       "Close": "38.487998962402344",
       "Adj Close": "38.49",
+      "Volume": "100"
+    },
+    {
+      "Date": "Dec 14 2026",
+      "Close": "38.50299835205078",
+      "Adj Close": "38.5",
       "Volume": "100"
     }
   ]
