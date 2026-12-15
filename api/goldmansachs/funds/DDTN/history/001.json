@@ -2,7 +2,7 @@
   "ticker": "DDTN",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 280,
+  "totalRows": 281,
   "headers": [
     "Date",
     "Close",
@@ -1689,6 +1689,12 @@
       "Close": "19.98200035095215",
       "Adj Close": "19.98",
       "Volume": "800"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "19.831300735473633",
+      "Adj Close": "19.83",
+      "Volume": "4742"
     }
   ]
 }

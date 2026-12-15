@@ -2,7 +2,7 @@
   "ticker": "GPIX",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 785,
+  "totalRows": 786,
   "headers": [
     "Date",
     "Close",
@@ -4719,6 +4719,12 @@
       "Close": "50.619998931884766",
       "Adj Close": "50.62",
       "Volume": "2125000"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "50",
+      "Adj Close": "50",
+      "Volume": "1979234"
     }
   ]
 }

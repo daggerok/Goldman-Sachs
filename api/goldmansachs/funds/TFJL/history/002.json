@@ -2,7 +2,7 @@
   "ticker": "TFJL",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1580,
+  "totalRows": 1581,
   "headers": [
     "Date",
     "Close",
@@ -3489,6 +3489,12 @@
       "Close": "19.54400062561035",
       "Adj Close": "19.54",
       "Volume": "1300"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "19.531600952148438",
+      "Adj Close": "19.53",
+      "Volume": "357"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "JULJ",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 867,
+  "totalRows": 868,
   "headers": [
     "Date",
     "Close",
@@ -5211,6 +5211,12 @@
       "Close": "24.733999252319336",
       "Adj Close": "24.73",
       "Volume": "6800"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "24.66790008544922",
+      "Adj Close": "24.67",
+      "Volume": "948"
     }
   ]
 }
