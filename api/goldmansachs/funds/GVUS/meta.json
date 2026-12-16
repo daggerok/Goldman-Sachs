@@ -7,7 +7,7 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV105433/38149W580/goldman-sachs-market-beta-russell-1000-value-equity-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV105433/38149W580/goldman-sachs-market-beta-russell-1000-value-equity-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 14 2026",
+    "productPageAsOf": "Dec 15 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV105433/38149W580/goldman-sachs-market-beta-russell-1000-value-equity-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$63.24",
-    "value": 63.24,
-    "asOfDate": "Dec 14 2026"
+    "display": "$62.34",
+    "value": 62.34,
+    "asOfDate": "Dec 15 2026"
   },
   "marketPrice": {
-    "display": "$63.28",
-    "value": 63.28,
-    "asOfDate": "Dec 14 2026",
+    "display": "$62.49",
+    "value": 62.49,
+    "asOfDate": "Dec 15 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "0.06%",
-    "value": 0.06,
-    "asOfDate": "Dec 14 2026",
+    "display": "0.24%",
+    "value": 0.24,
+    "asOfDate": "Dec 15 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$455.32 M",
-    "value": 455320000,
-    "asOfDate": "Dec 14 2026",
+    "display": "$448.86 M",
+    "value": 448860000,
+    "asOfDate": "Dec 15 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 859,
-    "bidAskMidpoint": 63.24,
+    "bidAskMidpoint": 62.36,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 40,
@@ -212,13 +212,13 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 14 2026",
-    "asOf": "Dec 14 2026",
+    "asOfDate": "Dec 15 2026",
+    "asOf": "Dec 15 2026",
     "top10Pct": 28.98,
     "rows": [
       {
         "name": "Amazon.com Inc",
-        "weight": 6.18
+        "weight": 6.21
       },
       {
         "name": "Apple Inc",
@@ -242,7 +242,7 @@
       },
       {
         "name": "ExxonMobil Holdings Corp",
-        "weight": 1.71
+        "weight": 1.68
       },
       {
         "name": "Walmart Inc",
@@ -250,11 +250,11 @@
       },
       {
         "name": "Cisco Systems Inc",
-        "weight": 1.29
+        "weight": 1.3
       },
       {
         "name": "AbbVie Inc",
-        "weight": 1.28
+        "weight": 1.27
       }
     ]
   },
