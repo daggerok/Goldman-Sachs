@@ -2,7 +2,7 @@
   "ticker": "ZDEK",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 511,
+  "totalRows": 512,
   "headers": [
     "Date",
     "Close",
@@ -3075,6 +3075,12 @@
       "Close": "26.833999633789062",
       "Adj Close": "26.83",
       "Volume": "156000"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "26.899999618530273",
+      "Adj Close": "26.9",
+      "Volume": "153143"
     }
   ]
 }

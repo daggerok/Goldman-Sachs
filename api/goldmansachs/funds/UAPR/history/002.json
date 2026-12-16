@@ -2,7 +2,7 @@
   "ticker": "UAPR",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1939,
+  "totalRows": 1940,
   "headers": [
     "Date",
     "Close",
@@ -5643,6 +5643,12 @@
       "Close": "34.85100173950195",
       "Adj Close": "34.85",
       "Volume": "9100"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "35.0099983215332",
+      "Adj Close": "35.01",
+      "Volume": "7484"
     }
   ]
 }

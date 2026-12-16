@@ -2,7 +2,7 @@
   "ticker": "DDTS",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 325,
+  "totalRows": 326,
   "headers": [
     "Date",
     "Close",
@@ -1959,6 +1959,12 @@
       "Close": "21.729999542236328",
       "Adj Close": "21.73",
       "Volume": "3400"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "21.909700393676758",
+      "Adj Close": "21.91",
+      "Volume": "3674"
     }
   ]
 }

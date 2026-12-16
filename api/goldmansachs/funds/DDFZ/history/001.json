@@ -2,7 +2,7 @@
   "ticker": "DDFZ",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 138,
+  "totalRows": 139,
   "headers": [
     "Date",
     "Close",
@@ -837,6 +837,12 @@
       "Close": "19.18000030517578",
       "Adj Close": "19.18",
       "Volume": "26100"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "19.29840087890625",
+      "Adj Close": "19.3",
+      "Volume": "9013"
     }
   ]
 }

@@ -40,8 +40,8 @@
     "asOfDate": "Dec 15 2026"
   },
   "marketPrice": {
-    "display": "$30.18",
-    "value": 30.18,
+    "display": "$30.16",
+    "value": 30.164,
     "asOfDate": "Dec 15 2026",
     "source": "Yahoo Finance last regular-session price"
   },
@@ -86,8 +86,8 @@
       "mo1Text": "-1.41%",
       "mo3": -3.61,
       "mo3Text": "-3.61%",
-      "qtd": -2.83,
-      "qtdText": "-2.83%",
+      "qtd": -2.9,
+      "qtdText": "-2.90%",
       "ytd": 5.35,
       "ytdText": "5.35%",
       "yr1": 7.46,
@@ -179,8 +179,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 637,
-    "asOf": "Dec 15 2026",
+    "totalRows": 638,
+    "asOf": "Dec 16 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }
