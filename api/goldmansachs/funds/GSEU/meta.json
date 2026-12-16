@@ -7,7 +7,7 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV102392/381430305/goldman-sachs-active-beta-europe-equity-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV102392/381430305/goldman-sachs-active-beta-europe-equity-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 14 2026",
+    "productPageAsOf": "Dec 15 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV102392/381430305/goldman-sachs-active-beta-europe-equity-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$45.88",
-    "value": 45.88,
-    "asOfDate": "Dec 14 2026"
+    "display": "$45.38",
+    "value": 45.38,
+    "asOfDate": "Dec 15 2026"
   },
   "marketPrice": {
-    "display": "$45.81",
-    "value": 45.81,
-    "asOfDate": "Dec 14 2026",
+    "display": "$45.32",
+    "value": 45.32,
+    "asOfDate": "Dec 15 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "-0.15%",
-    "value": -0.15,
-    "asOfDate": "Dec 14 2026",
+    "display": "-0.13%",
+    "value": -0.13,
+    "asOfDate": "Dec 15 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$162.86 M",
-    "value": 162860000,
-    "asOfDate": "Dec 14 2026",
+    "display": "$161.11 M",
+    "value": 161110000,
+    "asOfDate": "Dec 15 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 335,
-    "bidAskMidpoint": 45.75,
+    "bidAskMidpoint": 45.26,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 54,
@@ -86,8 +86,8 @@
       "mo1Text": "-2.71%",
       "mo3": -6.54,
       "mo3Text": "-6.54%",
-      "qtd": -2.2,
-      "qtdText": "-2.20%",
+      "qtd": -3.25,
+      "qtdText": "-3.25%",
       "ytd": 3.95,
       "ytdText": "3.95%",
       "yr1": 8.42,
@@ -300,37 +300,37 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 14 2026",
-    "asOf": "Dec 14 2026",
-    "top10Pct": 17.92,
+    "asOfDate": "Dec 15 2026",
+    "asOf": "Dec 15 2026",
+    "top10Pct": 17.9,
     "rows": [
       {
         "name": "ASML Holding NV",
-        "weight": 3.62
+        "weight": 3.61
       },
       {
         "name": "Roche Holding AG",
-        "weight": 2.26
+        "weight": 2.29
       },
       {
         "name": "Novartis AG",
-        "weight": 1.97
+        "weight": 2.01
       },
       {
         "name": "AstraZeneca PLC",
-        "weight": 1.82
+        "weight": 1.8
       },
       {
         "name": "HSBC Holdings PLC",
-        "weight": 1.72
+        "weight": 1.68
       },
       {
         "name": "Shell PLC",
-        "weight": 1.63
+        "weight": 1.61
       },
       {
         "name": "Nestle SA",
-        "weight": 1.32
+        "weight": 1.34
       },
       {
         "name": "Allianz SE",
@@ -338,7 +338,7 @@
       },
       {
         "name": "Siemens AG",
-        "weight": 1.19
+        "weight": 1.17
       },
       {
         "name": "Banco Santander SA",
@@ -366,8 +366,8 @@
       "history/003.json"
     ],
     "pageSize": 1000,
-    "totalRows": 2711,
-    "asOf": "Dec 14 2026",
+    "totalRows": 2712,
+    "asOf": "Dec 15 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

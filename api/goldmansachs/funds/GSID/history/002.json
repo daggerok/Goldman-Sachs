@@ -2,7 +2,7 @@
   "ticker": "GSID",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1652,
+  "totalRows": 1653,
   "headers": [
     "Date",
     "Close",
@@ -3921,6 +3921,12 @@
       "Close": "70.18199920654297",
       "Adj Close": "70.18",
       "Volume": "7900"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "69.45999908447266",
+      "Adj Close": "69.46",
+      "Volume": "22400"
     }
   ]
 }

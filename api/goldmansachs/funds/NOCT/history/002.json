@@ -2,7 +2,7 @@
   "ticker": "NOCT",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1811,
+  "totalRows": 1813,
   "headers": [
     "Date",
     "Close",
@@ -4875,6 +4875,18 @@
       "Close": "59.310001373291016",
       "Adj Close": "59.31",
       "Volume": "15800"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "59",
+      "Adj Close": "59",
+      "Volume": "17400"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "59.525001525878906",
+      "Adj Close": "59.53",
+      "Volume": "1171"
     }
   ]
 }

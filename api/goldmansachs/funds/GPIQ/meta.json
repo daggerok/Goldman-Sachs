@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV105259/38149W630/goldman-sachs-nasdaq-100-premium-income-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV105259/38149W630/goldman-sachs-nasdaq-100-premium-income-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 14 2026",
+    "productPageAsOf": "Dec 15 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV105259/38149W630/goldman-sachs-nasdaq-100-premium-income-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GPIQ",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-14)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-15)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$49.32",
-    "value": 49.32,
-    "asOfDate": "Dec 14 2026"
+    "display": "$48.94",
+    "value": 48.94,
+    "asOfDate": "Dec 15 2026"
   },
   "marketPrice": {
-    "display": "$49.34",
-    "value": 49.34,
-    "asOfDate": "Dec 14 2026",
+    "display": "$48.96",
+    "value": 48.96,
+    "asOfDate": "Dec 15 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
     "display": "0.04%",
     "value": 0.04,
-    "asOfDate": "Dec 14 2026",
+    "asOfDate": "Dec 15 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$6.48 B",
-    "value": 6478550000,
-    "asOfDate": "Dec 14 2026",
+    "display": "$6.45 B",
+    "value": 6450760000,
+    "asOfDate": "Dec 15 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 105,
-    "bidAskMidpoint": 49.32,
+    "bidAskMidpoint": 48.94,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 51,
@@ -86,8 +86,8 @@
       "mo1Text": "-4.19%",
       "mo3": -7.1,
       "mo3Text": "-7.10%",
-      "qtd": -12.84,
-      "qtdText": "-12.84%",
+      "qtd": -12.38,
+      "qtdText": "-12.38%",
       "ytd": 7.42,
       "ytdText": "7.42%",
       "yr1": 7.41,
@@ -312,21 +312,21 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 14 2026",
-    "asOf": "Dec 14 2026",
-    "top10Pct": 45.15,
+    "asOfDate": "Dec 15 2026",
+    "asOf": "Dec 15 2026",
+    "top10Pct": 45.16,
     "rows": [
       {
         "name": "Apple Inc",
-        "weight": 8.67
+        "weight": 8.6
       },
       {
         "name": "Microsoft Corp",
-        "weight": 5.68
+        "weight": 5.65
       },
       {
         "name": "NVIDIA Corp",
-        "weight": 5.24
+        "weight": 5.09
       },
       {
         "name": "Amazon.com Inc",
@@ -334,27 +334,27 @@
       },
       {
         "name": "Micron Technology Inc",
-        "weight": 4.01
+        "weight": 4.07
       },
       {
         "name": "Meta Platforms Inc",
-        "weight": 3.56
+        "weight": 3.58
       },
       {
         "name": "Alphabet Inc",
-        "weight": 3.56
+        "weight": 3.53
       },
       {
         "name": "Tesla Inc",
-        "weight": 3.34
+        "weight": 3.4
       },
       {
         "name": "Advanced Micro Devices Inc",
-        "weight": 3.15
+        "weight": 3.23
       },
       {
         "name": "Space Exploration Technologies Corp",
-        "weight": 3.1
+        "weight": 3.17
       }
     ]
   },
@@ -364,9 +364,9 @@
     ],
     "pageSize": 250,
     "totalRows": 106,
-    "asOfDate": "2026-12-14",
-    "asOf": "Dec 14 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-14)",
+    "asOfDate": "2026-12-15",
+    "asOf": "Dec 15 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-15)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
     "publishedTotalHoldings": 105
   },
@@ -375,8 +375,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 785,
-    "asOf": "Dec 14 2026",
+    "totalRows": 787,
+    "asOf": "Dec 16 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

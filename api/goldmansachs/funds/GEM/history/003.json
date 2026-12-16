@@ -2,7 +2,7 @@
   "ticker": "GEM",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2819,
+  "totalRows": 2821,
   "headers": [
     "Date",
     "Close",
@@ -4923,6 +4923,18 @@
       "Close": "43.34000015258789",
       "Adj Close": "43.34",
       "Volume": "144100"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "42.720001220703125",
+      "Adj Close": "42.72",
+      "Volume": "170900"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "43.15999984741211",
+      "Adj Close": "43.16",
+      "Volume": "5217"
     }
   ]
 }

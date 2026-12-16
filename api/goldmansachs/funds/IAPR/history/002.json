@@ -2,7 +2,7 @@
   "ticker": "IAPR",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1433,
+  "totalRows": 1435,
   "headers": [
     "Date",
     "Close",
@@ -2607,6 +2607,18 @@
       "Close": "32.13999938964844",
       "Adj Close": "32.14",
       "Volume": "14600"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "31.97100067138672",
+      "Adj Close": "31.97",
+      "Volume": "21100"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "31.949499130249023",
+      "Adj Close": "31.95",
+      "Volume": "169"
     }
   ]
 }

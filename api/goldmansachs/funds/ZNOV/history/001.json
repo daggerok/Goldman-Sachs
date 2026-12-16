@@ -2,7 +2,7 @@
   "ticker": "ZNOV",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 530,
+  "totalRows": 532,
   "headers": [
     "Date",
     "Close",
@@ -3189,6 +3189,18 @@
       "Close": "27.68000030517578",
       "Adj Close": "27.68",
       "Volume": "854200"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "27.6299991607666",
+      "Adj Close": "27.63",
+      "Volume": "38900"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "27.65999984741211",
+      "Adj Close": "27.66",
+      "Volume": "277"
     }
   ]
 }

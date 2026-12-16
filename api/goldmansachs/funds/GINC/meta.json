@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV110567/38151N882/goldman-sachs-income-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV110567/38151N882/goldman-sachs-income-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 14 2026",
+    "productPageAsOf": "Dec 15 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV110567/38151N882/goldman-sachs-income-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GINC",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-14)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-15)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$48.22",
-    "value": 48.22,
-    "asOfDate": "Dec 14 2026"
+    "display": "$48.21",
+    "value": 48.21,
+    "asOfDate": "Dec 15 2026"
   },
   "marketPrice": {
-    "display": "$48.20",
-    "value": 48.2,
-    "asOfDate": "Dec 14 2026",
+    "display": "$48.14",
+    "value": 48.14,
+    "asOfDate": "Dec 15 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "-0.05%",
-    "value": -0.05,
-    "asOfDate": "Dec 14 2026",
+    "display": "-0.14%",
+    "value": -0.14,
+    "asOfDate": "Dec 15 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$238.41 M",
-    "value": 238410000,
-    "asOfDate": "Dec 14 2026",
+    "display": "$238.33 M",
+    "value": 238330000,
+    "asOfDate": "Dec 15 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 502,
-    "bidAskMidpoint": 48.19,
+    "bidAskMidpoint": 48.18,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 21,
@@ -86,8 +86,8 @@
       "mo1Text": "-0.13%",
       "mo3": -1.48,
       "mo3Text": "-1.48%",
-      "qtd": 0.58,
-      "qtdText": "0.58%",
+      "qtd": 0.46,
+      "qtdText": "0.46%",
       "ytd": -0.41,
       "ytdText": "-0.41%",
       "yr1": -0.12,
@@ -212,49 +212,49 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 14 2026",
-    "asOf": "Dec 14 2026",
-    "top10Pct": 7.76,
+    "asOfDate": "Dec 15 2026",
+    "asOf": "Dec 15 2026",
+    "top10Pct": 7.74,
     "rows": [
       {
         "name": "FREDDIE MAC STRIPS GA 2026-473 4.8% 25 SEP 2031",
-        "weight": 1.41
+        "weight": 1.47
       },
       {
         "name": "HSBC HOLDINGS PLC 6.75% 18 NOV 2049-32",
-        "weight": 0.95
+        "weight": 0.91
       },
       {
         "name": "MORGAN STANLEY 2.699% 22 JAN 2031-30",
-        "weight": 0.76
-      },
-      {
-        "name": "SPRINT CAPITAL CORPORATION 8.75% 15 MAR 2032",
-        "weight": 0.71
-      },
-      {
-        "name": "US GOVT T-BILL 28 JAN 2027",
-        "weight": 0.71
-      },
-      {
-        "name": "TIH INSURANCE HOLDINGS, 7.125% 01 JUN 2031-27 144A",
-        "weight": 0.68
+        "weight": 0.79
       },
       {
         "name": "5.5% 06 MAY 2036 144A",
-        "weight": 0.68
+        "weight": 0.71
+      },
+      {
+        "name": "SPRINT CAPITAL CORPORATION 8.75% 15 MAR 2032",
+        "weight": 0.69
       },
       {
         "name": "SNAP INC. 6.875% 01 MAR 2033-28 144A",
-        "weight": 0.64
+        "weight": 0.66
       },
       {
         "name": "DIRECTV FINANCING, LLC 9.25% 01 JUN 2032-28 144A",
-        "weight": 0.63
+        "weight": 0.65
+      },
+      {
+        "name": "TIH INSURANCE HOLDINGS, 7.125% 01 JUN 2031-27 144A",
+        "weight": 0.64
       },
       {
         "name": "BANK OF AMERICA CORPORATION 2.496% 13 FEB 2031-30",
-        "weight": 0.59
+        "weight": 0.62
+      },
+      {
+        "name": "ROCKET COMPANIES, INC. 6.125% 01 AUG 2030-27 144A",
+        "weight": 0.6
       }
     ]
   },
@@ -266,9 +266,9 @@
     ],
     "pageSize": 250,
     "totalRows": 517,
-    "asOfDate": "2026-12-14",
-    "asOf": "Dec 14 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-14)",
+    "asOfDate": "2026-12-15",
+    "asOf": "Dec 15 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-15)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
     "publishedTotalHoldings": 502
   },
@@ -277,8 +277,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 89,
-    "asOf": "Dec 14 2026",
+    "totalRows": 90,
+    "asOf": "Dec 15 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

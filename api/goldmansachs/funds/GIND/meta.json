@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV106306/38149W481/goldman-sachs-india-equity-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV106306/38149W481/goldman-sachs-india-equity-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 14 2026",
+    "productPageAsOf": "Dec 15 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV106306/38149W481/goldman-sachs-india-equity-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GIND",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-14)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-15)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -37,31 +37,31 @@
   "nav": {
     "display": "$26.57",
     "value": 26.57,
-    "asOfDate": "Dec 14 2026"
+    "asOfDate": "Dec 15 2026"
   },
   "marketPrice": {
-    "display": "$26.71",
-    "value": 26.71,
-    "asOfDate": "Dec 14 2026",
+    "display": "$26.55",
+    "value": 26.55,
+    "asOfDate": "Dec 15 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "0.51%",
-    "value": 0.51,
-    "asOfDate": "Dec 14 2026",
+    "display": "-0.06%",
+    "value": -0.06,
+    "asOfDate": "Dec 15 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$187.32 M",
-    "value": 187320000,
-    "asOfDate": "Dec 14 2026",
+    "display": "$187.33 M",
+    "value": 187330000,
+    "asOfDate": "Dec 15 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 130,
-    "bidAskMidpoint": 26.7,
+    "bidAskMidpoint": 26.54,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 14,
@@ -86,8 +86,8 @@
       "mo1Text": "13.44%",
       "mo3": 5.61,
       "mo3Text": "5.61%",
-      "qtd": 14.59,
-      "qtdText": "14.59%",
+      "qtd": 13.94,
+      "qtdText": "13.94%",
       "ytd": 2.34,
       "ytdText": "2.34%",
       "yr1": 1.34,
@@ -168,13 +168,13 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 14 2026",
-    "asOf": "Dec 14 2026",
+    "asOfDate": "Dec 15 2026",
+    "asOf": "Dec 15 2026",
     "top10Pct": 29.32,
     "rows": [
       {
         "name": "ICICI Bank Ltd",
-        "weight": 6.21
+        "weight": 6.18
       },
       {
         "name": "HDFC Bank Ltd",
@@ -190,27 +190,27 @@
       },
       {
         "name": "Reliance Industries Ltd",
-        "weight": 2.69
+        "weight": 2.67
       },
       {
         "name": "Kotak Mahindra Bank Ltd",
-        "weight": 2.6
+        "weight": 2.58
       },
       {
         "name": "Bajaj Finance Ltd",
-        "weight": 2.4
+        "weight": 2.39
       },
       {
         "name": "Eternal Ltd",
-        "weight": 2.24
+        "weight": 2.26
       },
       {
         "name": "Sun Pharmaceutical Industries Ltd",
-        "weight": 1.95
+        "weight": 2
       },
       {
         "name": "Divis Laboratories Ltd",
-        "weight": 1.92
+        "weight": 1.93
       }
     ]
   },
@@ -220,9 +220,9 @@
     ],
     "pageSize": 250,
     "totalRows": 132,
-    "asOfDate": "2026-12-14",
-    "asOf": "Dec 14 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-14)",
+    "asOfDate": "2026-12-15",
+    "asOf": "Dec 15 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-15)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
     "publishedTotalHoldings": 130
   },
@@ -231,8 +231,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 427,
-    "asOf": "Dec 14 2026",
+    "totalRows": 428,
+    "asOf": "Dec 15 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

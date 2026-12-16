@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV110834/38149W366/goldman-sachs-securitized-income-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV110834/38149W366/goldman-sachs-securitized-income-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 14 2026",
+    "productPageAsOf": "Dec 15 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV110834/38149W366/goldman-sachs-securitized-income-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GSCZ",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-14)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-15)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "not available",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$50.37",
-    "value": 50.37,
-    "asOfDate": "Dec 14 2026"
+    "display": "$50.41",
+    "value": 50.41,
+    "asOfDate": "Dec 15 2026"
   },
   "marketPrice": {
-    "display": "$50.37",
-    "value": 50.37,
-    "asOfDate": "Dec 14 2026",
+    "display": "$50.42",
+    "value": 50.42,
+    "asOfDate": "Dec 15 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "-0.01%",
-    "value": -0.01,
-    "asOfDate": "Dec 14 2026",
+    "display": "0.02%",
+    "value": 0.02,
+    "asOfDate": "Dec 15 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$20.15 M",
-    "value": 20150000,
-    "asOfDate": "Dec 14 2026",
+    "display": "$20.16 M",
+    "value": 20160000,
+    "asOfDate": "Dec 15 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 105,
-    "bidAskMidpoint": 50.37,
+    "bidAskMidpoint": 50.42,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": null,
@@ -81,7 +81,7 @@
   "returns": {
     "derivedFrom": "estimated from Yahoo Finance adjusted market-price closes (chart API), not official Goldman Sachs NAV returns; performanceAsOf is the last close date",
     "monthEnd": {
-      "asOfDate": "Dec 14 2026",
+      "asOfDate": "Dec 15 2026",
       "mo1": null,
       "mo1Text": "—",
       "mo3": null,
@@ -127,9 +127,9 @@
     "rows": []
   },
   "topHoldings": {
-    "asOfDate": "Dec 14 2026",
-    "asOf": "Dec 14 2026",
-    "top10Pct": 16.64,
+    "asOfDate": "Dec 15 2026",
+    "asOf": "Dec 15 2026",
+    "top10Pct": 16.63,
     "rows": [
       {
         "name": "CEDAR FUNDING VI AR3 2025-6A FRN 20 APR 2034 144A",
@@ -168,8 +168,8 @@
         "weight": 1.27
       },
       {
-        "name": "REGATTA 36 FUNDING D1 2026-1A FRN 15 APR 2039 144A",
-        "weight": 1.27
+        "name": "KENNEDY LEWIS CL D1R 2026-15A FRN 20 OCT 2039 144A",
+        "weight": 1.26
       }
     ]
   },
@@ -179,9 +179,9 @@
     ],
     "pageSize": 250,
     "totalRows": 112,
-    "asOfDate": "2026-12-14",
-    "asOf": "Dec 14 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-14)",
+    "asOfDate": "2026-12-15",
+    "asOf": "Dec 15 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-15)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
     "publishedTotalHoldings": 105
   },
@@ -190,8 +190,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 13,
-    "asOf": "Dec 14 2026",
+    "totalRows": 14,
+    "asOf": "Dec 15 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

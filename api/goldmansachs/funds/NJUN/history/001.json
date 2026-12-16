@@ -2,7 +2,7 @@
   "ticker": "NJUN",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 636,
+  "totalRows": 638,
   "headers": [
     "Date",
     "Close",
@@ -3825,6 +3825,18 @@
       "Close": "30.822999954223633",
       "Adj Close": "30.82",
       "Volume": "3800"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "30.66900062561035",
+      "Adj Close": "30.67",
+      "Volume": "29200"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "30.920000076293945",
+      "Adj Close": "30.92",
+      "Volume": "893"
     }
   ]
 }

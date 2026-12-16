@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV105611/38149W127/goldman-sachs-access-u-s-preferred-stock-and-hybrid-securities-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV105611/38149W127/goldman-sachs-access-u-s-preferred-stock-and-hybrid-securities-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 14 2026",
+    "productPageAsOf": "Dec 15 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV105611/38149W127/goldman-sachs-access-u-s-preferred-stock-and-hybrid-securities-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GPRF",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-14)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-15)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$47.06",
-    "value": 47.06,
-    "asOfDate": "Dec 14 2026"
+    "display": "$46.87",
+    "value": 46.87,
+    "asOfDate": "Dec 15 2026"
   },
   "marketPrice": {
-    "display": "$46.88",
-    "value": 46.88,
-    "asOfDate": "Dec 14 2026",
+    "display": "$46.71",
+    "value": 46.71,
+    "asOfDate": "Dec 15 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "-0.38%",
-    "value": -0.38,
-    "asOfDate": "Dec 14 2026",
+    "display": "-0.35%",
+    "value": -0.35,
+    "asOfDate": "Dec 15 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$145.88 M",
-    "value": 145880000,
-    "asOfDate": "Dec 14 2026",
+    "display": "$145.30 M",
+    "value": 145300000,
+    "asOfDate": "Dec 15 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
-    "publishedTotalHoldings": 529,
-    "bidAskMidpoint": 46.88,
+    "publishedTotalHoldings": 523,
+    "bidAskMidpoint": 46.71,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 15,
@@ -86,8 +86,8 @@
       "mo1Text": "0.12%",
       "mo3": -2.34,
       "mo3Text": "-2.34%",
-      "qtd": -1.2,
-      "qtdText": "-1.20%",
+      "qtd": -1.56,
+      "qtdText": "-1.56%",
       "ytd": -1.19,
       "ytdText": "-1.19%",
       "yr1": -0.82,
@@ -276,9 +276,9 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 14 2026",
-    "asOf": "Dec 14 2026",
-    "top10Pct": 7.17,
+    "asOfDate": "Dec 15 2026",
+    "asOf": "Dec 15 2026",
+    "top10Pct": 7.18,
     "rows": [
       {
         "name": "JPMORGAN CHASE & CO. 6.5% 01 APR 2049-30",
@@ -302,23 +302,23 @@
       },
       {
         "name": "BANK OF AMERICA CORPORATION 6.25% 26 JUL 2049-30",
-        "weight": 0.69
-      },
-      {
-        "name": "WELLS FARGO & COMPANY 6.125% 15 JUN 2049-31",
-        "weight": 0.69
+        "weight": 0.7
       },
       {
         "name": "CVS HEALTH CORPORATION 7% 10 MAR 2055-29",
         "weight": 0.69
       },
       {
+        "name": "WELLS FARGO & COMPANY 6.125% 15 JUN 2049-31",
+        "weight": 0.68
+      },
+      {
         "name": "JPMORGAN CHASE & CO. 6.1% 01 JUL 2049-31",
         "weight": 0.66
       },
       {
-        "name": "WELLS FARGO & COMPANY 6.55% 15 SEP 2049-31",
-        "weight": 0.65
+        "name": "VERIZON COMMUNICATIONS INC. 6.05% 14 MAY 2058-33",
+        "weight": 0.66
       }
     ]
   },
@@ -329,20 +329,20 @@
       "holdings/003.json"
     ],
     "pageSize": 250,
-    "totalRows": 531,
-    "asOfDate": "2026-12-14",
-    "asOf": "Dec 14 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-14)",
+    "totalRows": 525,
+    "asOfDate": "2026-12-15",
+    "asOf": "Dec 15 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-15)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
-    "publishedTotalHoldings": 529
+    "publishedTotalHoldings": 523
   },
   "history": {
     "pages": [
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 595,
-    "asOf": "Dec 14 2026",
+    "totalRows": 596,
+    "asOf": "Dec 15 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

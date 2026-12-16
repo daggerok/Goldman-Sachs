@@ -7,7 +7,7 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV105332/38149W614/goldman-sachs-small-cap-equity-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV105332/38149W614/goldman-sachs-small-cap-equity-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 14 2026",
+    "productPageAsOf": "Dec 15 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV105332/38149W614/goldman-sachs-small-cap-equity-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$60.34",
-    "value": 60.34,
-    "asOfDate": "Dec 14 2026"
+    "display": "$59.56",
+    "value": 59.56,
+    "asOfDate": "Dec 15 2026"
   },
   "marketPrice": {
-    "display": "$60.32",
-    "value": 60.32,
-    "asOfDate": "Dec 14 2026",
+    "display": "$59.57",
+    "value": 59.57,
+    "asOfDate": "Dec 15 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "-0.03%",
-    "value": -0.03,
-    "asOfDate": "Dec 14 2026",
+    "display": "0.01%",
+    "value": 0.01,
+    "asOfDate": "Dec 15 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$301.70 M",
-    "value": 301700000,
-    "asOfDate": "Dec 14 2026",
+    "display": "$297.82 M",
+    "value": 297820000,
+    "asOfDate": "Dec 15 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 94,
-    "bidAskMidpoint": 60.34,
+    "bidAskMidpoint": 59.57,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 48,
@@ -86,8 +86,8 @@
       "mo1Text": "-0.92%",
       "mo3": -3.43,
       "mo3Text": "-3.43%",
-      "qtd": -3.21,
-      "qtdText": "-3.21%",
+      "qtd": -4.43,
+      "qtdText": "-4.43%",
       "ytd": 15.34,
       "ytdText": "15.34%",
       "yr1": 14.6,
@@ -216,25 +216,25 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 14 2026",
-    "asOf": "Dec 14 2026",
-    "top10Pct": 17.01,
+    "asOfDate": "Dec 15 2026",
+    "asOf": "Dec 15 2026",
+    "top10Pct": 17.03,
     "rows": [
       {
         "name": "Glaukos Corp",
-        "weight": 1.99
+        "weight": 2.02
       },
       {
         "name": "Life Time Group Holdings Inc",
-        "weight": 1.91
+        "weight": 1.87
       },
       {
         "name": "Alkermes PLC",
-        "weight": 1.78
+        "weight": 1.8
       },
       {
         "name": "Manhattan Associates Inc",
-        "weight": 1.73
+        "weight": 1.72
       },
       {
         "name": "Skyward Specialty Insurance Group Inc",
@@ -242,7 +242,7 @@
       },
       {
         "name": "Callaway Golf Co",
-        "weight": 1.68
+        "weight": 1.65
       },
       {
         "name": "Terreno Realty Corp",
@@ -250,15 +250,15 @@
       },
       {
         "name": "Terex Corp",
-        "weight": 1.62
+        "weight": 1.63
       },
       {
         "name": "Teleflex Inc",
         "weight": 1.51
       },
       {
-        "name": "COPT Defense Properties",
-        "weight": 1.45
+        "name": "JFrog Ltd",
+        "weight": 1.49
       }
     ]
   },
@@ -279,8 +279,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 800,
-    "asOf": "Dec 14 2026",
+    "totalRows": 801,
+    "asOf": "Dec 15 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

@@ -7,7 +7,7 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV102390/381430107/goldman-sachs-active-beta-international-equity-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV102390/381430107/goldman-sachs-active-beta-international-equity-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 14 2026",
+    "productPageAsOf": "Dec 15 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV102390/381430107/goldman-sachs-active-beta-international-equity-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$43.61",
-    "value": 43.61,
-    "asOfDate": "Dec 14 2026"
+    "display": "$43.18",
+    "value": 43.18,
+    "asOfDate": "Dec 15 2026"
   },
   "marketPrice": {
-    "display": "$43.41",
-    "value": 43.41,
-    "asOfDate": "Dec 14 2026",
+    "display": "$42.94",
+    "value": 42.94,
+    "asOfDate": "Dec 15 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "-0.46%",
-    "value": -0.46,
-    "asOfDate": "Dec 14 2026",
+    "display": "-0.56%",
+    "value": -0.56,
+    "asOfDate": "Dec 15 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$5.75 B",
-    "value": 5748100000,
-    "asOfDate": "Dec 14 2026",
+    "display": "$5.69 B",
+    "value": 5690510000,
+    "asOfDate": "Dec 15 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 605,
-    "bidAskMidpoint": 43.43,
+    "bidAskMidpoint": 42.94,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 45,
@@ -86,8 +86,8 @@
       "mo1Text": "-3.18%",
       "mo3": -6.17,
       "mo3Text": "-6.17%",
-      "qtd": -4.47,
-      "qtdText": "-4.47%",
+      "qtd": -6.01,
+      "qtdText": "-6.01%",
       "ytd": 6.43,
       "ytdText": "6.43%",
       "yr1": 9.92,
@@ -344,49 +344,49 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 14 2026",
-    "asOf": "Dec 14 2026",
-    "top10Pct": 10.07,
+    "asOfDate": "Dec 15 2026",
+    "asOf": "Dec 15 2026",
+    "top10Pct": 10.08,
     "rows": [
       {
         "name": "ASML Holding NV",
-        "weight": 1.88
+        "weight": 1.87
       },
       {
         "name": "Roche Holding AG",
-        "weight": 1.18
+        "weight": 1.2
       },
       {
         "name": "Royal Bank of Canada",
-        "weight": 1.07
+        "weight": 1.08
       },
       {
         "name": "Novartis AG",
-        "weight": 1.06
+        "weight": 1.07
       },
       {
         "name": "HSBC Holdings PLC",
-        "weight": 0.95
+        "weight": 0.93
       },
       {
         "name": "AstraZeneca PLC",
-        "weight": 0.91
+        "weight": 0.9
       },
       {
         "name": "Toronto-Dominion Bank",
-        "weight": 0.78
-      },
-      {
-        "name": "Advantest Corp",
-        "weight": 0.75
+        "weight": 0.79
       },
       {
         "name": "Recruit Holdings Co Ltd",
-        "weight": 0.75
+        "weight": 0.77
+      },
+      {
+        "name": "Advantest Corp",
+        "weight": 0.74
       },
       {
         "name": "Shell PLC",
-        "weight": 0.74
+        "weight": 0.73
       }
     ]
   },
@@ -411,8 +411,8 @@
       "history/003.json"
     ],
     "pageSize": 1000,
-    "totalRows": 2789,
-    "asOf": "Dec 14 2026",
+    "totalRows": 2791,
+    "asOf": "Dec 16 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

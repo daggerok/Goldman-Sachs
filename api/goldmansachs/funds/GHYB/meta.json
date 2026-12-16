@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV102746/381430453/goldman-sachs-access-high-yield-corporate-bond-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV102746/381430453/goldman-sachs-access-high-yield-corporate-bond-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 14 2026",
+    "productPageAsOf": "Dec 15 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV102746/381430453/goldman-sachs-access-high-yield-corporate-bond-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GHYB",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-14)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-15)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,26 +35,26 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$42.60",
-    "value": 42.6,
-    "asOfDate": "Dec 14 2026"
+    "display": "$42.58",
+    "value": 42.58,
+    "asOfDate": "Dec 15 2026"
   },
   "marketPrice": {
     "display": "$42.54",
     "value": 42.54,
-    "asOfDate": "Dec 14 2026",
+    "asOfDate": "Dec 15 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "-0.14%",
-    "value": -0.14,
-    "asOfDate": "Dec 14 2026",
+    "display": "-0.09%",
+    "value": -0.09,
+    "asOfDate": "Dec 15 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$123.54 M",
-    "value": 123540000,
-    "asOfDate": "Dec 14 2026",
+    "display": "$123.48 M",
+    "value": 123480000,
+    "asOfDate": "Dec 15 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
@@ -600,8 +600,8 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 14 2026",
-    "asOf": "Dec 14 2026",
+    "asOfDate": "Dec 15 2026",
+    "asOf": "Dec 15 2026",
     "top10Pct": 5.07,
     "rows": [
       {
@@ -626,7 +626,7 @@
       },
       {
         "name": "SKYDANCE CORPORATION 4.904% 15 MAR 2032-31 144A",
-        "weight": 0.44
+        "weight": 0.45
       },
       {
         "name": "DAVITA INC. 4.625% 01 JUN 2030-27 144A",
@@ -637,11 +637,11 @@
         "weight": 0.43
       },
       {
-        "name": "WULF COMPUTE LLC 7.75% 15 OCT 2030-27 144A",
-        "weight": 0.41
+        "name": "IQVIA INC. 6.5% 15 MAY 2030-27 144A",
+        "weight": 0.4
       },
       {
-        "name": "IQVIA INC. 6.5% 15 MAY 2030-27 144A",
+        "name": "WULF COMPUTE LLC 7.75% 15 OCT 2030-27 144A",
         "weight": 0.4
       }
     ]
@@ -655,9 +655,9 @@
     ],
     "pageSize": 250,
     "totalRows": 842,
-    "asOfDate": "2026-12-14",
-    "asOf": "Dec 14 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-14)",
+    "asOfDate": "2026-12-15",
+    "asOf": "Dec 15 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-15)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
     "publishedTotalHoldings": 840
   },
@@ -668,8 +668,8 @@
       "history/003.json"
     ],
     "pageSize": 1000,
-    "totalRows": 2318,
-    "asOf": "Dec 14 2026",
+    "totalRows": 2319,
+    "asOf": "Dec 15 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

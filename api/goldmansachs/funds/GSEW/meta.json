@@ -7,7 +7,7 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV102787/381430438/goldman-sachs-equal-weight-u-s-large-cap-equity-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV102787/381430438/goldman-sachs-equal-weight-u-s-large-cap-equity-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 14 2026",
+    "productPageAsOf": "Dec 15 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV102787/381430438/goldman-sachs-equal-weight-u-s-large-cap-equity-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$92.66",
-    "value": 92.66,
-    "asOfDate": "Dec 14 2026"
+    "display": "$91.63",
+    "value": 91.63,
+    "asOfDate": "Dec 15 2026"
   },
   "marketPrice": {
-    "display": "$92.65",
-    "value": 92.65,
-    "asOfDate": "Dec 14 2026",
+    "display": "$91.67",
+    "value": 91.67,
+    "asOfDate": "Dec 15 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "-0.01%",
-    "value": -0.01,
-    "asOfDate": "Dec 14 2026",
+    "display": "0.04%",
+    "value": 0.04,
+    "asOfDate": "Dec 15 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$2.17 B",
-    "value": 2168260000,
-    "asOfDate": "Dec 14 2026",
+    "display": "$2.14 B",
+    "value": 2144120000,
+    "asOfDate": "Dec 15 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 495,
-    "bidAskMidpoint": 92.7,
+    "bidAskMidpoint": 91.67,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 48,
@@ -86,8 +86,8 @@
       "mo1Text": "-0.42%",
       "mo3": -0.78,
       "mo3Text": "-0.78%",
-      "qtd": -1.14,
-      "qtdText": "-1.14%",
+      "qtd": -1.84,
+      "qtdText": "-1.84%",
       "ytd": 14.17,
       "ytdText": "14.17%",
       "yr1": 14.64,
@@ -308,16 +308,20 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 14 2026",
-    "asOf": "Dec 14 2026",
-    "top10Pct": 2.43,
+    "asOfDate": "Dec 15 2026",
+    "asOf": "Dec 15 2026",
+    "top10Pct": 2.46,
     "rows": [
       {
         "name": "ROBLOX Corp",
-        "weight": 0.26
+        "weight": 0.27
       },
       {
         "name": "F5 Inc",
+        "weight": 0.27
+      },
+      {
+        "name": "Fortinet Inc",
         "weight": 0.25
       },
       {
@@ -326,18 +330,18 @@
       },
       {
         "name": "Biogen Inc",
-        "weight": 0.25
+        "weight": 0.24
       },
       {
-        "name": "Fortinet Inc",
-        "weight": 0.25
+        "name": "Axon Enterprise Inc",
+        "weight": 0.24
       },
       {
         "name": "Charter Communications Inc",
         "weight": 0.24
       },
       {
-        "name": "Axon Enterprise Inc",
+        "name": "Palo Alto Networks Inc",
         "weight": 0.24
       },
       {
@@ -346,10 +350,6 @@
       },
       {
         "name": "Caseys General Stores Inc",
-        "weight": 0.23
-      },
-      {
-        "name": "International Business Machines Corp",
         "weight": 0.23
       }
     ]
@@ -374,8 +374,8 @@
       "history/003.json"
     ],
     "pageSize": 1000,
-    "totalRows": 2324,
-    "asOf": "Dec 14 2026",
+    "totalRows": 2326,
+    "asOf": "Dec 16 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }
