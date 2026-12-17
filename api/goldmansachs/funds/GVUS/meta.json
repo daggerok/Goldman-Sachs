@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV105433/38149W580/goldman-sachs-market-beta-russell-1000-value-equity-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV105433/38149W580/goldman-sachs-market-beta-russell-1000-value-equity-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 15 2026",
+    "productPageAsOf": "Dec 16 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV105433/38149W580/goldman-sachs-market-beta-russell-1000-value-equity-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GVUS",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-15)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-16)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -23,7 +23,7 @@
     "isin": "US38149W5803",
     "isinBasis": "derived from the published CUSIP (US prefix + check digit)",
     "indexTicker": "Russell 1000 Value 40 Act Daily Capped Index(Total return, Unhedged, USD)",
-    "exchange": "NYSE Arca",
+    "exchange": "TXSE",
     "morningstarCategory": null,
     "navTicker": "GVUS.NV",
     "iopvTicker": "GVUSIV"
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$62.34",
-    "value": 62.34,
-    "asOfDate": "Dec 15 2026"
+    "display": "$62.60",
+    "value": 62.6,
+    "asOfDate": "Dec 16 2026"
   },
   "marketPrice": {
-    "display": "$62.49",
-    "value": 62.49,
-    "asOfDate": "Dec 15 2026",
+    "display": "$62.60",
+    "value": 62.6,
+    "asOfDate": "Dec 16 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "0.24%",
-    "value": 0.24,
-    "asOfDate": "Dec 15 2026",
+    "display": "0.00%",
+    "value": 0,
+    "asOfDate": "Dec 16 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$448.86 M",
-    "value": 448860000,
-    "asOfDate": "Dec 15 2026",
+    "display": "$450.74 M",
+    "value": 450740000,
+    "asOfDate": "Dec 16 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 859,
-    "bidAskMidpoint": 62.36,
+    "bidAskMidpoint": 62.59,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 40,
@@ -212,33 +212,33 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 15 2026",
-    "asOf": "Dec 15 2026",
-    "top10Pct": 28.98,
+    "asOfDate": "Dec 16 2026",
+    "asOf": "Dec 16 2026",
+    "top10Pct": 28.88,
     "rows": [
       {
         "name": "Amazon.com Inc",
-        "weight": 6.21
+        "weight": 6.17
       },
       {
         "name": "Apple Inc",
-        "weight": 6.05
+        "weight": 6
       },
       {
         "name": "Microsoft Corp",
-        "weight": 4.37
+        "weight": 4.35
       },
       {
         "name": "Berkshire Hathaway Inc",
-        "weight": 2.87
+        "weight": 2.88
       },
       {
         "name": "JPMorgan Chase & Co",
-        "weight": 2.16
+        "weight": 2.17
       },
       {
         "name": "Johnson & Johnson",
-        "weight": 1.72
+        "weight": 1.69
       },
       {
         "name": "ExxonMobil Holdings Corp",
@@ -246,15 +246,15 @@
       },
       {
         "name": "Walmart Inc",
-        "weight": 1.35
+        "weight": 1.33
       },
       {
         "name": "Cisco Systems Inc",
-        "weight": 1.3
+        "weight": 1.32
       },
       {
         "name": "AbbVie Inc",
-        "weight": 1.27
+        "weight": 1.29
       }
     ]
   },
@@ -267,9 +267,9 @@
     ],
     "pageSize": 250,
     "totalRows": 860,
-    "asOfDate": "2026-12-15",
-    "asOf": "Dec 15 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-15)",
+    "asOfDate": "2026-12-16",
+    "asOf": "Dec 16 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-16)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
     "publishedTotalHoldings": 859
   },

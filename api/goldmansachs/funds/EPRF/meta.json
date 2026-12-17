@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV110152/45783Y822/innovator-s-p-investment-grade-preferred-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV110152/45783Y822/innovator-s-p-investment-grade-preferred-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 15 2026",
+    "productPageAsOf": "Dec 16 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV110152/45783Y822/innovator-s-p-investment-grade-preferred-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/EPRF",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-16)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-17)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,26 +35,26 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$14.96",
-    "value": 14.96,
-    "asOfDate": "Dec 15 2026"
+    "display": "$14.97",
+    "value": 14.97,
+    "asOfDate": "Dec 16 2026"
   },
   "marketPrice": {
     "display": "$14.91",
     "value": 14.907,
-    "asOfDate": "Dec 15 2026",
+    "asOfDate": "Dec 16 2026",
     "source": "Yahoo Finance last regular-session price"
   },
   "premiumDiscount": {
-    "display": "-0.05%",
-    "value": -0.05,
-    "asOfDate": "Dec 15 2026",
+    "display": "-0.40%",
+    "value": -0.4,
+    "asOfDate": "Dec 16 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$58.33 M",
-    "value": 58330000,
-    "asOfDate": "Dec 15 2026",
+    "display": "$58.37 M",
+    "value": 58370000,
+    "asOfDate": "Dec 16 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
@@ -69,8 +69,8 @@
     "discountDays": 48
   },
   "yields": {
-    "dividendYield": 6.82,
-    "dividendYieldText": "6.82%",
+    "dividendYield": 6.81,
+    "dividendYieldText": "6.81%",
     "dividendYieldBasis": "indicated",
     "dividendYieldKind": "indicated (latest distribution x inferred payments per year / NAV)",
     "distributionRate": null,
@@ -660,33 +660,29 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 16 2026",
-    "asOf": "Dec 16 2026",
-    "top10Pct": 40.52,
+    "asOfDate": "Dec 17 2026",
+    "asOf": "Dec 17 2026",
+    "top10Pct": 40.54,
     "rows": [
       {
         "name": "Ares Management Corp",
-        "weight": 4.32
+        "weight": 4.29
       },
       {
         "name": "UMB Financial Corp",
-        "weight": 4.24
+        "weight": 4.26
       },
       {
         "name": "Voya Financial Inc",
-        "weight": 4.15
-      },
-      {
-        "name": "Agree Realty Corp",
-        "weight": 4.13
+        "weight": 4.23
       },
       {
         "name": "Bank of New York Mellon",
-        "weight": 4.12
+        "weight": 4.1
       },
       {
-        "name": "State Street Corp",
-        "weight": 4.01
+        "name": "Agree Realty Corp",
+        "weight": 4.07
       },
       {
         "name": "Axis Capital Holdings Ltd",
@@ -694,15 +690,19 @@
       },
       {
         "name": "Hartford Financial Services Gr",
+        "weight": 3.98
+      },
+      {
+        "name": "State Street Corp",
         "weight": 3.97
       },
       {
-        "name": "Northern Trust Corp",
-        "weight": 3.79
+        "name": "Cullen/Frost Bankers",
+        "weight": 3.89
       },
       {
-        "name": "Cullen/Frost Bankers",
-        "weight": 3.79
+        "name": "Northern Trust Corp",
+        "weight": 3.75
       }
     ]
   },
@@ -712,9 +712,9 @@
     ],
     "pageSize": 250,
     "totalRows": 81,
-    "asOfDate": "2026-12-16",
-    "asOf": "Dec 16 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-16)",
+    "asOfDate": "2026-12-17",
+    "asOf": "Dec 17 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-17)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
     "publishedTotalHoldings": 80
   },

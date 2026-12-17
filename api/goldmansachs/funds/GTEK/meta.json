@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV103849/38149W812/goldman-sachs-future-tech-leaders-equity-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV103849/38149W812/goldman-sachs-future-tech-leaders-equity-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 15 2026",
+    "productPageAsOf": "Dec 16 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV103849/38149W812/goldman-sachs-future-tech-leaders-equity-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GTEK",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-15)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-16)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$46.07",
-    "value": 46.07,
-    "asOfDate": "Dec 15 2026"
+    "display": "$46.88",
+    "value": 46.88,
+    "asOfDate": "Dec 16 2026"
   },
   "marketPrice": {
-    "display": "$46.07",
-    "value": 46.07,
-    "asOfDate": "Dec 15 2026",
+    "display": "$47.50",
+    "value": 47.5,
+    "asOfDate": "Dec 16 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "0.00%",
-    "value": 0,
-    "asOfDate": "Dec 15 2026",
+    "display": "1.32%",
+    "value": 1.32,
+    "asOfDate": "Dec 16 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$200.41 M",
-    "value": 200410000,
-    "asOfDate": "Dec 15 2026",
+    "display": "$203.93 M",
+    "value": 203930000,
+    "asOfDate": "Dec 16 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 60,
-    "bidAskMidpoint": 45.94,
+    "bidAskMidpoint": 47.4,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 37,
@@ -180,33 +180,33 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 15 2026",
-    "asOf": "Dec 15 2026",
-    "top10Pct": 27.23,
+    "asOfDate": "Dec 16 2026",
+    "asOf": "Dec 16 2026",
+    "top10Pct": 26.98,
     "rows": [
       {
         "name": "Cloudflare Inc",
-        "weight": 3.96
+        "weight": 3.95
       },
       {
         "name": "Motorola Solutions Inc",
-        "weight": 2.97
+        "weight": 2.92
       },
       {
         "name": "Eternal Ltd",
-        "weight": 2.81
-      },
-      {
-        "name": "Snowflake Inc",
-        "weight": 2.73
+        "weight": 2.75
       },
       {
         "name": "Amphenol Corp",
+        "weight": 2.74
+      },
+      {
+        "name": "Snowflake Inc",
         "weight": 2.67
       },
       {
         "name": "Spotify Technology SA",
-        "weight": 2.58
+        "weight": 2.54
       },
       {
         "name": "Cadence Design Systems Inc",
@@ -214,14 +214,14 @@
       },
       {
         "name": "Persistent Systems Ltd",
-        "weight": 2.4
-      },
-      {
-        "name": "eBay Inc",
-        "weight": 2.32
+        "weight": 2.31
       },
       {
         "name": "ASE Technology Holding Co Ltd",
+        "weight": 2.31
+      },
+      {
+        "name": "eBay Inc",
         "weight": 2.3
       }
     ]
@@ -231,10 +231,10 @@
       "holdings/001.json"
     ],
     "pageSize": 250,
-    "totalRows": 65,
-    "asOfDate": "2026-12-15",
-    "asOf": "Dec 15 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-15)",
+    "totalRows": 64,
+    "asOfDate": "2026-12-16",
+    "asOf": "Dec 16 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-16)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
     "publishedTotalHoldings": 60
   },
