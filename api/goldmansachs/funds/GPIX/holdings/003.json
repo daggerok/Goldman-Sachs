@@ -2,7 +2,7 @@
   "ticker": "GPIX",
   "page": 3,
   "pageSize": 250,
-  "totalRows": 501,
+  "totalRows": 505,
   "headers": [
     "Name",
     "Ticker",
@@ -16,11 +16,55 @@
   ],
   "rows": [
     {
+      "Name": "YUM BRANDS, INC.",
+      "Ticker": "YUM",
+      "Identifier": "US9884981013",
+      "Weight": "0.08",
+      "Market Value": "5018500.83",
+      "Shares Held": "30417",
+      "Asset Category": "",
+      "ISIN": "US9884981013",
+      "SEDOL": "2098876"
+    },
+    {
+      "Name": "ZEBRA TECHNOLOGIES INC",
+      "Ticker": "ZBRA",
+      "Identifier": "US9892071054",
+      "Weight": "0.03",
+      "Market Value": "2083218.9",
+      "Shares Held": "6706",
+      "Asset Category": "",
+      "ISIN": "US9892071054",
+      "SEDOL": "2989356"
+    },
+    {
+      "Name": "ZIMMER BIOMET",
+      "Ticker": "ZBH",
+      "Identifier": "US98956P1021",
+      "Weight": "0.03",
+      "Market Value": "2218811.6",
+      "Shares Held": "21304",
+      "Asset Category": "",
+      "ISIN": "US98956P1021",
+      "SEDOL": "2783815"
+    },
+    {
+      "Name": "ZOETIS INC.",
+      "Ticker": "ZTS",
+      "Identifier": "US98978V1035",
+      "Weight": "0.06",
+      "Market Value": "4102367.29",
+      "Shares Held": "53717",
+      "Asset Category": "",
+      "ISIN": "US98978V1035",
+      "SEDOL": "B95WG16"
+    },
+    {
       "Name": "US DOLLAR",
       "Ticker": "-",
       "Identifier": "CSH_USD",
       "Weight": "0.15",
-      "Market Value": "9587122.01",
+      "Market Value": "10180671.08",
       "Shares Held": "0",
       "Asset Category": "",
       "ISIN": "CSH_USD",

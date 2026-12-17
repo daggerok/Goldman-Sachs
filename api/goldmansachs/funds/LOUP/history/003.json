@@ -2,7 +2,7 @@
   "ticker": "LOUP",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2105,
+  "totalRows": 2106,
   "headers": [
     "Date",
     "Close",
@@ -639,6 +639,12 @@
       "Close": "66.80899810791016",
       "Adj Close": "66.81",
       "Volume": "15300"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "69.96240234375",
+      "Adj Close": "69.96",
+      "Volume": "6455"
     }
   ]
 }

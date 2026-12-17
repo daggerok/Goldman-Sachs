@@ -2,7 +2,7 @@
   "ticker": "ZJUL",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 619,
+  "totalRows": 620,
   "headers": [
     "Date",
     "Close",
@@ -3723,6 +3723,12 @@
       "Close": "29.701000213623047",
       "Adj Close": "29.7",
       "Volume": "5700"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "29.92009925842285",
+      "Adj Close": "29.92",
+      "Volume": "7171"
     }
   ]
 }

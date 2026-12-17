@@ -2,7 +2,7 @@
   "ticker": "POCT",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2064,
+  "totalRows": 2065,
   "headers": [
     "Date",
     "Close",
@@ -393,6 +393,12 @@
       "Close": "45.68000030517578",
       "Adj Close": "45.68",
       "Volume": "56800"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "46.43629837036133",
+      "Adj Close": "46.44",
+      "Volume": "28817"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "ZMAR",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 452,
+  "totalRows": 453,
   "headers": [
     "Date",
     "Close",
@@ -2721,6 +2721,12 @@
       "Close": "28.322999954223633",
       "Adj Close": "28.32",
       "Volume": "2300"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "28.54010009765625",
+      "Adj Close": "28.54",
+      "Volume": "2956"
     }
   ]
 }

@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV102746/381430453/goldman-sachs-access-high-yield-corporate-bond-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV102746/381430453/goldman-sachs-access-high-yield-corporate-bond-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 15 2026",
+    "productPageAsOf": "Dec 16 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV102746/381430453/goldman-sachs-access-high-yield-corporate-bond-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GHYB",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-15)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-16)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,32 +35,32 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$42.58",
-    "value": 42.58,
-    "asOfDate": "Dec 15 2026"
+    "display": "$42.52",
+    "value": 42.52,
+    "asOfDate": "Dec 16 2026"
   },
   "marketPrice": {
-    "display": "$42.54",
-    "value": 42.54,
-    "asOfDate": "Dec 15 2026",
+    "display": "$42.55",
+    "value": 42.55,
+    "asOfDate": "Dec 16 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "-0.09%",
-    "value": -0.09,
-    "asOfDate": "Dec 15 2026",
+    "display": "0.07%",
+    "value": 0.07,
+    "asOfDate": "Dec 16 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$123.48 M",
-    "value": 123480000,
-    "asOfDate": "Dec 15 2026",
+    "display": "$123.31 M",
+    "value": 123310000,
+    "asOfDate": "Dec 16 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
-    "publishedTotalHoldings": 840,
+    "publishedTotalHoldings": 880,
     "bidAskMidpoint": 42.56,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
@@ -86,8 +86,8 @@
       "mo1Text": "-0.29%",
       "mo3": -2.35,
       "mo3Text": "-2.35%",
-      "qtd": -0.14,
-      "qtdText": "-0.14%",
+      "qtd": 0,
+      "qtdText": "0.00%",
       "ytd": 0.01,
       "ytdText": "0.01%",
       "yr1": 0.57,
@@ -600,41 +600,41 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 15 2026",
-    "asOf": "Dec 15 2026",
-    "top10Pct": 5.07,
+    "asOfDate": "Dec 16 2026",
+    "asOf": "Dec 16 2026",
+    "top10Pct": 4.98,
     "rows": [
       {
         "name": "ECHOSTAR CORPORATION 10.75% 30 NOV 2029-26",
-        "weight": 0.98
+        "weight": 0.96
       },
       {
         "name": "SOFTBANK GROUP CORP. 9.25% 01 APR 2032-32 144A",
-        "weight": 0.57
+        "weight": 0.56
       },
       {
         "name": "SKYDANCE CORPORATION 4.875% 15 MAY 2030-30 144A",
-        "weight": 0.49
+        "weight": 0.48
       },
       {
         "name": "CLOUD SOFTWARE GROUP, LLC 6.5% 31 MAR 2029-27 144A",
-        "weight": 0.46
-      },
-      {
-        "name": "CENTENE CORPORATION 2.625% 01 AUG 2031-31",
-        "weight": 0.46
-      },
-      {
-        "name": "SKYDANCE CORPORATION 4.904% 15 MAR 2032-31 144A",
         "weight": 0.45
       },
       {
+        "name": "CENTENE CORPORATION 2.625% 01 AUG 2031-31",
+        "weight": 0.45
+      },
+      {
+        "name": "SKYDANCE CORPORATION 4.904% 15 MAR 2032-31 144A",
+        "weight": 0.44
+      },
+      {
         "name": "DAVITA INC. 4.625% 01 JUN 2030-27 144A",
-        "weight": 0.43
+        "weight": 0.42
       },
       {
         "name": "1261229 B.C. LTD. 10% 15 APR 2032-28 144A",
-        "weight": 0.43
+        "weight": 0.42
       },
       {
         "name": "IQVIA INC. 6.5% 15 MAY 2030-27 144A",
@@ -654,12 +654,12 @@
       "holdings/004.json"
     ],
     "pageSize": 250,
-    "totalRows": 842,
-    "asOfDate": "2026-12-15",
-    "asOf": "Dec 15 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-15)",
+    "totalRows": 882,
+    "asOfDate": "2026-12-16",
+    "asOf": "Dec 16 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-16)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
-    "publishedTotalHoldings": 840
+    "publishedTotalHoldings": 880
   },
   "history": {
     "pages": [
@@ -668,8 +668,8 @@
       "history/003.json"
     ],
     "pageSize": 1000,
-    "totalRows": 2320,
-    "asOf": "Dec 16 2026",
+    "totalRows": 2321,
+    "asOf": "Dec 17 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

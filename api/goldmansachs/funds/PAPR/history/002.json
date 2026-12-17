@@ -2,7 +2,7 @@
   "ticker": "PAPR",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1940,
+  "totalRows": 1941,
   "headers": [
     "Date",
     "Close",
@@ -5649,6 +5649,12 @@
       "Close": "42.119998931884766",
       "Adj Close": "42.12",
       "Volume": "25300"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "42.79999923706055",
+      "Adj Close": "42.8",
+      "Volume": "15456"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "BUFF",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2552,
+  "totalRows": 2553,
   "headers": [
     "Date",
     "Close",
@@ -3321,6 +3321,12 @@
       "Close": "51.349998474121094",
       "Adj Close": "51.35",
       "Volume": "210700"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "52.380001068115234",
+      "Adj Close": "52.38",
+      "Volume": "51243"
     }
   ]
 }

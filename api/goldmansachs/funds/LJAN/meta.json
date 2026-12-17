@@ -41,7 +41,7 @@
   },
   "marketPrice": {
     "display": "$24.70",
-    "value": 24.7,
+    "value": 24.7002,
     "asOfDate": "Dec 16 2026",
     "source": "Yahoo Finance last regular-session price"
   },
@@ -320,8 +320,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 743,
-    "asOf": "Dec 16 2026",
+    "totalRows": 744,
+    "asOf": "Dec 17 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

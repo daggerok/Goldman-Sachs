@@ -2,7 +2,7 @@
   "ticker": "GMNY",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 567,
+  "totalRows": 568,
   "headers": [
     "Date",
     "Close",
@@ -3411,6 +3411,12 @@
       "Close": "48.54899978637695",
       "Adj Close": "48.55",
       "Volume": "7000"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "48.5",
+      "Adj Close": "48.5",
+      "Volume": "9043"
     }
   ]
 }

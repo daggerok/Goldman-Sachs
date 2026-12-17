@@ -2,7 +2,7 @@
   "ticker": "BAPR",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1940,
+  "totalRows": 1941,
   "headers": [
     "Date",
     "Close",
@@ -5649,6 +5649,12 @@
       "Close": "52.30799865722656",
       "Adj Close": "52.31",
       "Volume": "5200"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "53.42879867553711",
+      "Adj Close": "53.43",
+      "Volume": "850"
     }
   ]
 }
