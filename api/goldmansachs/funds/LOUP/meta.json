@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV110151/45782C862/innovator-deepwater-frontier-tech-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV110151/45782C862/innovator-deepwater-frontier-tech-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 16 2026",
+    "productPageAsOf": "Dec 17 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV110151/45782C862/innovator-deepwater-frontier-tech-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/LOUP",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-17)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-18)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "not available",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,26 +35,26 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$66.76",
-    "value": 66.76,
-    "asOfDate": "Dec 16 2026"
+    "display": "$70.67",
+    "value": 70.67,
+    "asOfDate": "Dec 17 2026"
   },
   "marketPrice": {
     "display": "$70.49",
     "value": 70.49,
-    "asOfDate": "Dec 16 2026",
+    "asOfDate": "Dec 17 2026",
     "source": "Yahoo Finance last regular-session price"
   },
   "premiumDiscount": {
-    "display": "0.07%",
-    "value": 0.07,
-    "asOfDate": "Dec 16 2026",
+    "display": "-0.26%",
+    "value": -0.26,
+    "asOfDate": "Dec 17 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$156.89 M",
-    "value": 156890000,
-    "asOfDate": "Dec 16 2026",
+    "display": "$166.08 M",
+    "value": 166080000,
+    "asOfDate": "Dec 17 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
@@ -163,49 +163,49 @@
     "rows": []
   },
   "topHoldings": {
-    "asOfDate": "Dec 17 2026",
-    "asOf": "Dec 17 2026",
-    "top10Pct": 40.34,
+    "asOfDate": "Dec 18 2026",
+    "asOf": "Dec 18 2026",
+    "top10Pct": 42.37,
     "rows": [
       {
         "name": "Cerebras Systems Inc",
-        "weight": 5.85
+        "weight": 6.2
       },
       {
         "name": "Aerovironment Inc",
-        "weight": 5.2
+        "weight": 5.39
       },
       {
         "name": "Credo Technology Group Holding Ltd",
-        "weight": 4.49
-      },
-      {
-        "name": "Lam Research Corp",
-        "weight": 4.31
+        "weight": 4.97
       },
       {
         "name": "Galaxy Digital Inc",
-        "weight": 4.02
+        "weight": 4.46
       },
       {
-        "name": "Shopify, Inc",
-        "weight": 3.39
+        "name": "Lam Research Corp",
+        "weight": 4.45
       },
       {
         "name": "TTM Technologies Inc",
-        "weight": 3.3
+        "weight": 3.54
       },
       {
         "name": "Marvell Technology Group Ltd",
-        "weight": 3.29
+        "weight": 3.49
       },
       {
         "name": "Raspberry PI Holdings PLC",
-        "weight": 3.27
+        "weight": 3.38
       },
       {
         "name": "Sterling Construction Co Inc",
-        "weight": 3.22
+        "weight": 3.28
+      },
+      {
+        "name": "Shopify, Inc",
+        "weight": 3.21
       }
     ]
   },
@@ -215,9 +215,9 @@
     ],
     "pageSize": 250,
     "totalRows": 32,
-    "asOfDate": "2026-12-17",
-    "asOf": "Dec 17 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-17)",
+    "asOfDate": "2026-12-18",
+    "asOf": "Dec 18 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-18)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
     "publishedTotalHoldings": 31
   },
