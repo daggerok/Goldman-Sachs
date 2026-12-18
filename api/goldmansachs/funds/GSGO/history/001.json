@@ -2,7 +2,7 @@
   "ticker": "GSGO",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 273,
+  "totalRows": 274,
   "headers": [
     "Date",
     "Close",
@@ -1647,6 +1647,12 @@
       "Close": "38.61800003051758",
       "Adj Close": "38.62",
       "Volume": "10000"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "39.02000045776367",
+      "Adj Close": "39.02",
+      "Volume": "10912"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "GCAL",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 599,
+  "totalRows": 600,
   "headers": [
     "Date",
     "Close",
@@ -3603,6 +3603,12 @@
       "Close": "49.04999923706055",
       "Adj Close": "49.05",
       "Volume": "61400"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "49.060001373291016",
+      "Adj Close": "49.06",
+      "Volume": "15505"
     }
   ]
 }

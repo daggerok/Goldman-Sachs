@@ -2,7 +2,7 @@
   "ticker": "TOCT",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 306,
+  "totalRows": 307,
   "headers": [
     "Date",
     "Close",
@@ -1845,6 +1845,12 @@
       "Close": "27.19499969482422",
       "Adj Close": "27.19",
       "Volume": "100"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "27.290000915527344",
+      "Adj Close": "27.29",
+      "Volume": "109"
     }
   ]
 }

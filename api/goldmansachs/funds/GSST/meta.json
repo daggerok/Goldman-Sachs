@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV103157/381430230/goldman-sachs-ultra-short-bond-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV103157/381430230/goldman-sachs-ultra-short-bond-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 16 2026",
+    "productPageAsOf": "Dec 17 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV103157/381430230/goldman-sachs-ultra-short-bond-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GSST",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-16)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-17)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -37,30 +37,30 @@
   "nav": {
     "display": "$50.34",
     "value": 50.34,
-    "asOfDate": "Dec 16 2026"
+    "asOfDate": "Dec 17 2026"
   },
   "marketPrice": {
     "display": "$50.37",
     "value": 50.37,
-    "asOfDate": "Dec 16 2026",
+    "asOfDate": "Dec 17 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
     "display": "0.06%",
     "value": 0.06,
-    "asOfDate": "Dec 16 2026",
+    "asOfDate": "Dec 17 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
     "display": "$1.81 B",
-    "value": 1807110000,
-    "asOfDate": "Dec 16 2026",
+    "value": 1812160000,
+    "asOfDate": "Dec 17 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
-    "publishedTotalHoldings": 370,
+    "publishedTotalHoldings": 372,
     "bidAskMidpoint": 50.37,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
@@ -520,9 +520,9 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 16 2026",
-    "asOf": "Dec 16 2026",
-    "top10Pct": 10.13,
+    "asOfDate": "Dec 17 2026",
+    "asOf": "Dec 17 2026",
+    "top10Pct": 10.11,
     "rows": [
       {
         "name": "US GOVT T-BILL 02 MAR 2027",
@@ -530,7 +530,7 @@
       },
       {
         "name": "HUNTINGTON NATIONAL BANK (TH 4.871% 12 APR 2028-27",
-        "weight": 1.04
+        "weight": 1.03
       },
       {
         "name": "WELLS FARGO & COMPANY FRN 22 APR 2028-27",
@@ -538,7 +538,7 @@
       },
       {
         "name": "US GOVT 4.125% 31 AUG 2028",
-        "weight": 0.91
+        "weight": 0.9
       },
       {
         "name": "DAIMLER TRUCK FINANCE NORTH A FRN 25 SEP 2027 144A",
@@ -572,12 +572,12 @@
       "holdings/002.json"
     ],
     "pageSize": 250,
-    "totalRows": 443,
-    "asOfDate": "2026-12-16",
-    "asOf": "Dec 16 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-16)",
+    "totalRows": 444,
+    "asOfDate": "2026-12-17",
+    "asOf": "Dec 17 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-17)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
-    "publishedTotalHoldings": 370
+    "publishedTotalHoldings": 372
   },
   "history": {
     "pages": [
@@ -585,8 +585,8 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1929,
-    "asOf": "Dec 17 2026",
+    "totalRows": 1930,
+    "asOf": "Dec 18 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

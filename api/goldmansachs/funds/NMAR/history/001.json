@@ -2,7 +2,7 @@
   "ticker": "NMAR",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 453,
+  "totalRows": 454,
   "headers": [
     "Date",
     "Close",
@@ -2727,6 +2727,12 @@
       "Close": "32.433998107910156",
       "Adj Close": "32.43",
       "Volume": "1000"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "32.709999084472656",
+      "Adj Close": "32.71",
+      "Volume": "1761"
     }
   ]
 }

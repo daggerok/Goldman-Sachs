@@ -2,7 +2,7 @@
   "ticker": "DDTF",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 222,
+  "totalRows": 223,
   "headers": [
     "Date",
     "Close",
@@ -1341,6 +1341,12 @@
       "Close": "20.079999923706055",
       "Adj Close": "20.08",
       "Volume": "100"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "20.08139991760254",
+      "Adj Close": "20.08",
+      "Volume": "10"
     }
   ]
 }

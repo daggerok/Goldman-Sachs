@@ -2,7 +2,7 @@
   "ticker": "GSEE",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1655,
+  "totalRows": 1656,
   "headers": [
     "Date",
     "Close",
@@ -3939,6 +3939,12 @@
       "Close": "60.12699890136719",
       "Adj Close": "60.13",
       "Volume": "3600"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "59.900001525878906",
+      "Adj Close": "59.9",
+      "Volume": "2828"
     }
   ]
 }

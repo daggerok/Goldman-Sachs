@@ -2,7 +2,7 @@
   "ticker": "DDTL",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 370,
+  "totalRows": 371,
   "headers": [
     "Date",
     "Close",
@@ -2229,6 +2229,12 @@
       "Close": "21.76300048828125",
       "Adj Close": "21.76",
       "Volume": "2800"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "21.985000610351562",
+      "Adj Close": "21.99",
+      "Volume": "12037"
     }
   ]
 }

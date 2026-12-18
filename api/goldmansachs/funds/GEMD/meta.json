@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV102979/381430388/goldman-sachs-access-emerging-markets-usd-bond-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV102979/381430388/goldman-sachs-access-emerging-markets-usd-bond-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 16 2026",
+    "productPageAsOf": "Dec 17 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV102979/381430388/goldman-sachs-access-emerging-markets-usd-bond-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GEMD",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-16)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-17)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$39.59",
-    "value": 39.59,
-    "asOfDate": "Dec 16 2026"
+    "display": "$39.53",
+    "value": 39.53,
+    "asOfDate": "Dec 17 2026"
   },
   "marketPrice": {
-    "display": "$39.55",
-    "value": 39.55,
-    "asOfDate": "Dec 16 2026",
+    "display": "$39.35",
+    "value": 39.35,
+    "asOfDate": "Dec 17 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "-0.10%",
-    "value": -0.1,
-    "asOfDate": "Dec 16 2026",
+    "display": "-0.46%",
+    "value": -0.46,
+    "asOfDate": "Dec 17 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$33.65 M",
-    "value": 33650000,
-    "asOfDate": "Dec 16 2026",
+    "display": "$31.62 M",
+    "value": 31620000,
+    "asOfDate": "Dec 17 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
-    "publishedTotalHoldings": 202,
-    "bidAskMidpoint": 39.56,
+    "publishedTotalHoldings": 197,
+    "bidAskMidpoint": 39.38,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 1,
@@ -86,8 +86,8 @@
       "mo1Text": "-0.76%",
       "mo3": -2.83,
       "mo3Text": "-2.83%",
-      "qtd": 0.69,
-      "qtdText": "0.69%",
+      "qtd": 0.84,
+      "qtdText": "0.84%",
       "ytd": -1.59,
       "ytdText": "-1.59%",
       "yr1": -1.23,
@@ -392,13 +392,13 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 16 2026",
-    "asOf": "Dec 16 2026",
-    "top10Pct": 11.53,
+    "asOfDate": "Dec 17 2026",
+    "asOf": "Dec 17 2026",
+    "top10Pct": 11.57,
     "rows": [
       {
         "name": "ARGENTINIAN GOVT 4.125% 09 JUL 2035",
-        "weight": 1.57
+        "weight": 1.61
       },
       {
         "name": "BRAZILIAN GOVT 4.625% 13 JAN 2028",
@@ -406,19 +406,19 @@
       },
       {
         "name": "KUWAITI GOVT 4.136% 09 OCT 2030 REGS",
-        "weight": 1.22
-      },
-      {
-        "name": "INDONESIAN GOVT 4.65% 20 SEP 2032",
         "weight": 1.21
       },
       {
+        "name": "INDONESIAN GOVT 4.65% 20 SEP 2032",
+        "weight": 1.2
+      },
+      {
         "name": "ARGENTINIAN GOVT 5% 09 JAN 2038",
-        "weight": 1.13
+        "weight": 1.16
       },
       {
         "name": "CHINESE GOVT 4.25% 20 NOV 2029 REGS",
-        "weight": 1.12
+        "weight": 1.11
       },
       {
         "name": "PERUVIAN GOVT 8.75% 21 NOV 2033",
@@ -443,12 +443,12 @@
       "holdings/001.json"
     ],
     "pageSize": 250,
-    "totalRows": 205,
-    "asOfDate": "2026-12-16",
-    "asOf": "Dec 16 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-16)",
+    "totalRows": 200,
+    "asOfDate": "2026-12-17",
+    "asOf": "Dec 17 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-17)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
-    "publishedTotalHoldings": 202
+    "publishedTotalHoldings": 197
   },
   "history": {
     "pages": [
@@ -456,8 +456,8 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1212,
-    "asOf": "Dec 17 2026",
+    "totalRows": 1213,
+    "asOf": "Dec 18 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }
