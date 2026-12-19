@@ -2,7 +2,7 @@
   "ticker": "TFJL",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1580,
+  "totalRows": 1584,
   "headers": [
     "Date",
     "Close",
@@ -3489,6 +3489,30 @@
       "Close": "19.54400062561035",
       "Adj Close": "19.54",
       "Volume": "1300"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "19.531999588012695",
+      "Adj Close": "19.53",
+      "Volume": "400"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "19.343000411987305",
+      "Adj Close": "19.34",
+      "Volume": "400"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "19.107999801635742",
+      "Adj Close": "19.11",
+      "Volume": "500"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "19.1299991607666",
+      "Adj Close": "19.13",
+      "Volume": "1400"
     }
   ]
 }

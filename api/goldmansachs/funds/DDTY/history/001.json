@@ -2,7 +2,7 @@
   "ticker": "DDTY",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 157,
+  "totalRows": 161,
   "headers": [
     "Date",
     "Close",
@@ -951,6 +951,30 @@
       "Close": "19.719999313354492",
       "Adj Close": "19.72",
       "Volume": "4200"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "19.639999389648438",
+      "Adj Close": "19.64",
+      "Volume": "5100"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "19.790000915527344",
+      "Adj Close": "19.79",
+      "Volume": "11300"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "20.110000610351562",
+      "Adj Close": "20.11",
+      "Volume": "400"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "20.280000686645508",
+      "Adj Close": "20.28",
+      "Volume": "2800"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "EAPR",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1433,
+  "totalRows": 1437,
   "headers": [
     "Date",
     "Close",
@@ -2607,6 +2607,30 @@
       "Close": "30.735000610351562",
       "Adj Close": "30.74",
       "Volume": "2100"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "30.408000946044922",
+      "Adj Close": "30.41",
+      "Volume": "4700"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "30.709999084472656",
+      "Adj Close": "30.71",
+      "Volume": "10000"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "31.292999267578125",
+      "Adj Close": "31.29",
+      "Volume": "14100"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "31.121999740600586",
+      "Adj Close": "31.12",
+      "Volume": "4300"
     }
   ]
 }

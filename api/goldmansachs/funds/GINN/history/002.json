@@ -2,7 +2,7 @@
   "ticker": "GINN",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1531,
+  "totalRows": 1535,
   "headers": [
     "Date",
     "Close",
@@ -3195,6 +3195,30 @@
       "Close": "75.14800262451172",
       "Adj Close": "75.15",
       "Volume": "600"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "74.50900268554688",
+      "Adj Close": "74.51",
+      "Volume": "1500"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "75.0530014038086",
+      "Adj Close": "75.05",
+      "Volume": "3400"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "76.88200378417969",
+      "Adj Close": "76.88",
+      "Volume": "2500"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "77.93000030517578",
+      "Adj Close": "77.93",
+      "Volume": "400"
     }
   ]
 }

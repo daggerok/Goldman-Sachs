@@ -2,7 +2,7 @@
   "ticker": "GPIX",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 785,
+  "totalRows": 789,
   "headers": [
     "Date",
     "Close",
@@ -4719,6 +4719,30 @@
       "Close": "50.619998931884766",
       "Adj Close": "50.62",
       "Volume": "2125000"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "50",
+      "Adj Close": "50",
+      "Volume": "2035300"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "50.529998779296875",
+      "Adj Close": "50.53",
+      "Volume": "2221700"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "52.11000061035156",
+      "Adj Close": "52.11",
+      "Volume": "2834800"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "52.77000045776367",
+      "Adj Close": "52.77",
+      "Volume": "3138800"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "PAUG",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1850,
+  "totalRows": 1854,
   "headers": [
     "Date",
     "Close",
@@ -5109,6 +5109,30 @@
       "Close": "44.68199920654297",
       "Adj Close": "44.68",
       "Volume": "8200"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "44.310001373291016",
+      "Adj Close": "44.31",
+      "Volume": "57600"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "44.59000015258789",
+      "Adj Close": "44.59",
+      "Volume": "89300"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "45.369998931884766",
+      "Adj Close": "45.37",
+      "Volume": "27400"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "45.86000061035156",
+      "Adj Close": "45.86",
+      "Volume": "15400"
     }
   ]
 }

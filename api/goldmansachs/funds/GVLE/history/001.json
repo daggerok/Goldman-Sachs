@@ -2,7 +2,7 @@
   "ticker": "GVLE",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 270,
+  "totalRows": 274,
   "headers": [
     "Date",
     "Close",
@@ -1629,6 +1629,30 @@
       "Close": "46.49300003051758",
       "Adj Close": "46.49",
       "Volume": "500"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "45.900001525878906",
+      "Adj Close": "45.9",
+      "Volume": "2700"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "46.3380012512207",
+      "Adj Close": "46.34",
+      "Volume": "900"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "47.4379997253418",
+      "Adj Close": "47.44",
+      "Volume": "200"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "48.069000244140625",
+      "Adj Close": "48.07",
+      "Volume": "200"
     }
   ]
 }

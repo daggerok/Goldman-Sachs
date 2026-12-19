@@ -2,7 +2,7 @@
   "ticker": "SFLR",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1027,
+  "totalRows": 1031,
   "headers": [
     "Date",
     "Close",
@@ -171,6 +171,30 @@
       "Close": "36.70000076293945",
       "Adj Close": "36.7",
       "Volume": "119200"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "36.400001525878906",
+      "Adj Close": "36.4",
+      "Volume": "295600"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "36.65999984741211",
+      "Adj Close": "36.66",
+      "Volume": "223900"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "37.38999938964844",
+      "Adj Close": "37.39",
+      "Volume": "487000"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "37.59000015258789",
+      "Adj Close": "37.59",
+      "Volume": "175800"
     }
   ]
 }

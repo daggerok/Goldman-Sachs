@@ -2,7 +2,7 @@
   "ticker": "XBOC",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1306,
+  "totalRows": 1310,
   "headers": [
     "Date",
     "Close",
@@ -1845,6 +1845,30 @@
       "Close": "34.617000579833984",
       "Adj Close": "34.62",
       "Volume": "100"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "34.27199935913086",
+      "Adj Close": "34.27",
+      "Volume": "400"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "34.56999969482422",
+      "Adj Close": "34.57",
+      "Volume": "900"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "35.33599853515625",
+      "Adj Close": "35.34",
+      "Volume": "2100"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "35.755001068115234",
+      "Adj Close": "35.76",
+      "Volume": "2900"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "TAPR",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 429,
+  "totalRows": 433,
   "headers": [
     "Date",
     "Close",
@@ -2582,6 +2582,30 @@
       "Date": "Dec 14 2026",
       "Close": "26.8700008392334",
       "Adj Close": "26.87",
+      "Volume": "100"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "26.79199981689453",
+      "Adj Close": "26.79",
+      "Volume": "100"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "26.868999481201172",
+      "Adj Close": "26.87",
+      "Volume": "100"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "27.014999389648438",
+      "Adj Close": "27.02",
+      "Volume": "1100"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "27.086999893188477",
+      "Adj Close": "27.09",
       "Volume": "100"
     }
   ]

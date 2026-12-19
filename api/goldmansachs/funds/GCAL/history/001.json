@@ -2,7 +2,7 @@
   "ticker": "GCAL",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 596,
+  "totalRows": 600,
   "headers": [
     "Date",
     "Close",
@@ -3585,6 +3585,30 @@
       "Close": "49.06999969482422",
       "Adj Close": "49.07",
       "Volume": "190400"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "49.060001373291016",
+      "Adj Close": "49.06",
+      "Volume": "178900"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "49.15599822998047",
+      "Adj Close": "49.16",
+      "Volume": "28100"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "49.04999923706055",
+      "Adj Close": "49.05",
+      "Volume": "61400"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "49.05500030517578",
+      "Adj Close": "49.06",
+      "Volume": "50500"
     }
   ]
 }

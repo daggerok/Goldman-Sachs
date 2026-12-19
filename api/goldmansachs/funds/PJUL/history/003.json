@@ -2,7 +2,7 @@
   "ticker": "PJUL",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2098,
+  "totalRows": 2102,
   "headers": [
     "Date",
     "Close",
@@ -597,6 +597,30 @@
       "Close": "47.369998931884766",
       "Adj Close": "47.37",
       "Volume": "33000"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "47.06999969482422",
+      "Adj Close": "47.07",
+      "Volume": "88700"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "47.349998474121094",
+      "Adj Close": "47.35",
+      "Volume": "91400"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "48.209999084472656",
+      "Adj Close": "48.21",
+      "Volume": "178000"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "48.58000183105469",
+      "Adj Close": "48.58",
+      "Volume": "28800"
     }
   ]
 }

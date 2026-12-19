@@ -2,7 +2,7 @@
   "ticker": "XBFR",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 204,
+  "totalRows": 208,
   "headers": [
     "Date",
     "Close",
@@ -1233,6 +1233,30 @@
       "Close": "25.280000686645508",
       "Adj Close": "25.28",
       "Volume": "12700"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "25.059999465942383",
+      "Adj Close": "25.06",
+      "Volume": "500"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "25.190000534057617",
+      "Adj Close": "25.19",
+      "Volume": "17100"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "25.68000030517578",
+      "Adj Close": "25.68",
+      "Volume": "24800"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "25.899999618530273",
+      "Adj Close": "25.9",
+      "Volume": "6900"
     }
   ]
 }

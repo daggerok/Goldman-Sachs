@@ -2,7 +2,7 @@
   "ticker": "BSTP",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1197,
+  "totalRows": 1201,
   "headers": [
     "Date",
     "Close",
@@ -1191,6 +1191,30 @@
       "Close": "37.750999450683594",
       "Adj Close": "37.75",
       "Volume": "4700"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "37.39099884033203",
+      "Adj Close": "37.39",
+      "Volume": "1800"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "37.69599914550781",
+      "Adj Close": "37.7",
+      "Volume": "4600"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "38.51100158691406",
+      "Adj Close": "38.51",
+      "Volume": "3500"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "38.94499969482422",
+      "Adj Close": "38.94",
+      "Volume": "1400"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "DDNQ",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 239,
+  "totalRows": 243,
   "headers": [
     "Date",
     "Close",
@@ -1443,6 +1443,30 @@
       "Close": "18.783000946044922",
       "Adj Close": "18.78",
       "Volume": "1700"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "18.600000381469727",
+      "Adj Close": "18.6",
+      "Volume": "900"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "18.986000061035156",
+      "Adj Close": "18.99",
+      "Volume": "9100"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "19.767000198364258",
+      "Adj Close": "19.77",
+      "Volume": "2800"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "20.08300018310547",
+      "Adj Close": "20.08",
+      "Volume": "3100"
     }
   ]
 }

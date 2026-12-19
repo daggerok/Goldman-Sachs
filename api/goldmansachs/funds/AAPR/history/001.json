@@ -2,7 +2,7 @@
   "ticker": "AAPR",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 680,
+  "totalRows": 684,
   "headers": [
     "Date",
     "Close",
@@ -4089,6 +4089,30 @@
       "Close": "29.545000076293945",
       "Adj Close": "29.55",
       "Volume": "1200"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "29.44300079345703",
+      "Adj Close": "29.44",
+      "Volume": "12100"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "29.538999557495117",
+      "Adj Close": "29.54",
+      "Volume": "800"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "29.738000869750977",
+      "Adj Close": "29.74",
+      "Volume": "2800"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "29.860000610351562",
+      "Adj Close": "29.86",
+      "Volume": "3000"
     }
   ]
 }

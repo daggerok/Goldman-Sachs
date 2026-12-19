@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV103157/381430230/goldman-sachs-ultra-short-bond-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV103157/381430230/goldman-sachs-ultra-short-bond-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 14 2026",
+    "productPageAsOf": "Dec 17 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV103157/381430230/goldman-sachs-ultra-short-bond-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GSST",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-14)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-17)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$50.33",
-    "value": 50.33,
-    "asOfDate": "Dec 14 2026"
+    "display": "$50.34",
+    "value": 50.34,
+    "asOfDate": "Dec 17 2026"
   },
   "marketPrice": {
-    "display": "$50.35",
-    "value": 50.35,
-    "asOfDate": "Dec 14 2026",
+    "display": "$50.37",
+    "value": 50.37,
+    "asOfDate": "Dec 17 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "0.04%",
-    "value": 0.04,
-    "asOfDate": "Dec 14 2026",
+    "display": "0.06%",
+    "value": 0.06,
+    "asOfDate": "Dec 17 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
     "display": "$1.81 B",
-    "value": 1806840000,
-    "asOfDate": "Dec 14 2026",
+    "value": 1812160000,
+    "asOfDate": "Dec 17 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
-    "publishedTotalHoldings": 376,
-    "bidAskMidpoint": 50.35,
+    "publishedTotalHoldings": 372,
+    "bidAskMidpoint": 50.37,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 58,
@@ -86,8 +86,8 @@
       "mo1Text": "0.27%",
       "mo3": 0.87,
       "mo3Text": "0.87%",
-      "qtd": 0.82,
-      "qtdText": "0.82%",
+      "qtd": 0.88,
+      "qtdText": "0.88%",
       "ytd": 3.42,
       "ytdText": "3.42%",
       "yr1": 3.83,
@@ -520,29 +520,29 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 14 2026",
-    "asOf": "Dec 14 2026",
-    "top10Pct": 10.19,
+    "asOfDate": "Dec 17 2026",
+    "asOf": "Dec 17 2026",
+    "top10Pct": 10.11,
     "rows": [
       {
         "name": "US GOVT T-BILL 02 MAR 2027",
-        "weight": 2.29
+        "weight": 2.28
       },
       {
         "name": "HUNTINGTON NATIONAL BANK (TH 4.871% 12 APR 2028-27",
-        "weight": 1.04
+        "weight": 1.03
       },
       {
         "name": "WELLS FARGO & COMPANY FRN 22 APR 2028-27",
-        "weight": 0.96
+        "weight": 0.95
       },
       {
         "name": "US GOVT 4.125% 31 AUG 2028",
-        "weight": 0.91
+        "weight": 0.9
       },
       {
         "name": "DAIMLER TRUCK FINANCE NORTH A FRN 25 SEP 2027 144A",
-        "weight": 0.91
+        "weight": 0.9
       },
       {
         "name": "UBS AG - STAMFORD BRANCH FRN 05 MAY 2028-27",
@@ -550,11 +550,11 @@
       },
       {
         "name": "AERCAP IRELAND CAPITAL DESIGNATE 3% 29 OCT 2028-28",
-        "weight": 0.86
+        "weight": 0.85
       },
       {
         "name": "LOS ANGELES UNIFIED SCHOOL DISTR 4.45% 01 JAN 2027",
-        "weight": 0.8
+        "weight": 0.79
       },
       {
         "name": "US GOVT 4.375% 15 JUL 2027",
@@ -562,7 +562,7 @@
       },
       {
         "name": "VOLKSWAGEN GROUP OF AMERICA 5.1% 15 SEP 2028 144A",
-        "weight": 0.76
+        "weight": 0.75
       }
     ]
   },
@@ -572,12 +572,12 @@
       "holdings/002.json"
     ],
     "pageSize": 250,
-    "totalRows": 446,
-    "asOfDate": "2026-12-14",
-    "asOf": "Dec 14 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-14)",
+    "totalRows": 444,
+    "asOfDate": "2026-12-17",
+    "asOf": "Dec 17 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-17)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
-    "publishedTotalHoldings": 376
+    "publishedTotalHoldings": 372
   },
   "history": {
     "pages": [
@@ -585,8 +585,8 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1926,
-    "asOf": "Dec 14 2026",
+    "totalRows": 1930,
+    "asOf": "Dec 18 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

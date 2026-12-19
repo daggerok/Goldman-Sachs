@@ -2,7 +2,7 @@
   "ticker": "EBUF",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 617,
+  "totalRows": 621,
   "headers": [
     "Date",
     "Close",
@@ -3711,6 +3711,30 @@
       "Close": "29.475000381469727",
       "Adj Close": "29.48",
       "Volume": "10300"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "29.030000686645508",
+      "Adj Close": "29.03",
+      "Volume": "11400"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "29.582000732421875",
+      "Adj Close": "29.58",
+      "Volume": "1600"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "30.26099967956543",
+      "Adj Close": "30.26",
+      "Volume": "2800"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "30.124000549316406",
+      "Adj Close": "30.12",
+      "Volume": "5800"
     }
   ]
 }

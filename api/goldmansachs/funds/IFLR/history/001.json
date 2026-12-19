@@ -2,7 +2,7 @@
   "ticker": "IFLR",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 267,
+  "totalRows": 271,
   "headers": [
     "Date",
     "Close",
@@ -1611,6 +1611,30 @@
       "Close": "50.125",
       "Adj Close": "50.12",
       "Volume": "6000"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "49.84000015258789",
+      "Adj Close": "49.84",
+      "Volume": "3500"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "49.63199996948242",
+      "Adj Close": "49.63",
+      "Volume": "4100"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "50.321998596191406",
+      "Adj Close": "50.32",
+      "Volume": "4500"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "50.45399856567383",
+      "Adj Close": "50.45",
+      "Volume": "4400"
     }
   ]
 }

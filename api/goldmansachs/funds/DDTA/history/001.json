@@ -2,7 +2,7 @@
   "ticker": "DDTA",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 178,
+  "totalRows": 182,
   "headers": [
     "Date",
     "Close",
@@ -1077,6 +1077,30 @@
       "Close": "20.350000381469727",
       "Adj Close": "20.35",
       "Volume": "100"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "20.190000534057617",
+      "Adj Close": "20.19",
+      "Volume": "100"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "20.329999923706055",
+      "Adj Close": "20.33",
+      "Volume": "200"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "20.690000534057617",
+      "Adj Close": "20.69",
+      "Volume": "100"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "20.889999389648438",
+      "Adj Close": "20.89",
+      "Volume": "200"
     }
   ]
 }

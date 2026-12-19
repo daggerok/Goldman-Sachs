@@ -2,7 +2,7 @@
   "ticker": "GSEU",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2711,
+  "totalRows": 2715,
   "headers": [
     "Date",
     "Close",
@@ -4275,6 +4275,30 @@
       "Close": "45.8120002746582",
       "Adj Close": "45.81",
       "Volume": "16200"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "45.31999969482422",
+      "Adj Close": "45.32",
+      "Volume": "24200"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "45.02000045776367",
+      "Adj Close": "45.02",
+      "Volume": "47200"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "45.74300003051758",
+      "Adj Close": "45.74",
+      "Volume": "19200"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "45.72999954223633",
+      "Adj Close": "45.73",
+      "Volume": "24300"
     }
   ]
 }

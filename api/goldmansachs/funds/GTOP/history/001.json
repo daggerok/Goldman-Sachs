@@ -2,7 +2,7 @@
   "ticker": "GTOP",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 256,
+  "totalRows": 260,
   "headers": [
     "Date",
     "Close",
@@ -1545,6 +1545,30 @@
       "Close": "40.349998474121094",
       "Adj Close": "40.35",
       "Volume": "37400"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "40.27000045776367",
+      "Adj Close": "40.27",
+      "Volume": "200500"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "41.20000076293945",
+      "Adj Close": "41.2",
+      "Volume": "13800"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "43.202999114990234",
+      "Adj Close": "43.2",
+      "Volume": "17200"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "43.856998443603516",
+      "Adj Close": "43.86",
+      "Volume": "15100"
     }
   ]
 }

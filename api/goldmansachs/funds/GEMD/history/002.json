@@ -2,7 +2,7 @@
   "ticker": "GEMD",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1209,
+  "totalRows": 1213,
   "headers": [
     "Date",
     "Close",
@@ -1263,6 +1263,30 @@
       "Close": "39.39099884033203",
       "Adj Close": "39.39",
       "Volume": "14400"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "39.422000885009766",
+      "Adj Close": "39.42",
+      "Volume": "15900"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "39.54899978637695",
+      "Adj Close": "39.55",
+      "Volume": "23200"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "39.3489990234375",
+      "Adj Close": "39.35",
+      "Volume": "25000"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "39.459999084472656",
+      "Adj Close": "39.46",
+      "Volume": "28700"
     }
   ]
 }

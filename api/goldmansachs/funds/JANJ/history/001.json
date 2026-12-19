@@ -2,7 +2,7 @@
   "ticker": "JANJ",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 741,
+  "totalRows": 745,
   "headers": [
     "Date",
     "Close",
@@ -4455,6 +4455,30 @@
       "Close": "24.950000762939453",
       "Adj Close": "24.95",
       "Volume": "900"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "24.950000762939453",
+      "Adj Close": "24.95",
+      "Volume": "1100"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "24.959999084472656",
+      "Adj Close": "24.96",
+      "Volume": "200"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "24.969999313354492",
+      "Adj Close": "24.97",
+      "Volume": "1100"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "24.975000381469727",
+      "Adj Close": "24.98",
+      "Volume": "1600"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "GMNY",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 565,
+  "totalRows": 569,
   "headers": [
     "Date",
     "Close",
@@ -3399,6 +3399,30 @@
       "Close": "48.4900016784668",
       "Adj Close": "48.49",
       "Volume": "14200"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "48.4739990234375",
+      "Adj Close": "48.47",
+      "Volume": "6300"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "48.54899978637695",
+      "Adj Close": "48.55",
+      "Volume": "7000"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "48.45500183105469",
+      "Adj Close": "48.46",
+      "Volume": "16300"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "48.44499969482422",
+      "Adj Close": "48.45",
+      "Volume": "67000"
     }
   ]
 }

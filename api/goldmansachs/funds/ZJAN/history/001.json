@@ -2,7 +2,7 @@
   "ticker": "ZJAN",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 489,
+  "totalRows": 493,
   "headers": [
     "Date",
     "Close",
@@ -2943,6 +2943,30 @@
       "Close": "27.91900062561035",
       "Adj Close": "27.92",
       "Volume": "6600"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "27.69300079345703",
+      "Adj Close": "27.69",
+      "Volume": "9400"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "27.851999282836914",
+      "Adj Close": "27.85",
+      "Volume": "75700"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "28.350000381469727",
+      "Adj Close": "28.35",
+      "Volume": "30100"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "28.618999481201172",
+      "Adj Close": "28.62",
+      "Volume": "11900"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "DDFZ",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 137,
+  "totalRows": 141,
   "headers": [
     "Date",
     "Close",
@@ -831,6 +831,30 @@
       "Close": "19.280000686645508",
       "Adj Close": "19.28",
       "Volume": "61800"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "19.18000030517578",
+      "Adj Close": "19.18",
+      "Volume": "26100"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "19.299999237060547",
+      "Adj Close": "19.3",
+      "Volume": "9000"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "19.489999771118164",
+      "Adj Close": "19.49",
+      "Volume": "12900"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "19.549999237060547",
+      "Adj Close": "19.55",
+      "Volume": "6500"
     }
   ]
 }

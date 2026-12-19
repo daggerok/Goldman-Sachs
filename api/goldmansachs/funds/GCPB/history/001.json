@@ -2,7 +2,7 @@
   "ticker": "GCPB",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 89,
+  "totalRows": 93,
   "headers": [
     "Date",
     "Close",
@@ -543,6 +543,30 @@
       "Close": "49.20000076293945",
       "Adj Close": "49.2",
       "Volume": "2000"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "49.220001220703125",
+      "Adj Close": "49.22",
+      "Volume": "3300"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "49.13999938964844",
+      "Adj Close": "49.14",
+      "Volume": "7100"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "48.959999084472656",
+      "Adj Close": "48.96",
+      "Volume": "8900"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "48.939998626708984",
+      "Adj Close": "48.94",
+      "Volume": "4400"
     }
   ]
 }

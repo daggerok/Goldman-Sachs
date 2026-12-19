@@ -2,7 +2,7 @@
   "ticker": "GSWO",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1190,
+  "totalRows": 1194,
   "headers": [
     "Date",
     "Close",
@@ -1149,6 +1149,30 @@
       "Close": "59.220001220703125",
       "Adj Close": "59.22",
       "Volume": "69900"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "58.41999816894531",
+      "Adj Close": "58.42",
+      "Volume": "81700"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "58.83000183105469",
+      "Adj Close": "58.83",
+      "Volume": "55800"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "60.59000015258789",
+      "Adj Close": "60.59",
+      "Volume": "46200"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "61.25",
+      "Adj Close": "61.25",
+      "Volume": "49000"
     }
   ]
 }

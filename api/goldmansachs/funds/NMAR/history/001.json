@@ -2,7 +2,7 @@
   "ticker": "NMAR",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 450,
+  "totalRows": 454,
   "headers": [
     "Date",
     "Close",
@@ -2709,6 +2709,30 @@
       "Close": "31.50200080871582",
       "Adj Close": "31.5",
       "Volume": "500"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "31.341999053955078",
+      "Adj Close": "31.34",
+      "Volume": "3000"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "31.722999572753906",
+      "Adj Close": "31.72",
+      "Volume": "2400"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "32.433998107910156",
+      "Adj Close": "32.43",
+      "Volume": "1000"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "32.79100036621094",
+      "Adj Close": "32.79",
+      "Volume": "1800"
     }
   ]
 }

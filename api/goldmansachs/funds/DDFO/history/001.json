@@ -2,7 +2,7 @@
   "ticker": "DDFO",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 303,
+  "totalRows": 307,
   "headers": [
     "Date",
     "Close",
@@ -1827,6 +1827,30 @@
       "Close": "22.309999465942383",
       "Adj Close": "22.31",
       "Volume": "38700"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "22.27400016784668",
+      "Adj Close": "22.27",
+      "Volume": "10900"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "22.33799934387207",
+      "Adj Close": "22.34",
+      "Volume": "10900"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "22.68000030517578",
+      "Adj Close": "22.68",
+      "Volume": "14700"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "22.770999908447266",
+      "Adj Close": "22.77",
+      "Volume": "19800"
     }
   ]
 }

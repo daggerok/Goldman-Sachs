@@ -2,7 +2,7 @@
   "ticker": "GUSA",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1172,
+  "totalRows": 1176,
   "headers": [
     "Date",
     "Close",
@@ -1041,6 +1041,30 @@
       "Close": "60.529998779296875",
       "Adj Close": "60.53",
       "Volume": "700"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "59.755001068115234",
+      "Adj Close": "59.76",
+      "Volume": "100"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "60.38999938964844",
+      "Adj Close": "60.39",
+      "Volume": "4200"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "62.17300033569336",
+      "Adj Close": "62.17",
+      "Volume": "900"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "63.11800003051758",
+      "Adj Close": "63.12",
+      "Volume": "500"
     }
   ]
 }

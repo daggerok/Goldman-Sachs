@@ -2,7 +2,7 @@
   "ticker": "QBUF",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 617,
+  "totalRows": 621,
   "headers": [
     "Date",
     "Close",
@@ -3711,6 +3711,30 @@
       "Close": "29.226999282836914",
       "Adj Close": "29.23",
       "Volume": "22200"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "29.01799964904785",
+      "Adj Close": "29.02",
+      "Volume": "18300"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "29.469999313354492",
+      "Adj Close": "29.47",
+      "Volume": "21600"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "30.22599983215332",
+      "Adj Close": "30.23",
+      "Volume": "18900"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "30.5049991607666",
+      "Adj Close": "30.51",
+      "Volume": "7600"
     }
   ]
 }

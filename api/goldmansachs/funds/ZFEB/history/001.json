@@ -2,7 +2,7 @@
   "ticker": "ZFEB",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 469,
+  "totalRows": 473,
   "headers": [
     "Date",
     "Close",
@@ -2823,6 +2823,30 @@
       "Close": "25.920000076293945",
       "Adj Close": "25.92",
       "Volume": "7600"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "25.822999954223633",
+      "Adj Close": "25.82",
+      "Volume": "11200"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "25.889999389648438",
+      "Adj Close": "25.89",
+      "Volume": "22200"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "26.226999282836914",
+      "Adj Close": "26.23",
+      "Volume": "7000"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "26.41200065612793",
+      "Adj Close": "26.41",
+      "Volume": "5000"
     }
   ]
 }

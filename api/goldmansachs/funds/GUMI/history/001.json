@@ -2,7 +2,7 @@
   "ticker": "GUMI",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 600,
+  "totalRows": 604,
   "headers": [
     "Date",
     "Close",
@@ -3609,6 +3609,30 @@
       "Close": "50.349998474121094",
       "Adj Close": "50.35",
       "Volume": "29900"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "50.36000061035156",
+      "Adj Close": "50.36",
+      "Volume": "111600"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "50.38999938964844",
+      "Adj Close": "50.39",
+      "Volume": "62800"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "50.369998931884766",
+      "Adj Close": "50.37",
+      "Volume": "9300"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "50.35499954223633",
+      "Adj Close": "50.35",
+      "Volume": "29100"
     }
   ]
 }

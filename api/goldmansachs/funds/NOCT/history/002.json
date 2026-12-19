@@ -2,7 +2,7 @@
   "ticker": "NOCT",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1811,
+  "totalRows": 1815,
   "headers": [
     "Date",
     "Close",
@@ -4875,6 +4875,30 @@
       "Close": "59.310001373291016",
       "Adj Close": "59.31",
       "Volume": "15800"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "59",
+      "Adj Close": "59",
+      "Volume": "17400"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "59.689998626708984",
+      "Adj Close": "59.69",
+      "Volume": "9600"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "61.22999954223633",
+      "Adj Close": "61.23",
+      "Volume": "4800"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "61.869998931884766",
+      "Adj Close": "61.87",
+      "Volume": "46500"
     }
   ]
 }

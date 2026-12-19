@@ -2,7 +2,7 @@
   "ticker": "GSGO",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 270,
+  "totalRows": 274,
   "headers": [
     "Date",
     "Close",
@@ -1629,6 +1629,30 @@
       "Close": "36.38600158691406",
       "Adj Close": "36.39",
       "Volume": "54800"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "36.130001068115234",
+      "Adj Close": "36.13",
+      "Volume": "42900"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "36.959999084472656",
+      "Adj Close": "36.96",
+      "Volume": "34800"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "38.61800003051758",
+      "Adj Close": "38.62",
+      "Volume": "10000"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "39.125",
+      "Adj Close": "39.13",
+      "Volume": "12100"
     }
   ]
 }

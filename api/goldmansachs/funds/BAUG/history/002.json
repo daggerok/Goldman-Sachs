@@ -2,7 +2,7 @@
   "ticker": "BAUG",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1850,
+  "totalRows": 1854,
   "headers": [
     "Date",
     "Close",
@@ -5109,6 +5109,30 @@
       "Close": "52.013999938964844",
       "Adj Close": "52.01",
       "Volume": "7300"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "51.542999267578125",
+      "Adj Close": "51.54",
+      "Volume": "15100"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "52.005001068115234",
+      "Adj Close": "52.01",
+      "Volume": "33000"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "53.084999084472656",
+      "Adj Close": "53.08",
+      "Volume": "6900"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "53.66899871826172",
+      "Adj Close": "53.67",
+      "Volume": "6900"
     }
   ]
 }

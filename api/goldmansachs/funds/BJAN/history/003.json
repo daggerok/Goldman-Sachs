@@ -1,0 +1,26 @@
+{
+  "ticker": "BJAN",
+  "page": 3,
+  "pageSize": 1000,
+  "totalRows": 2002,
+  "headers": [
+    "Date",
+    "Close",
+    "Adj Close",
+    "Volume"
+  ],
+  "rows": [
+    {
+      "Date": "Dec 17 2026",
+      "Close": "57.45800018310547",
+      "Adj Close": "57.46",
+      "Volume": "10000"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "58.209999084472656",
+      "Adj Close": "58.21",
+      "Volume": "10700"
+    }
+  ]
+}

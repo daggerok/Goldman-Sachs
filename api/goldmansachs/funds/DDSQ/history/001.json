@@ -2,7 +2,7 @@
   "ticker": "DDSQ",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 239,
+  "totalRows": 243,
   "headers": [
     "Date",
     "Close",
@@ -1443,6 +1443,30 @@
       "Close": "20.790000915527344",
       "Adj Close": "20.79",
       "Volume": "10100"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "20.489999771118164",
+      "Adj Close": "20.49",
+      "Volume": "123400"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "20.739999771118164",
+      "Adj Close": "20.74",
+      "Volume": "18300"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "21.469999313354492",
+      "Adj Close": "21.47",
+      "Volume": "233900"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "21.780000686645508",
+      "Adj Close": "21.78",
+      "Volume": "62300"
     }
   ]
 }

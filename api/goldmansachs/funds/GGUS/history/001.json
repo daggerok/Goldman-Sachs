@@ -2,7 +2,7 @@
   "ticker": "GGUS",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 762,
+  "totalRows": 766,
   "headers": [
     "Date",
     "Close",
@@ -4581,6 +4581,30 @@
       "Close": "58.02000045776367",
       "Adj Close": "58.02",
       "Volume": "31800"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "57.5099983215332",
+      "Adj Close": "57.51",
+      "Volume": "55200"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "58.775001525878906",
+      "Adj Close": "58.78",
+      "Volume": "19900"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "61.290000915527344",
+      "Adj Close": "61.29",
+      "Volume": "32200"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "62.13999938964844",
+      "Adj Close": "62.14",
+      "Volume": "12100"
     }
   ]
 }

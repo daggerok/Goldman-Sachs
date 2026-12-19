@@ -2,7 +2,7 @@
   "ticker": "DDTM",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 200,
+  "totalRows": 204,
   "headers": [
     "Date",
     "Close",
@@ -1208,6 +1208,30 @@
       "Date": "Dec 14 2026",
       "Close": "19.75",
       "Adj Close": "19.75",
+      "Volume": "100"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "19.610000610351562",
+      "Adj Close": "19.61",
+      "Volume": "800"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "19.690000534057617",
+      "Adj Close": "19.69",
+      "Volume": "1100"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "20.06999969482422",
+      "Adj Close": "20.07",
+      "Volume": "4200"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "20.270000457763672",
+      "Adj Close": "20.27",
       "Volume": "100"
     }
   ]

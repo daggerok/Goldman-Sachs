@@ -2,7 +2,7 @@
   "ticker": "GSID",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1652,
+  "totalRows": 1656,
   "headers": [
     "Date",
     "Close",
@@ -3921,6 +3921,30 @@
       "Close": "70.18199920654297",
       "Adj Close": "70.18",
       "Volume": "7900"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "69.45999908447266",
+      "Adj Close": "69.46",
+      "Volume": "22400"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "69.30000305175781",
+      "Adj Close": "69.3",
+      "Volume": "20700"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "70.45999908447266",
+      "Adj Close": "70.46",
+      "Volume": "39200"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "70.79000091552734",
+      "Adj Close": "70.79",
+      "Volume": "79400"
     }
   ]
 }

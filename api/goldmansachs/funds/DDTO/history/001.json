@@ -2,7 +2,7 @@
   "ticker": "DDTO",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 303,
+  "totalRows": 307,
   "headers": [
     "Date",
     "Close",
@@ -1827,6 +1827,30 @@
       "Close": "22.58300018310547",
       "Adj Close": "22.58",
       "Volume": "4300"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "22.40999984741211",
+      "Adj Close": "22.41",
+      "Volume": "8900"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "22.583999633789062",
+      "Adj Close": "22.58",
+      "Volume": "400"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "22.981000900268555",
+      "Adj Close": "22.98",
+      "Volume": "200"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "23.170000076293945",
+      "Adj Close": "23.17",
+      "Volume": "1200"
     }
   ]
 }

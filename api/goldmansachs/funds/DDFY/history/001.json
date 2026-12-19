@@ -2,7 +2,7 @@
   "ticker": "DDFY",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 157,
+  "totalRows": 161,
   "headers": [
     "Date",
     "Close",
@@ -951,6 +951,30 @@
       "Close": "19.969999313354492",
       "Adj Close": "19.97",
       "Volume": "107200"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Close": "19.950000762939453",
+      "Adj Close": "19.95",
+      "Volume": "34400"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Close": "19.989999771118164",
+      "Adj Close": "19.99",
+      "Volume": "21400"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Close": "20.239999771118164",
+      "Adj Close": "20.24",
+      "Volume": "2300"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Close": "20.299999237060547",
+      "Adj Close": "20.3",
+      "Volume": "11400"
     }
   ]
 }
