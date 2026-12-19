@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV110359/45784N288/innovator-international-developed-managed-10-buffer-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV110359/45784N288/innovator-international-developed-managed-10-buffer-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 17 2026",
+    "productPageAsOf": "Dec 18 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV110359/45784N288/innovator-international-developed-managed-10-buffer-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/IBFR",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-18)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-21)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,26 +35,26 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$48.00",
-    "value": 48,
-    "asOfDate": "Dec 17 2026"
+    "display": "$48.36",
+    "value": 48.36,
+    "asOfDate": "Dec 18 2026"
   },
   "marketPrice": {
     "display": "$48.56",
     "value": 48.5608,
-    "asOfDate": "Dec 17 2026",
+    "asOfDate": "Dec 18 2026",
     "source": "Yahoo Finance last regular-session price"
   },
   "premiumDiscount": {
-    "display": "1.08%",
-    "value": 1.08,
-    "asOfDate": "Dec 17 2026",
+    "display": "0.42%",
+    "value": 0.42,
+    "asOfDate": "Dec 18 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$19.20 M",
-    "value": 19200000,
-    "asOfDate": "Dec 17 2026",
+    "display": "$19.34 M",
+    "value": 19340000,
+    "asOfDate": "Dec 18 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
@@ -69,8 +69,8 @@
     "discountDays": 12
   },
   "yields": {
-    "dividendYield": 0.5,
-    "dividendYieldText": "0.50%",
+    "dividendYield": 0.49,
+    "dividendYieldText": "0.49%",
     "dividendYieldBasis": "indicated",
     "dividendYieldKind": "indicated (latest distribution x inferred payments per year / NAV)",
     "distributionRate": null,
@@ -86,8 +86,8 @@
       "mo1Text": "-2.12%",
       "mo3": -4.22,
       "mo3Text": "-4.22%",
-      "qtd": -2.61,
-      "qtdText": "-2.61%",
+      "qtd": -2.53,
+      "qtdText": "-2.53%",
       "ytd": null,
       "ytdText": "—",
       "yr1": null,
@@ -176,33 +176,33 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 18 2026",
-    "asOf": "Dec 18 2026",
-    "top10Pct": 17.58,
+    "asOfDate": "Dec 21 2026",
+    "asOf": "Dec 21 2026",
+    "top10Pct": 17.23,
     "rows": [
       {
         "name": "U.S. Bank Money Market Deposit Account",
-        "weight": 2.8
+        "weight": 2.78
       },
       {
         "name": "ASML Holding NV",
-        "weight": 2.33
+        "weight": 2.35
       },
       {
         "name": "EFA 09/30/2027 104 P",
-        "weight": 1.99
-      },
-      {
-        "name": "EFA 12/31/2026 105 P",
-        "weight": 1.89
+        "weight": 1.86
       },
       {
         "name": "EFA 06/30/2027 103.5 P",
-        "weight": 1.88
+        "weight": 1.76
+      },
+      {
+        "name": "EFA 12/31/2026 105 P",
+        "weight": 1.76
       },
       {
         "name": "Roche Holding AG",
-        "weight": 1.46
+        "weight": 1.47
       },
       {
         "name": "Novartis AG",
@@ -210,7 +210,7 @@
       },
       {
         "name": "Shell PLC",
-        "weight": 1.32
+        "weight": 1.35
       },
       {
         "name": "Nestle SA",
@@ -218,7 +218,7 @@
       },
       {
         "name": "AstraZeneca PLC",
-        "weight": 1.22
+        "weight": 1.21
       }
     ]
   },
@@ -229,9 +229,9 @@
     ],
     "pageSize": 250,
     "totalRows": 323,
-    "asOfDate": "2026-12-18",
-    "asOf": "Dec 18 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-18)",
+    "asOfDate": "2026-12-21",
+    "asOf": "Dec 21 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-21)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
     "publishedTotalHoldings": 322
   },
@@ -240,8 +240,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 207,
-    "asOf": "Dec 17 2026",
+    "totalRows": 208,
+    "asOf": "Dec 18 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }
