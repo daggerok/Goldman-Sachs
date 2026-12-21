@@ -2,7 +2,7 @@
   "ticker": "QBUF",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 621,
+  "totalRows": 622,
   "headers": [
     "Date",
     "Close",
@@ -3735,6 +3735,12 @@
       "Close": "30.5049991607666",
       "Adj Close": "30.51",
       "Volume": "7600"
+    },
+    {
+      "Date": "Dec 21 2026",
+      "Close": "30.57990074157715",
+      "Adj Close": "30.58",
+      "Volume": "13903"
     }
   ]
 }

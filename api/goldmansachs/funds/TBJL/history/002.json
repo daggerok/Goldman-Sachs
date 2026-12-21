@@ -2,7 +2,7 @@
   "ticker": "TBJL",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1584,
+  "totalRows": 1585,
   "headers": [
     "Date",
     "Close",
@@ -3513,6 +3513,12 @@
       "Close": "19.1200008392334",
       "Adj Close": "19.12",
       "Volume": "6900"
+    },
+    {
+      "Date": "Dec 21 2026",
+      "Close": "19.079999923706055",
+      "Adj Close": "19.08",
+      "Volume": "6433"
     }
   ]
 }

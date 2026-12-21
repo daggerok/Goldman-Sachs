@@ -2,7 +2,7 @@
   "ticker": "APRJ",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 933,
+  "totalRows": 934,
   "headers": [
     "Date",
     "Close",
@@ -5607,6 +5607,12 @@
       "Close": "24.8700008392334",
       "Adj Close": "24.87",
       "Volume": "1400"
+    },
+    {
+      "Date": "Dec 21 2026",
+      "Close": "24.829999923706055",
+      "Adj Close": "24.83",
+      "Volume": "5405"
     }
   ]
 }

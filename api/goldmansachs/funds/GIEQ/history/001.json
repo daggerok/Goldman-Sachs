@@ -2,7 +2,7 @@
   "ticker": "GIEQ",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 147,
+  "totalRows": 148,
   "headers": [
     "Date",
     "Close",
@@ -891,6 +891,12 @@
       "Close": "39.16999816894531",
       "Adj Close": "39.17",
       "Volume": "44600"
+    },
+    {
+      "Date": "Dec 21 2026",
+      "Close": "39.53499984741211",
+      "Adj Close": "39.53",
+      "Volume": "30454"
     }
   ]
 }

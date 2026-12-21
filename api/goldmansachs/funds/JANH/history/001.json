@@ -2,7 +2,7 @@
   "ticker": "JANH",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 745,
+  "totalRows": 746,
   "headers": [
     "Date",
     "Close",
@@ -4479,6 +4479,12 @@
       "Close": "25.040000915527344",
       "Adj Close": "25.04",
       "Volume": "11700"
+    },
+    {
+      "Date": "Dec 21 2026",
+      "Close": "25.045000076293945",
+      "Adj Close": "25.05",
+      "Volume": "2775"
     }
   ]
 }

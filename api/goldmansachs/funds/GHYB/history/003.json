@@ -2,7 +2,7 @@
   "ticker": "GHYB",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2322,
+  "totalRows": 2323,
   "headers": [
     "Date",
     "Close",
@@ -1941,6 +1941,12 @@
       "Close": "42.75",
       "Adj Close": "42.75",
       "Volume": "7300"
+    },
+    {
+      "Date": "Dec 21 2026",
+      "Close": "42.900001525878906",
+      "Adj Close": "42.9",
+      "Volume": "10356"
     }
   ]
 }

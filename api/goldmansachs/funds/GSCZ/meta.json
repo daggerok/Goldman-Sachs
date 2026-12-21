@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV110834/38149W366/goldman-sachs-securitized-income-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV110834/38149W366/goldman-sachs-securitized-income-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 17 2026",
+    "productPageAsOf": "Dec 18 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV110834/38149W366/goldman-sachs-securitized-income-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GSCZ",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-17)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-18)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "not available",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,26 +35,26 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$50.26",
-    "value": 50.26,
-    "asOfDate": "Dec 17 2026"
+    "display": "$50.29",
+    "value": 50.29,
+    "asOfDate": "Dec 18 2026"
   },
   "marketPrice": {
     "display": "$50.34",
     "value": 50.34,
-    "asOfDate": "Dec 17 2026",
+    "asOfDate": "Dec 18 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "0.15%",
-    "value": 0.15,
-    "asOfDate": "Dec 17 2026",
+    "display": "0.09%",
+    "value": 0.09,
+    "asOfDate": "Dec 18 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$20.10 M",
-    "value": 20100000,
-    "asOfDate": "Dec 17 2026",
+    "display": "$20.11 M",
+    "value": 20110000,
+    "asOfDate": "Dec 18 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
@@ -127,9 +127,9 @@
     "rows": []
   },
   "topHoldings": {
-    "asOfDate": "Dec 17 2026",
-    "asOf": "Dec 17 2026",
-    "top10Pct": 16.69,
+    "asOfDate": "Dec 18 2026",
+    "asOf": "Dec 18 2026",
+    "top10Pct": 16.7,
     "rows": [
       {
         "name": "CEDAR FUNDING VI AR3 2025-6A FRN 20 APR 2034 144A",
@@ -161,7 +161,7 @@
       },
       {
         "name": "CSMC 2021-NQM7 A1 2021-NQM7 FRN 25 OCT 2066 144A",
-        "weight": 1.44
+        "weight": 1.45
       },
       {
         "name": "ARINI US CLO VII LI C 2026-7A FRN 15 JUL 2039 144A",
@@ -179,9 +179,9 @@
     ],
     "pageSize": 250,
     "totalRows": 113,
-    "asOfDate": "2026-12-17",
-    "asOf": "Dec 17 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-17)",
+    "asOfDate": "2026-12-18",
+    "asOf": "Dec 18 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-18)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
     "publishedTotalHoldings": 106
   },

@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV109509/38149W416/goldman-sachs-value-opportunities-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV109509/38149W416/goldman-sachs-value-opportunities-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 17 2026",
+    "productPageAsOf": "Dec 18 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV109509/38149W416/goldman-sachs-value-opportunities-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GVLE",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-17)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-18)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$47.48",
-    "value": 47.48,
-    "asOfDate": "Dec 17 2026"
+    "display": "$48.06",
+    "value": 48.06,
+    "asOfDate": "Dec 18 2026"
   },
   "marketPrice": {
-    "display": "$47.44",
-    "value": 47.44,
-    "asOfDate": "Dec 17 2026",
+    "display": "$48.07",
+    "value": 48.07,
+    "asOfDate": "Dec 18 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "-0.09%",
-    "value": -0.09,
-    "asOfDate": "Dec 17 2026",
+    "display": "0.02%",
+    "value": 0.02,
+    "asOfDate": "Dec 18 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$38.67 M",
-    "value": 38670000,
-    "asOfDate": "Dec 17 2026",
+    "display": "$39.15 M",
+    "value": 39150000,
+    "asOfDate": "Dec 18 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 28,
-    "bidAskMidpoint": 47.47,
+    "bidAskMidpoint": 48.04,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 46,
@@ -86,8 +86,8 @@
       "mo1Text": "0.25%",
       "mo3": -0.19,
       "mo3Text": "-0.19%",
-      "qtd": 1.5,
-      "qtdText": "1.50%",
+      "qtd": 1.75,
+      "qtdText": "1.75%",
       "ytd": 18.82,
       "ytdText": "18.82%",
       "yr1": 19.69,
@@ -168,25 +168,25 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 17 2026",
-    "asOf": "Dec 17 2026",
-    "top10Pct": 50.74,
+    "asOfDate": "Dec 18 2026",
+    "asOf": "Dec 18 2026",
+    "top10Pct": 50.75,
     "rows": [
       {
         "name": "Amazon.com Inc",
-        "weight": 8.21
+        "weight": 8.26
       },
       {
         "name": "Microsoft Corp",
-        "weight": 7.37
+        "weight": 7.5
       },
       {
         "name": "Merck & Co Inc",
-        "weight": 5.4
+        "weight": 5.26
       },
       {
         "name": "Berkshire Hathaway Inc",
-        "weight": 4.84
+        "weight": 4.86
       },
       {
         "name": "Walmart Inc",
@@ -194,23 +194,23 @@
       },
       {
         "name": "Thermo Fisher Scientific Inc",
-        "weight": 4.5
+        "weight": 4.45
       },
       {
         "name": "JPMorgan Chase & Co",
-        "weight": 4.33
+        "weight": 4.32
       },
       {
         "name": "ConocoPhillips",
-        "weight": 3.96
+        "weight": 4
       },
       {
         "name": "Procter & Gamble Co",
-        "weight": 3.91
+        "weight": 3.92
       },
       {
         "name": "Morgan Stanley",
-        "weight": 3.64
+        "weight": 3.6
       }
     ]
   },
@@ -220,9 +220,9 @@
     ],
     "pageSize": 250,
     "totalRows": 29,
-    "asOfDate": "2026-12-17",
-    "asOf": "Dec 17 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-17)",
+    "asOfDate": "2026-12-18",
+    "asOf": "Dec 18 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-18)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
     "publishedTotalHoldings": 28
   },
@@ -231,8 +231,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 274,
-    "asOf": "Dec 18 2026",
+    "totalRows": 275,
+    "asOf": "Dec 21 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

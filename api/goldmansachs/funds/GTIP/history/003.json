@@ -2,7 +2,7 @@
   "ticker": "GTIP",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2053,
+  "totalRows": 2054,
   "headers": [
     "Date",
     "Close",
@@ -327,6 +327,12 @@
       "Close": "46.29999923706055",
       "Adj Close": "46.3",
       "Volume": "98800"
+    },
+    {
+      "Date": "Dec 21 2026",
+      "Close": "46.2599983215332",
+      "Adj Close": "46.26",
+      "Volume": "43928"
     }
   ]
 }

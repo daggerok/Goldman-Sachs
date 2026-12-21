@@ -2,7 +2,7 @@
   "ticker": "BOCT",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2066,
+  "totalRows": 2067,
   "headers": [
     "Date",
     "Close",
@@ -405,6 +405,12 @@
       "Close": "53.38999938964844",
       "Adj Close": "53.39",
       "Volume": "9900"
+    },
+    {
+      "Date": "Dec 21 2026",
+      "Close": "53.650001525878906",
+      "Adj Close": "53.65",
+      "Volume": "12584"
     }
   ]
 }

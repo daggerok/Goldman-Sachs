@@ -2,7 +2,7 @@
   "ticker": "JUST",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2141,
+  "totalRows": 2142,
   "headers": [
     "Date",
     "Close",
@@ -855,6 +855,12 @@
       "Close": "103.8740005493164",
       "Adj Close": "103.87",
       "Volume": "4100"
+    },
+    {
+      "Date": "Dec 21 2026",
+      "Close": "104.55999755859375",
+      "Adj Close": "104.56",
+      "Volume": "6439"
     }
   ]
 }

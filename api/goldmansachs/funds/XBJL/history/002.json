@@ -2,7 +2,7 @@
   "ticker": "XBJL",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1374,
+  "totalRows": 1375,
   "headers": [
     "Date",
     "Close",
@@ -2253,6 +2253,12 @@
       "Close": "40.19900131225586",
       "Adj Close": "40.2",
       "Volume": "10900"
+    },
+    {
+      "Date": "Dec 21 2026",
+      "Close": "40.439998626708984",
+      "Adj Close": "40.44",
+      "Volume": "5919"
     }
   ]
 }
