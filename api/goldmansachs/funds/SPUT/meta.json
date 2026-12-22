@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV110133/45784N403/innovator-equity-premium-income-daily-putwrite-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV110133/45784N403/innovator-equity-premium-income-daily-putwrite-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 18 2026",
+    "productPageAsOf": "Dec 21 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV110133/45784N403/innovator-equity-premium-income-daily-putwrite-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/SPUT",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-21)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-22)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,26 +35,26 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$27.25",
-    "value": 27.25,
-    "asOfDate": "Dec 18 2026"
+    "display": "$27.35",
+    "value": 27.35,
+    "asOfDate": "Dec 21 2026"
   },
   "marketPrice": {
     "display": "$27.32",
     "value": 27.3244,
-    "asOfDate": "Dec 18 2026",
+    "asOfDate": "Dec 21 2026",
     "source": "Yahoo Finance last regular-session price"
   },
   "premiumDiscount": {
-    "display": "0.14%",
-    "value": 0.14,
-    "asOfDate": "Dec 18 2026",
+    "display": "-0.10%",
+    "value": -0.1,
+    "asOfDate": "Dec 21 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$16.35 M",
-    "value": 16350000.000000002,
-    "asOfDate": "Dec 18 2026",
+    "display": "$16.41 M",
+    "value": 16410000,
+    "asOfDate": "Dec 21 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
@@ -69,8 +69,8 @@
     "discountDays": 2
   },
   "yields": {
-    "dividendYield": 8.06,
-    "dividendYieldText": "8.06%",
+    "dividendYield": 8.03,
+    "dividendYieldText": "8.03%",
     "dividendYieldBasis": "indicated",
     "dividendYieldKind": "indicated (latest distribution x inferred payments per year / NAV)",
     "distributionRate": null,
@@ -248,49 +248,49 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 21 2026",
-    "asOf": "Dec 21 2026",
-    "top10Pct": 66.67,
+    "asOfDate": "Dec 22 2026",
+    "asOf": "Dec 22 2026",
+    "top10Pct": 66.66,
     "rows": [
       {
         "name": "United States Treasury Bill 01/05/2027",
-        "weight": 49.47
+        "weight": 49.29
       },
       {
         "name": "Apple Inc",
-        "weight": 3.84
+        "weight": 3.87
       },
       {
         "name": "Microsoft Corp",
-        "weight": 2.62
+        "weight": 2.65
       },
       {
         "name": "NVIDIA Corp",
-        "weight": 2.59
+        "weight": 2.58
       },
       {
         "name": "Amazon.com Inc",
-        "weight": 2.02
+        "weight": 2.05
       },
       {
         "name": "Broadcom Inc.",
-        "weight": 1.45
+        "weight": 1.47
       },
       {
         "name": "Alphabet Inc",
-        "weight": 1.3
+        "weight": 1.33
       },
       {
         "name": "Facebook Inc",
-        "weight": 1.24
+        "weight": 1.26
       },
       {
         "name": "Alphabet Inc",
-        "weight": 1.13
+        "weight": 1.16
       },
       {
         "name": "Tesla Inc",
-        "weight": 1.01
+        "weight": 1
       }
     ]
   },
@@ -302,9 +302,9 @@
     ],
     "pageSize": 250,
     "totalRows": 505,
-    "asOfDate": "2026-12-21",
-    "asOf": "Dec 21 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-21)",
+    "asOfDate": "2026-12-22",
+    "asOf": "Dec 22 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-22)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
     "publishedTotalHoldings": 504
   },

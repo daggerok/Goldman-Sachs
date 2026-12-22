@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV103944/38149W770/goldman-sachs-future-health-care-equity-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV103944/38149W770/goldman-sachs-future-health-care-equity-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 18 2026",
+    "productPageAsOf": "Dec 21 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV103944/38149W770/goldman-sachs-future-health-care-equity-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GDOC",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-18)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-21)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,26 +35,26 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$38.47",
-    "value": 38.47,
-    "asOfDate": "Dec 18 2026"
+    "display": "$38.55",
+    "value": 38.55,
+    "asOfDate": "Dec 21 2026"
   },
   "marketPrice": {
-    "display": "$38.37",
-    "value": 38.37,
-    "asOfDate": "Dec 18 2026",
+    "display": "$38.39",
+    "value": 38.39,
+    "asOfDate": "Dec 21 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "-0.26%",
-    "value": -0.26,
-    "asOfDate": "Dec 18 2026",
+    "display": "-0.42%",
+    "value": -0.42,
+    "asOfDate": "Dec 21 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$19.23 M",
-    "value": 19230000,
-    "asOfDate": "Dec 18 2026",
+    "display": "$19.27 M",
+    "value": 19270000,
+    "asOfDate": "Dec 21 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
@@ -176,29 +176,29 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 18 2026",
-    "asOf": "Dec 18 2026",
-    "top10Pct": 52.74,
+    "asOfDate": "Dec 21 2026",
+    "asOf": "Dec 21 2026",
+    "top10Pct": 52.66,
     "rows": [
       {
         "name": "Eli Lilly & Co",
-        "weight": 13.47
+        "weight": 13.41
       },
       {
         "name": "Johnson & Johnson",
-        "weight": 5.73
+        "weight": 5.72
       },
       {
         "name": "Edwards Lifesciences Corp",
-        "weight": 4.86
+        "weight": 4.83
       },
       {
         "name": "Merck & Co Inc",
-        "weight": 4.6
+        "weight": 4.58
       },
       {
         "name": "Vertex Pharmaceuticals Inc",
-        "weight": 4.52
+        "weight": 4.5
       },
       {
         "name": "UnitedHealth Group Inc",
@@ -206,19 +206,19 @@
       },
       {
         "name": "Agilent Technologies Inc",
-        "weight": 4.11
+        "weight": 4.14
       },
       {
         "name": "Thermo Fisher Scientific Inc",
-        "weight": 3.94
+        "weight": 3.97
       },
       {
         "name": "Guardant Health Inc",
-        "weight": 3.85
+        "weight": 3.86
       },
       {
         "name": "AstraZeneca PLC",
-        "weight": 3.27
+        "weight": 3.26
       }
     ]
   },
@@ -228,9 +228,9 @@
     ],
     "pageSize": 250,
     "totalRows": 51,
-    "asOfDate": "2026-12-18",
-    "asOf": "Dec 18 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-18)",
+    "asOfDate": "2026-12-21",
+    "asOf": "Dec 21 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-21)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
     "publishedTotalHoldings": 45
   },

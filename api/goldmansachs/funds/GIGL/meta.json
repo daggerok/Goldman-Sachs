@@ -13,7 +13,7 @@
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GIGL",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-18)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-21)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -40,15 +40,15 @@
     "asOfDate": "Dec 18 2026"
   },
   "marketPrice": {
-    "display": "$48.59",
-    "value": 48.59,
-    "asOfDate": "Dec 18 2026",
+    "display": "$48.52",
+    "value": 48.52,
+    "asOfDate": "Dec 21 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
     "display": "0.06%",
     "value": 0.06,
-    "asOfDate": "Dec 18 2026",
+    "asOfDate": "Dec 21 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
@@ -61,7 +61,7 @@
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 769,
-    "bidAskMidpoint": 48.6,
+    "bidAskMidpoint": 48.54,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 54,
@@ -232,13 +232,13 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 18 2026",
-    "asOf": "Dec 18 2026",
-    "top10Pct": 4.99,
+    "asOfDate": "Dec 17 2026",
+    "asOf": "Dec 17 2026",
+    "top10Pct": 5,
     "rows": [
       {
         "name": "BACARDI LIMITED 4.7% 15 MAY 2028-28 144A",
-        "weight": 0.58
+        "weight": 0.59
       },
       {
         "name": "FORD MOTOR CREDIT COMPANY LLC 5.42% 09 APR 2031-31",
@@ -265,11 +265,11 @@
         "weight": 0.47
       },
       {
-        "name": "CVS HEALTH CORPORATION 5.45% 15 SEP 2035-35",
+        "name": "MEXICAN GOVT 6.35% 09 FEB 2035",
         "weight": 0.46
       },
       {
-        "name": "MEXICAN GOVT 6.35% 09 FEB 2035",
+        "name": "CVS HEALTH CORPORATION 5.45% 15 SEP 2035-35",
         "weight": 0.46
       },
       {
@@ -287,9 +287,9 @@
     ],
     "pageSize": 250,
     "totalRows": 785,
-    "asOfDate": "2026-12-18",
-    "asOf": "Dec 18 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-18)",
+    "asOfDate": "2026-12-21",
+    "asOf": "Dec 21 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-21)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
     "publishedTotalHoldings": 769
   },

@@ -2,7 +2,7 @@
   "ticker": "TAPR",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 433,
+  "totalRows": 434,
   "headers": [
     "Date",
     "Close",
@@ -2606,6 +2606,12 @@
       "Date": "Dec 18 2026",
       "Close": "27.086999893188477",
       "Adj Close": "27.09",
+      "Volume": "100"
+    },
+    {
+      "Date": "Dec 21 2026",
+      "Close": "27.104000091552734",
+      "Adj Close": "27.1",
       "Volume": "100"
     }
   ]

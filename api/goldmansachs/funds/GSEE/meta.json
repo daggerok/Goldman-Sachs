@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV103363/381430164/goldman-sachs-market-beta-emerging-markets-equity-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV103363/381430164/goldman-sachs-market-beta-emerging-markets-equity-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 18 2026",
+    "productPageAsOf": "Dec 21 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV103363/381430164/goldman-sachs-market-beta-emerging-markets-equity-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GSEE",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-18)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-21)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$59.16",
-    "value": 59.16,
-    "asOfDate": "Dec 18 2026"
+    "display": "$60.17",
+    "value": 60.17,
+    "asOfDate": "Dec 21 2026"
   },
   "marketPrice": {
-    "display": "$59.70",
-    "value": 59.7,
-    "asOfDate": "Dec 18 2026",
+    "display": "$59.74",
+    "value": 59.74,
+    "asOfDate": "Dec 21 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "0.91%",
-    "value": 0.91,
-    "asOfDate": "Dec 18 2026",
+    "display": "-0.72%",
+    "value": -0.72,
+    "asOfDate": "Dec 21 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$121.27 M",
-    "value": 121270000,
-    "asOfDate": "Dec 18 2026",
+    "display": "$123.35 M",
+    "value": 123350000,
+    "asOfDate": "Dec 21 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
-    "publishedTotalHoldings": 1770,
-    "bidAskMidpoint": 59.68,
+    "publishedTotalHoldings": 1769,
+    "bidAskMidpoint": 59.74,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 34,
@@ -220,49 +220,49 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 18 2026",
-    "asOf": "Dec 18 2026",
-    "top10Pct": 32.9,
+    "asOfDate": "Dec 21 2026",
+    "asOf": "Dec 21 2026",
+    "top10Pct": 33.41,
     "rows": [
       {
         "name": "Taiwan Semiconductor Manufacturing Co Ltd",
-        "weight": 13.59
+        "weight": 13.82
       },
       {
         "name": "Samsung Electronics Co Ltd",
-        "weight": 5.46
+        "weight": 5.62
       },
       {
         "name": "SK hynix Inc",
-        "weight": 4.65
+        "weight": 4.68
       },
       {
         "name": "Tencent Holdings Ltd",
-        "weight": 2.38
+        "weight": 2.4
       },
       {
         "name": "Alibaba Group Holding Ltd",
-        "weight": 1.8
+        "weight": 1.84
       },
       {
         "name": "MediaTek Inc",
-        "weight": 1.39
+        "weight": 1.44
       },
       {
         "name": "China Construction Bank Corp",
-        "weight": 1.04
+        "weight": 1.02
       },
       {
         "name": "HDFC Bank Ltd",
-        "weight": 0.96
-      },
-      {
-        "name": "ICICI Bank Ltd",
-        "weight": 0.83
+        "weight": 0.94
       },
       {
         "name": "Samsung Electronics Co Ltd",
-        "weight": 0.8
+        "weight": 0.84
+      },
+      {
+        "name": "ICICI Bank Ltd",
+        "weight": 0.81
       }
     ]
   },
@@ -278,12 +278,12 @@
       "holdings/008.json"
     ],
     "pageSize": 250,
-    "totalRows": 1796,
-    "asOfDate": "2026-12-18",
-    "asOf": "Dec 18 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-18)",
+    "totalRows": 1794,
+    "asOfDate": "2026-12-21",
+    "asOf": "Dec 21 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-21)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
-    "publishedTotalHoldings": 1770
+    "publishedTotalHoldings": 1769
   },
   "history": {
     "pages": [
