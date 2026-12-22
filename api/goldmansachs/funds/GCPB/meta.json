@@ -7,7 +7,7 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV110568/38151N809/goldman-sachs-core-plus-bond-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV110568/38151N809/goldman-sachs-core-plus-bond-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 18 2026",
+    "productPageAsOf": "Dec 21 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV110568/38151N809/goldman-sachs-core-plus-bond-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$48.92",
-    "value": 48.92,
-    "asOfDate": "Dec 18 2026"
+    "display": "$48.83",
+    "value": 48.83,
+    "asOfDate": "Dec 21 2026"
   },
   "marketPrice": {
-    "display": "$48.94",
-    "value": 48.94,
-    "asOfDate": "Dec 18 2026",
+    "display": "$48.89",
+    "value": 48.89,
+    "asOfDate": "Dec 21 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "0.03%",
-    "value": 0.03,
-    "asOfDate": "Dec 18 2026",
+    "display": "0.11%",
+    "value": 0.11,
+    "asOfDate": "Dec 21 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$149.08 M",
-    "value": 149080000,
-    "asOfDate": "Dec 18 2026",
+    "display": "$148.80 M",
+    "value": 148800000,
+    "asOfDate": "Dec 21 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 375,
-    "bidAskMidpoint": 48.94,
+    "bidAskMidpoint": 48.89,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 30,
@@ -86,8 +86,8 @@
       "mo1Text": "0.13%",
       "mo3": -0.6,
       "mo3Text": "-0.60%",
-      "qtd": 2.05,
-      "qtdText": "2.05%",
+      "qtd": 2.02,
+      "qtdText": "2.02%",
       "ytd": -1.01,
       "ytdText": "-1.01%",
       "yr1": -1.03,
@@ -216,9 +216,9 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 18 2026",
-    "asOf": "Dec 18 2026",
-    "top10Pct": 24.2,
+    "asOfDate": "Dec 21 2026",
+    "asOf": "Dec 21 2026",
+    "top10Pct": 24.19,
     "rows": [
       {
         "name": "FNCL 5.50 01/27 TBA",
@@ -234,7 +234,7 @@
       },
       {
         "name": "US GOVT 1.375% 15 NOV 2031",
-        "weight": 3
+        "weight": 2.99
       },
       {
         "name": "US GOVT T-BILL 31 DEC 2026",
@@ -257,7 +257,7 @@
         "weight": 1.34
       },
       {
-        "name": "FNCL 6.00 01/27 TBA",
+        "name": "FNCL SD7571",
         "weight": 1.32
       }
     ]
@@ -280,8 +280,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 94,
-    "asOf": "Dec 21 2026",
+    "totalRows": 95,
+    "asOf": "Dec 22 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

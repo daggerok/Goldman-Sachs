@@ -7,7 +7,7 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV103157/381430230/goldman-sachs-ultra-short-bond-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV103157/381430230/goldman-sachs-ultra-short-bond-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 18 2026",
+    "productPageAsOf": "Dec 21 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV103157/381430230/goldman-sachs-ultra-short-bond-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
@@ -37,30 +37,30 @@
   "nav": {
     "display": "$50.36",
     "value": 50.36,
-    "asOfDate": "Dec 18 2026"
+    "asOfDate": "Dec 21 2026"
   },
   "marketPrice": {
     "display": "$50.38",
     "value": 50.38,
-    "asOfDate": "Dec 18 2026",
+    "asOfDate": "Dec 21 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
     "display": "0.04%",
     "value": 0.04,
-    "asOfDate": "Dec 18 2026",
+    "asOfDate": "Dec 21 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
     "display": "$1.82 B",
-    "value": 1816580000,
-    "asOfDate": "Dec 18 2026",
+    "value": 1816740000,
+    "asOfDate": "Dec 21 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
-    "publishedTotalHoldings": 373,
+    "publishedTotalHoldings": 374,
     "bidAskMidpoint": 50.38,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
@@ -86,8 +86,8 @@
       "mo1Text": "0.27%",
       "mo3": 0.87,
       "mo3Text": "0.87%",
-      "qtd": 0.88,
-      "qtdText": "0.88%",
+      "qtd": 0.86,
+      "qtdText": "0.86%",
       "ytd": 3.42,
       "ytdText": "3.42%",
       "yr1": 3.83,
@@ -520,8 +520,8 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 18 2026",
-    "asOf": "Dec 18 2026",
+    "asOfDate": "Dec 21 2026",
+    "asOf": "Dec 21 2026",
     "top10Pct": 10.11,
     "rows": [
       {
@@ -577,7 +577,7 @@
     "asOf": "Dec 21 2026",
     "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-21)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
-    "publishedTotalHoldings": 373
+    "publishedTotalHoldings": 374
   },
   "history": {
     "pages": [
@@ -585,8 +585,8 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1931,
-    "asOf": "Dec 21 2026",
+    "totalRows": 1932,
+    "asOf": "Dec 22 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

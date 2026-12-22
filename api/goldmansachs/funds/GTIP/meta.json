@@ -7,7 +7,7 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV102998/381430362/goldman-sachs-access-inflation-protected-usd-bond-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV102998/381430362/goldman-sachs-access-inflation-protected-usd-bond-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 18 2026",
+    "productPageAsOf": "Dec 21 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV102998/381430362/goldman-sachs-access-inflation-protected-usd-bond-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$46.37",
-    "value": 46.37,
-    "asOfDate": "Dec 18 2026"
+    "display": "$46.28",
+    "value": 46.28,
+    "asOfDate": "Dec 21 2026"
   },
   "marketPrice": {
-    "display": "$46.30",
-    "value": 46.3,
-    "asOfDate": "Dec 18 2026",
+    "display": "$46.26",
+    "value": 46.26,
+    "asOfDate": "Dec 21 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "-0.15%",
-    "value": -0.15,
-    "asOfDate": "Dec 18 2026",
+    "display": "-0.04%",
+    "value": -0.04,
+    "asOfDate": "Dec 21 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$282.83 M",
-    "value": 282830000,
-    "asOfDate": "Dec 18 2026",
+    "display": "$282.31 M",
+    "value": 282310000,
+    "asOfDate": "Dec 21 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 41,
-    "bidAskMidpoint": 46.31,
+    "bidAskMidpoint": 46.26,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 44,
@@ -86,8 +86,8 @@
       "mo1Text": "-0.86%",
       "mo3": -0.93,
       "mo3Text": "-0.93%",
-      "qtd": 0.98,
-      "qtdText": "0.98%",
+      "qtd": 1.03,
+      "qtdText": "1.03%",
       "ytd": -0.42,
       "ytdText": "-0.42%",
       "yr1": -0.93,
@@ -464,9 +464,9 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 18 2026",
-    "asOf": "Dec 18 2026",
-    "top10Pct": 44.6,
+    "asOfDate": "Dec 21 2026",
+    "asOf": "Dec 21 2026",
+    "top10Pct": 44.62,
     "rows": [
       {
         "name": "US GOVT TIPS 1.875% 15 JUL 2034",
@@ -486,7 +486,7 @@
       },
       {
         "name": "US GOVT TIPS 2.375% 15 OCT 2028",
-        "weight": 4.48
+        "weight": 4.49
       },
       {
         "name": "US GOVT TIPS 1.375% 15 JUL 2033",
@@ -494,7 +494,7 @@
       },
       {
         "name": "US GOVT TIPS 0.125% 15 JAN 2030",
-        "weight": 4.24
+        "weight": 4.25
       },
       {
         "name": "US GOVT TIPS 0.25% 15 JUL 2029",
@@ -529,8 +529,8 @@
       "history/003.json"
     ],
     "pageSize": 1000,
-    "totalRows": 2054,
-    "asOf": "Dec 21 2026",
+    "totalRows": 2055,
+    "asOf": "Dec 22 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

@@ -64,9 +64,9 @@
     "bidAskMidpoint": null,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
-    "premiumDays": 40,
-    "atNavDays": 0,
-    "discountDays": 24
+    "premiumDays": 27,
+    "atNavDays": 1,
+    "discountDays": 36
   },
   "yields": {
     "dividendYield": null,
@@ -179,8 +179,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 600,
-    "asOf": "Dec 21 2026",
+    "totalRows": 601,
+    "asOf": "Dec 22 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

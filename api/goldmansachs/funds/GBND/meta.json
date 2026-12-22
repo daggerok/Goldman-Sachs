@@ -7,7 +7,7 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV109040/38149W473/goldman-sachs-core-bond-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV109040/38149W473/goldman-sachs-core-bond-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 18 2026",
+    "productPageAsOf": "Dec 21 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV109040/38149W473/goldman-sachs-core-bond-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$48.66",
-    "value": 48.66,
-    "asOfDate": "Dec 18 2026"
+    "display": "$48.57",
+    "value": 48.57,
+    "asOfDate": "Dec 21 2026"
   },
   "marketPrice": {
-    "display": "$48.66",
-    "value": 48.66,
-    "asOfDate": "Dec 18 2026",
+    "display": "$48.61",
+    "value": 48.61,
+    "asOfDate": "Dec 21 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "0.00%",
-    "value": 0,
-    "asOfDate": "Dec 18 2026",
+    "display": "0.08%",
+    "value": 0.08,
+    "asOfDate": "Dec 21 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$586.38 M",
-    "value": 586380000,
-    "asOfDate": "Dec 18 2026",
+    "display": "$585.24 M",
+    "value": 585240000,
+    "asOfDate": "Dec 21 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 646,
-    "bidAskMidpoint": 48.69,
+    "bidAskMidpoint": 48.6,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 62,
@@ -86,8 +86,8 @@
       "mo1Text": "0.13%",
       "mo3": -0.38,
       "mo3Text": "-0.38%",
-      "qtd": 2.08,
-      "qtdText": "2.08%",
+      "qtd": 2.06,
+      "qtdText": "2.06%",
       "ytd": -0.65,
       "ytdText": "-0.65%",
       "yr1": -0.9,
@@ -232,9 +232,9 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 18 2026",
-    "asOf": "Dec 18 2026",
-    "top10Pct": 25.51,
+    "asOfDate": "Dec 21 2026",
+    "asOf": "Dec 21 2026",
+    "top10Pct": 25.5,
     "rows": [
       {
         "name": "US GOVT 4.625% 30 APR 2029",
@@ -242,7 +242,7 @@
       },
       {
         "name": "FNCL 2.50 01/27 TBA",
-        "weight": 3.54
+        "weight": 3.53
       },
       {
         "name": "US GOVT 5% 15 MAY 2056",
@@ -262,7 +262,7 @@
       },
       {
         "name": "US GOVT 4.25% 15 AUG 2054",
-        "weight": 2.36
+        "weight": 2.35
       },
       {
         "name": "US GOVT 4.625% 15 FEB 2046",
@@ -274,7 +274,7 @@
       },
       {
         "name": "FREDDIE MAC STRIPS GA 2026-473 4.8% 25 SEP 2031",
-        "weight": 1.72
+        "weight": 1.73
       }
     ]
   },
@@ -297,8 +297,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 375,
-    "asOf": "Dec 21 2026",
+    "totalRows": 376,
+    "asOf": "Dec 22 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

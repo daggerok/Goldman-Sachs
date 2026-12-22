@@ -7,7 +7,7 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV105611/38149W127/goldman-sachs-access-u-s-preferred-stock-and-hybrid-securities-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV105611/38149W127/goldman-sachs-access-u-s-preferred-stock-and-hybrid-securities-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 18 2026",
+    "productPageAsOf": "Dec 21 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV105611/38149W127/goldman-sachs-access-u-s-preferred-stock-and-hybrid-securities-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$46.99",
-    "value": 46.99,
-    "asOfDate": "Dec 18 2026"
-  },
-  "marketPrice": {
     "display": "$47.01",
     "value": 47.01,
-    "asOfDate": "Dec 18 2026",
+    "asOfDate": "Dec 21 2026"
+  },
+  "marketPrice": {
+    "display": "$47.00",
+    "value": 47,
+    "asOfDate": "Dec 21 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "0.03%",
-    "value": 0.03,
-    "asOfDate": "Dec 18 2026",
+    "display": "-0.02%",
+    "value": -0.02,
+    "asOfDate": "Dec 21 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$145.65 M",
-    "value": 145650000,
-    "asOfDate": "Dec 18 2026",
+    "display": "$145.74 M",
+    "value": 145740000,
+    "asOfDate": "Dec 21 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 526,
-    "bidAskMidpoint": 47.01,
+    "bidAskMidpoint": 47,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 15,
@@ -86,8 +86,8 @@
       "mo1Text": "0.12%",
       "mo3": -2.34,
       "mo3Text": "-2.34%",
-      "qtd": -0.95,
-      "qtdText": "-0.95%",
+      "qtd": -1.14,
+      "qtdText": "-1.14%",
       "ytd": -1.19,
       "ytdText": "-1.19%",
       "yr1": -0.82,
@@ -276,8 +276,8 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 18 2026",
-    "asOf": "Dec 18 2026",
+    "asOfDate": "Dec 21 2026",
+    "asOf": "Dec 21 2026",
     "top10Pct": 7.16,
     "rows": [
       {
@@ -294,11 +294,11 @@
       },
       {
         "name": "VERIZON COMMUNICATIONS INC. 6.6% 15 FEB 2059-33",
-        "weight": 0.73
+        "weight": 0.74
       },
       {
         "name": "CITIGROUP INC. 6.625% 15 FEB 2049-31",
-        "weight": 0.71
+        "weight": 0.7
       },
       {
         "name": "BANK OF AMERICA CORPORATION 6.25% 26 JUL 2049-30",
@@ -341,8 +341,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 600,
-    "asOf": "Dec 21 2026",
+    "totalRows": 601,
+    "asOf": "Dec 22 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

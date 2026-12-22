@@ -7,7 +7,7 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV106306/38149W481/goldman-sachs-india-equity-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV106306/38149W481/goldman-sachs-india-equity-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 18 2026",
+    "productPageAsOf": "Dec 21 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV106306/38149W481/goldman-sachs-india-equity-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$26.53",
-    "value": 26.53,
-    "asOfDate": "Dec 18 2026"
+    "display": "$26.31",
+    "value": 26.31,
+    "asOfDate": "Dec 21 2026"
   },
   "marketPrice": {
-    "display": "$26.65",
-    "value": 26.65,
-    "asOfDate": "Dec 18 2026",
+    "display": "$26.43",
+    "value": 26.43,
+    "asOfDate": "Dec 21 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
     "display": "0.44%",
     "value": 0.44,
-    "asOfDate": "Dec 18 2026",
+    "asOfDate": "Dec 21 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$187.02 M",
-    "value": 187020000,
-    "asOfDate": "Dec 18 2026",
+    "display": "$185.49 M",
+    "value": 185490000,
+    "asOfDate": "Dec 21 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 131,
-    "bidAskMidpoint": 26.65,
+    "bidAskMidpoint": 26.43,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 14,
@@ -86,8 +86,8 @@
       "mo1Text": "-0.72%",
       "mo3": -4.76,
       "mo3Text": "-4.76%",
-      "qtd": 13.34,
-      "qtdText": "13.34%",
+      "qtd": 12.31,
+      "qtdText": "12.31%",
       "ytd": -9.79,
       "ytdText": "-9.79%",
       "yr1": -11.54,
@@ -168,9 +168,9 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 18 2026",
-    "asOf": "Dec 18 2026",
-    "top10Pct": 29.08,
+    "asOfDate": "Dec 21 2026",
+    "asOf": "Dec 21 2026",
+    "top10Pct": 29.1,
     "rows": [
       {
         "name": "ICICI Bank Ltd",
@@ -178,31 +178,31 @@
       },
       {
         "name": "HDFC Bank Ltd",
-        "weight": 3.67
+        "weight": 3.66
       },
       {
         "name": "Axis Bank Ltd",
-        "weight": 2.84
+        "weight": 2.83
       },
       {
         "name": "Mahindra & Mahindra Ltd",
-        "weight": 2.65
+        "weight": 2.69
+      },
+      {
+        "name": "Kotak Mahindra Bank Ltd",
+        "weight": 2.62
       },
       {
         "name": "Reliance Industries Ltd",
         "weight": 2.61
       },
       {
-        "name": "Kotak Mahindra Bank Ltd",
-        "weight": 2.6
-      },
-      {
         "name": "Bajaj Finance Ltd",
-        "weight": 2.37
+        "weight": 2.38
       },
       {
         "name": "Eternal Ltd",
-        "weight": 2.26
+        "weight": 2.23
       },
       {
         "name": "Sun Pharmaceutical Industries Ltd",
@@ -231,8 +231,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 432,
-    "asOf": "Dec 21 2026",
+    "totalRows": 433,
+    "asOf": "Dec 22 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

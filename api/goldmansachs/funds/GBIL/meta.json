@@ -7,7 +7,7 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV102645/381430529/goldman-sachs-access-treasury-0-1-year-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV102645/381430529/goldman-sachs-access-treasury-0-1-year-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 18 2026",
+    "productPageAsOf": "Dec 21 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV102645/381430529/goldman-sachs-access-treasury-0-1-year-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
@@ -35,26 +35,26 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$100.04",
-    "value": 100.04,
-    "asOfDate": "Dec 18 2026"
-  },
-  "marketPrice": {
     "display": "$100.05",
     "value": 100.05,
-    "asOfDate": "Dec 18 2026",
+    "asOfDate": "Dec 21 2026"
+  },
+  "marketPrice": {
+    "display": "$100.04",
+    "value": 100.04,
+    "asOfDate": "Dec 21 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "0.01%",
-    "value": 0.01,
-    "asOfDate": "Dec 18 2026",
+    "display": "-0.01%",
+    "value": -0.01,
+    "asOfDate": "Dec 21 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$7.50 B",
-    "value": 7501770000,
-    "asOfDate": "Dec 18 2026",
+    "display": "$7.52 B",
+    "value": 7523460000,
+    "asOfDate": "Dec 21 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
@@ -86,8 +86,8 @@
       "mo1Text": "0.29%",
       "mo3": 0.91,
       "mo3Text": "0.91%",
-      "qtd": 0.87,
-      "qtdText": "0.87%",
+      "qtd": 0.9,
+      "qtdText": "0.90%",
       "ytd": 3.24,
       "ytdText": "3.24%",
       "yr1": 3.61,
@@ -580,8 +580,8 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 18 2026",
-    "asOf": "Dec 18 2026",
+    "asOfDate": "Dec 21 2026",
+    "asOf": "Dec 21 2026",
     "top10Pct": 52.23,
     "rows": [
       {
@@ -645,8 +645,8 @@
       "history/003.json"
     ],
     "pageSize": 1000,
-    "totalRows": 2582,
-    "asOf": "Dec 21 2026",
+    "totalRows": 2583,
+    "asOf": "Dec 22 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

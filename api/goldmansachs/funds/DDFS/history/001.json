@@ -2,7 +2,7 @@
   "ticker": "DDFS",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 329,
+  "totalRows": 330,
   "headers": [
     "Date",
     "Close",
@@ -1983,6 +1983,12 @@
       "Close": "22.190000534057617",
       "Adj Close": "22.19",
       "Volume": "20300"
+    },
+    {
+      "Date": "Dec 22 2026",
+      "Close": "22.149999618530273",
+      "Adj Close": "22.15",
+      "Volume": "12380"
     }
   ]
 }

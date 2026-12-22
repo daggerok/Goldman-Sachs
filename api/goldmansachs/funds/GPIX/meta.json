@@ -7,7 +7,7 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV105258/38149W622/goldman-sachs-s-p-500-premium-income-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV105258/38149W622/goldman-sachs-s-p-500-premium-income-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 18 2026",
+    "productPageAsOf": "Dec 21 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV105258/38149W622/goldman-sachs-s-p-500-premium-income-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$52.73",
-    "value": 52.73,
-    "asOfDate": "Dec 18 2026"
+    "display": "$53.06",
+    "value": 53.06,
+    "asOfDate": "Dec 21 2026"
   },
   "marketPrice": {
-    "display": "$52.77",
-    "value": 52.77,
-    "asOfDate": "Dec 18 2026",
+    "display": "$53.07",
+    "value": 53.07,
+    "asOfDate": "Dec 21 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "0.08%",
-    "value": 0.08,
-    "asOfDate": "Dec 18 2026",
+    "display": "0.02%",
+    "value": 0.02,
+    "asOfDate": "Dec 21 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$6.88 B",
-    "value": 6884490000,
-    "asOfDate": "Dec 18 2026",
+    "display": "$7.04 B",
+    "value": 7035820000,
+    "asOfDate": "Dec 21 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 498,
-    "bidAskMidpoint": 52.75,
+    "bidAskMidpoint": 53.06,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 63,
@@ -86,8 +86,8 @@
       "mo1Text": "-2.72%",
       "mo3": -3.2,
       "mo3Text": "-3.20%",
-      "qtd": -3.05,
-      "qtdText": "-3.05%",
+      "qtd": -3.56,
+      "qtdText": "-3.56%",
       "ytd": 9.06,
       "ytdText": "9.06%",
       "yr1": 9.57,
@@ -312,41 +312,41 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 18 2026",
-    "asOf": "Dec 18 2026",
-    "top10Pct": 37.32,
+    "asOfDate": "Dec 21 2026",
+    "asOf": "Dec 21 2026",
+    "top10Pct": 37.5,
     "rows": [
       {
         "name": "Apple Inc",
-        "weight": 7.86
+        "weight": 7.91
       },
       {
         "name": "NVIDIA Corp",
-        "weight": 5.49
+        "weight": 5.45
       },
       {
         "name": "Microsoft Corp",
-        "weight": 5.41
+        "weight": 5.44
       },
       {
         "name": "Amazon.com Inc",
-        "weight": 4.23
+        "weight": 4.27
       },
       {
         "name": "Alphabet Inc",
-        "weight": 3.64
+        "weight": 3.72
       },
       {
         "name": "Broadcom Inc",
-        "weight": 3.04
+        "weight": 3.08
       },
       {
         "name": "Meta Platforms Inc",
-        "weight": 2.6
+        "weight": 2.61
       },
       {
         "name": "Tesla Inc",
-        "weight": 1.82
+        "weight": 1.79
       },
       {
         "name": "Berkshire Hathaway Inc",
@@ -376,8 +376,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 790,
-    "asOf": "Dec 21 2026",
+    "totalRows": 791,
+    "asOf": "Dec 22 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

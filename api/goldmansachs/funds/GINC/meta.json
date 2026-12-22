@@ -7,7 +7,7 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV110567/38151N882/goldman-sachs-income-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV110567/38151N882/goldman-sachs-income-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 18 2026",
+    "productPageAsOf": "Dec 21 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV110567/38151N882/goldman-sachs-income-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
@@ -35,9 +35,9 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$48.31",
-    "value": 48.31,
-    "asOfDate": "Dec 18 2026"
+    "display": "$48.34",
+    "value": 48.34,
+    "asOfDate": "Dec 21 2026"
   },
   "marketPrice": {
     "display": "$48.34",
@@ -52,15 +52,15 @@
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$229.17 M",
-    "value": 229170000,
-    "asOfDate": "Dec 18 2026",
+    "display": "$229.31 M",
+    "value": 229310000,
+    "asOfDate": "Dec 21 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
-    "publishedTotalHoldings": 498,
+    "publishedTotalHoldings": 500,
     "bidAskMidpoint": 48.34,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
@@ -86,8 +86,8 @@
       "mo1Text": "-0.13%",
       "mo3": -1.48,
       "mo3Text": "-1.48%",
-      "qtd": 0.88,
-      "qtdText": "0.88%",
+      "qtd": 0.92,
+      "qtdText": "0.92%",
       "ytd": -0.41,
       "ytdText": "-0.41%",
       "yr1": -0.12,
@@ -212,9 +212,9 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 18 2026",
-    "asOf": "Dec 18 2026",
-    "top10Pct": 7.75,
+    "asOfDate": "Dec 21 2026",
+    "asOf": "Dec 21 2026",
+    "top10Pct": 7.76,
     "rows": [
       {
         "name": "FREDDIE MAC STRIPS GA 2026-473 4.8% 25 SEP 2031",
@@ -226,7 +226,7 @@
       },
       {
         "name": "MORGAN STANLEY 2.699% 22 JAN 2031-30",
-        "weight": 0.79
+        "weight": 0.78
       },
       {
         "name": "5.5% 06 MAY 2036 144A",
@@ -246,7 +246,7 @@
       },
       {
         "name": "TIH INSURANCE HOLDINGS, 7.125% 01 JUN 2031-27 144A",
-        "weight": 0.64
+        "weight": 0.65
       },
       {
         "name": "BANK OF AMERICA CORPORATION 2.496% 13 FEB 2031-30",
@@ -254,7 +254,7 @@
       },
       {
         "name": "ARGENTINIAN GOVT 4.125% 09 JUL 2035",
-        "weight": 0.61
+        "weight": 0.62
       }
     ]
   },
@@ -270,15 +270,15 @@
     "asOf": "Dec 21 2026",
     "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-21)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
-    "publishedTotalHoldings": 498
+    "publishedTotalHoldings": 500
   },
   "history": {
     "pages": [
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 94,
-    "asOf": "Dec 21 2026",
+    "totalRows": 95,
+    "asOf": "Dec 22 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }
