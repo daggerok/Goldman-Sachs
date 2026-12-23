@@ -7,7 +7,7 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV103365/381430123/goldman-sachs-market-beta-u-s-equity-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV103365/381430123/goldman-sachs-market-beta-u-s-equity-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 21 2026",
+    "productPageAsOf": "Dec 22 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV103365/381430123/goldman-sachs-market-beta-u-s-equity-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$101.49",
-    "value": 101.49,
-    "asOfDate": "Dec 21 2026"
+    "display": "$101.05",
+    "value": 101.05,
+    "asOfDate": "Dec 22 2026"
   },
   "marketPrice": {
-    "display": "$101.54",
-    "value": 101.54,
-    "asOfDate": "Dec 21 2026",
+    "display": "$101.11",
+    "value": 101.11,
+    "asOfDate": "Dec 22 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "0.05%",
-    "value": 0.05,
-    "asOfDate": "Dec 21 2026",
+    "display": "0.06%",
+    "value": 0.06,
+    "asOfDate": "Dec 22 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$3.43 B",
-    "value": 3425450000,
-    "asOfDate": "Dec 21 2026",
+    "display": "$3.41 B",
+    "value": 3410400000,
+    "asOfDate": "Dec 22 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 387,
-    "bidAskMidpoint": 101.49,
+    "bidAskMidpoint": 101.07,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 43,
@@ -86,8 +86,8 @@
       "mo1Text": "-3.00%",
       "mo3": -4.28,
       "mo3Text": "-4.28%",
-      "qtd": -3.93,
-      "qtdText": "-3.93%",
+      "qtd": -4.11,
+      "qtdText": "-4.11%",
       "ytd": 8.12,
       "ytdText": "8.12%",
       "yr1": 8.09,
@@ -264,49 +264,49 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 21 2026",
-    "asOf": "Dec 21 2026",
-    "top10Pct": 37.41,
+    "asOfDate": "Dec 22 2026",
+    "asOf": "Dec 22 2026",
+    "top10Pct": 37.36,
     "rows": [
       {
         "name": "Apple Inc",
-        "weight": 7.94
+        "weight": 7.97
       },
       {
         "name": "Microsoft Corp",
-        "weight": 5.43
+        "weight": 5.46
       },
       {
         "name": "NVIDIA Corp",
-        "weight": 5.3
+        "weight": 5.08
       },
       {
         "name": "Amazon.com Inc",
-        "weight": 4.2
+        "weight": 4.27
       },
       {
         "name": "Broadcom Inc",
-        "weight": 3.02
+        "weight": 2.96
       },
       {
         "name": "Alphabet Inc",
-        "weight": 2.72
+        "weight": 2.73
       },
       {
         "name": "Meta Platforms Inc",
-        "weight": 2.57
+        "weight": 2.62
       },
       {
         "name": "Alphabet Inc",
-        "weight": 2.38
+        "weight": 2.39
       },
       {
         "name": "Tesla Inc",
-        "weight": 2.06
+        "weight": 2.07
       },
       {
         "name": "Eli Lilly & Co",
-        "weight": 1.79
+        "weight": 1.81
       }
     ]
   },
@@ -329,8 +329,8 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1657,
-    "asOf": "Dec 21 2026",
+    "totalRows": 1658,
+    "asOf": "Dec 23 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

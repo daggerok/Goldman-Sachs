@@ -7,7 +7,7 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV102979/381430388/goldman-sachs-access-emerging-markets-usd-bond-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV102979/381430388/goldman-sachs-access-emerging-markets-usd-bond-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 21 2026",
+    "productPageAsOf": "Dec 22 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV102979/381430388/goldman-sachs-access-emerging-markets-usd-bond-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$39.62",
-    "value": 39.62,
-    "asOfDate": "Dec 21 2026"
+    "display": "$39.64",
+    "value": 39.64,
+    "asOfDate": "Dec 22 2026"
   },
   "marketPrice": {
-    "display": "$39.50",
-    "value": 39.5,
-    "asOfDate": "Dec 21 2026",
+    "display": "$39.59",
+    "value": 39.59,
+    "asOfDate": "Dec 22 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "-0.30%",
-    "value": -0.3,
-    "asOfDate": "Dec 21 2026",
+    "display": "-0.13%",
+    "value": -0.13,
+    "asOfDate": "Dec 22 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$31.70 M",
-    "value": 31700000,
-    "asOfDate": "Dec 21 2026",
+    "display": "$31.71 M",
+    "value": 31710000,
+    "asOfDate": "Dec 22 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 192,
-    "bidAskMidpoint": 39.51,
+    "bidAskMidpoint": 39.6,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 1,
@@ -86,8 +86,8 @@
       "mo1Text": "-0.76%",
       "mo3": -2.83,
       "mo3Text": "-2.83%",
-      "qtd": 1.07,
-      "qtdText": "1.07%",
+      "qtd": 1.36,
+      "qtdText": "1.36%",
       "ytd": -1.59,
       "ytdText": "-1.59%",
       "yr1": -1.23,
@@ -392,8 +392,8 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 21 2026",
-    "asOf": "Dec 21 2026",
+    "asOfDate": "Dec 22 2026",
+    "asOf": "Dec 22 2026",
     "top10Pct": 11.59,
     "rows": [
       {
@@ -410,7 +410,7 @@
       },
       {
         "name": "INDONESIAN GOVT 4.65% 20 SEP 2032",
-        "weight": 1.2
+        "weight": 1.21
       },
       {
         "name": "ARGENTINIAN GOVT 5% 09 JAN 2038",
@@ -426,7 +426,7 @@
       },
       {
         "name": "MEXICAN GOVT 4.5% 22 APR 2029",
-        "weight": 1.02
+        "weight": 1.01
       },
       {
         "name": "ROMANIAN GOVT 7.125% 17 JAN 2033 REGS",
@@ -456,8 +456,8 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1214,
-    "asOf": "Dec 21 2026",
+    "totalRows": 1215,
+    "asOf": "Dec 23 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

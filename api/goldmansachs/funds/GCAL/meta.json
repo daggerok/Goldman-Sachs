@@ -7,7 +7,7 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV105933/38149W564/goldman-sachs-dynamic-california-municipal-income-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV105933/38149W564/goldman-sachs-dynamic-california-municipal-income-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 21 2026",
+    "productPageAsOf": "Dec 22 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV105933/38149W564/goldman-sachs-dynamic-california-municipal-income-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$48.97",
-    "value": 48.97,
-    "asOfDate": "Dec 21 2026"
+    "display": "$48.76",
+    "value": 48.76,
+    "asOfDate": "Dec 22 2026"
   },
   "marketPrice": {
-    "display": "$48.94",
-    "value": 48.94,
-    "asOfDate": "Dec 21 2026",
+    "display": "$48.69",
+    "value": 48.69,
+    "asOfDate": "Dec 22 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "-0.06%",
-    "value": -0.06,
-    "asOfDate": "Dec 21 2026",
+    "display": "-0.14%",
+    "value": -0.14,
+    "asOfDate": "Dec 22 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$279.12 M",
-    "value": 279120000,
-    "asOfDate": "Dec 21 2026",
+    "display": "$277.93 M",
+    "value": 277930000,
+    "asOfDate": "Dec 22 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 452,
-    "bidAskMidpoint": 48.94,
+    "bidAskMidpoint": 48.7,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 60,
@@ -86,8 +86,8 @@
       "mo1Text": "0.33%",
       "mo3": -0.15,
       "mo3Text": "-0.15%",
-      "qtd": 1.35,
-      "qtdText": "1.35%",
+      "qtd": 0.79,
+      "qtdText": "0.79%",
       "ytd": 0.89,
       "ytdText": "0.89%",
       "yr1": 1.1,
@@ -294,8 +294,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 601,
-    "asOf": "Dec 21 2026",
+    "totalRows": 602,
+    "asOf": "Dec 23 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

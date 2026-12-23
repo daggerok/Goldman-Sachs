@@ -7,7 +7,7 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV109507/38149W432/goldman-sachs-technology-opportunities-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV109507/38149W432/goldman-sachs-technology-opportunities-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 21 2026",
+    "productPageAsOf": "Dec 22 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV109507/38149W432/goldman-sachs-technology-opportunities-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$44.13",
-    "value": 44.13,
-    "asOfDate": "Dec 21 2026"
+    "display": "$43.47",
+    "value": 43.47,
+    "asOfDate": "Dec 22 2026"
   },
   "marketPrice": {
-    "display": "$44.15",
-    "value": 44.15,
-    "asOfDate": "Dec 21 2026",
+    "display": "$43.48",
+    "value": 43.48,
+    "asOfDate": "Dec 22 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "0.05%",
-    "value": 0.05,
-    "asOfDate": "Dec 21 2026",
+    "display": "0.02%",
+    "value": 0.02,
+    "asOfDate": "Dec 22 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$643.91 M",
-    "value": 643910000,
-    "asOfDate": "Dec 21 2026",
+    "display": "$692.93 M",
+    "value": 692930000,
+    "asOfDate": "Dec 22 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 37,
-    "bidAskMidpoint": 44.14,
+    "bidAskMidpoint": 43.47,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 5,
@@ -86,8 +86,8 @@
       "mo1Text": "-6.60%",
       "mo3": -9.76,
       "mo3Text": "-9.76%",
-      "qtd": -10.28,
-      "qtdText": "-10.28%",
+      "qtd": -11.34,
+      "qtdText": "-11.34%",
       "ytd": 10.96,
       "ytdText": "10.96%",
       "yr1": 11.25,
@@ -168,49 +168,49 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 21 2026",
-    "asOf": "Dec 21 2026",
-    "top10Pct": 50.89,
+    "asOfDate": "Dec 22 2026",
+    "asOf": "Dec 22 2026",
+    "top10Pct": 50.98,
     "rows": [
       {
         "name": "Alphabet Inc",
-        "weight": 9.7
+        "weight": 9.85
       },
       {
         "name": "NVIDIA Corp",
-        "weight": 6.74
+        "weight": 6.53
       },
       {
         "name": "Amazon.com Inc",
-        "weight": 5.43
+        "weight": 5.58
       },
       {
         "name": "Meta Platforms Inc",
-        "weight": 4.86
+        "weight": 4.99
       },
       {
         "name": "Apple Inc",
-        "weight": 4.77
+        "weight": 4.84
       },
       {
         "name": "Advanced Micro Devices Inc",
-        "weight": 4.77
+        "weight": 4.56
       },
       {
         "name": "Microsoft Corp",
-        "weight": 4.33
+        "weight": 4.4
       },
       {
         "name": "Micron Technology Inc",
-        "weight": 3.49
+        "weight": 3.43
       },
       {
         "name": "Cisco Systems Inc",
-        "weight": 3.4
+        "weight": 3.43
       },
       {
         "name": "Texas Instruments Inc",
-        "weight": 3.4
+        "weight": 3.37
       }
     ]
   },
@@ -231,8 +231,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 261,
-    "asOf": "Dec 21 2026",
+    "totalRows": 262,
+    "asOf": "Dec 23 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

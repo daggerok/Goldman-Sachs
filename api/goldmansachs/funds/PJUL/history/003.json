@@ -2,7 +2,7 @@
   "ticker": "PJUL",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2103,
+  "totalRows": 2104,
   "headers": [
     "Date",
     "Close",
@@ -627,6 +627,12 @@
       "Close": "48.75",
       "Adj Close": "48.75",
       "Volume": "36800"
+    },
+    {
+      "Date": "Dec 23 2026",
+      "Close": "48.814998626708984",
+      "Adj Close": "48.81",
+      "Volume": "24828"
     }
   ]
 }

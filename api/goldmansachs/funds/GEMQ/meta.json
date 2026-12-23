@@ -7,7 +7,7 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV110439/38149W390/goldman-sachs-data-enhanced-emerging-markets-equity-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV110439/38149W390/goldman-sachs-data-enhanced-emerging-markets-equity-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 21 2026",
+    "productPageAsOf": "Dec 22 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV110439/38149W390/goldman-sachs-data-enhanced-emerging-markets-equity-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$21.08",
-    "value": 21.08,
-    "asOfDate": "Dec 21 2026"
+    "display": "$20.78",
+    "value": 20.78,
+    "asOfDate": "Dec 22 2026"
   },
   "marketPrice": {
-    "display": "$21.12",
-    "value": 21.12,
-    "asOfDate": "Dec 21 2026",
+    "display": "$20.83",
+    "value": 20.83,
+    "asOfDate": "Dec 22 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "0.18%",
-    "value": 0.18,
-    "asOfDate": "Dec 21 2026",
+    "display": "0.25%",
+    "value": 0.25,
+    "asOfDate": "Dec 22 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$8.43 M",
-    "value": 8430000,
-    "asOfDate": "Dec 21 2026",
+    "display": "$8.31 M",
+    "value": 8310000.000000001,
+    "asOfDate": "Dec 22 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 245,
-    "bidAskMidpoint": 21.12,
+    "bidAskMidpoint": 20.83,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 8,
@@ -163,21 +163,21 @@
     "rows": []
   },
   "topHoldings": {
-    "asOfDate": "Dec 21 2026",
-    "asOf": "Dec 21 2026",
-    "top10Pct": 38.87,
+    "asOfDate": "Dec 22 2026",
+    "asOf": "Dec 22 2026",
+    "top10Pct": 38.03,
     "rows": [
       {
         "name": "Taiwan Semiconductor Manufacturing Co Ltd",
-        "weight": 16.05
+        "weight": 15.72
       },
       {
         "name": "Samsung Electronics Co Ltd",
-        "weight": 7.36
+        "weight": 7.09
       },
       {
         "name": "SK hynix Inc",
-        "weight": 5.09
+        "weight": 4.83
       },
       {
         "name": "Tencent Holdings Ltd",
@@ -185,27 +185,27 @@
       },
       {
         "name": "Alibaba Group Holding Ltd",
-        "weight": 1.66
+        "weight": 1.61
       },
       {
         "name": "MediaTek Inc",
-        "weight": 1.55
+        "weight": 1.53
       },
       {
         "name": "China Construction Bank Corp",
-        "weight": 1.48
+        "weight": 1.51
       },
       {
         "name": "Industrial & Commercial Bank of China Ltd",
-        "weight": 1.17
+        "weight": 1.2
       },
       {
         "name": "Saudi National Bank",
-        "weight": 0.95
+        "weight": 0.97
       },
       {
         "name": "Saudi Arabian Oil Co",
-        "weight": 0.94
+        "weight": 0.95
       }
     ]
   },

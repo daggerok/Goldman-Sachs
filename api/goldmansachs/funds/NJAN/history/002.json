@@ -2,7 +2,7 @@
   "ticker": "NJAN",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1752,
+  "totalRows": 1753,
   "headers": [
     "Date",
     "Close",
@@ -4521,6 +4521,12 @@
       "Close": "60.09000015258789",
       "Adj Close": "60.09",
       "Volume": "3900"
+    },
+    {
+      "Date": "Dec 23 2026",
+      "Close": "59.9193000793457",
+      "Adj Close": "59.92",
+      "Volume": "2702"
     }
   ]
 }

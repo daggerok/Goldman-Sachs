@@ -7,7 +7,7 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV103404/38149W101/goldman-sachs-access-u-s-aggregate-bond-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV103404/38149W101/goldman-sachs-access-u-s-aggregate-bond-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 21 2026",
+    "productPageAsOf": "Dec 22 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV103404/38149W101/goldman-sachs-access-u-s-aggregate-bond-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
@@ -37,31 +37,31 @@
   "nav": {
     "display": "$39.62",
     "value": 39.62,
-    "asOfDate": "Dec 21 2026"
+    "asOfDate": "Dec 22 2026"
   },
   "marketPrice": {
-    "display": "$39.59",
-    "value": 39.59,
-    "asOfDate": "Dec 21 2026",
+    "display": "$39.58",
+    "value": 39.58,
+    "asOfDate": "Dec 22 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "-0.08%",
-    "value": -0.08,
-    "asOfDate": "Dec 21 2026",
+    "display": "-0.10%",
+    "value": -0.1,
+    "asOfDate": "Dec 22 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$556.62 M",
-    "value": 556620000,
-    "asOfDate": "Dec 21 2026",
+    "display": "$556.66 M",
+    "value": 556660000,
+    "asOfDate": "Dec 22 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 1437,
-    "bidAskMidpoint": 39.61,
+    "bidAskMidpoint": 39.59,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 49,
@@ -86,8 +86,8 @@
       "mo1Text": "0.05%",
       "mo3": -0.26,
       "mo3Text": "-0.26%",
-      "qtd": 1.88,
-      "qtdText": "1.88%",
+      "qtd": 1.93,
+      "qtdText": "1.93%",
       "ytd": -0.55,
       "ytdText": "-0.55%",
       "yr1": -0.76,
@@ -456,49 +456,49 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 21 2026",
-    "asOf": "Dec 21 2026",
-    "top10Pct": 14.88,
+    "asOfDate": "Dec 22 2026",
+    "asOf": "Dec 22 2026",
+    "top10Pct": 14.56,
     "rows": [
       {
         "name": "US GOVT 0.75% 31 JAN 2028",
-        "weight": 2.57
+        "weight": 2.52
       },
       {
         "name": "US GOVT 3.75% 15 APR 2028",
-        "weight": 2.2
+        "weight": 2.15
       },
       {
         "name": "FNCL 5.50 01/27 TBA",
-        "weight": 1.92
+        "weight": 1.87
       },
       {
         "name": "FNCL 5.00 01/27 TBA",
-        "weight": 1.69
+        "weight": 1.66
       },
       {
         "name": "US GOVT 4.875% 15 OCT 2029",
-        "weight": 1.29
+        "weight": 1.26
       },
       {
         "name": "FNCL SD7543",
-        "weight": 1.24
+        "weight": 1.22
       },
       {
         "name": "FNCL SD2903",
-        "weight": 1.03
+        "weight": 1.01
       },
       {
         "name": "G2SF 5.00 01/27 TBA",
-        "weight": 1.02
+        "weight": 0.99
       },
       {
         "name": "US GOVT 3.75% 31 DEC 2028",
-        "weight": 0.98
+        "weight": 0.96
       },
       {
         "name": "US GOVT 4% 31 OCT 2029",
-        "weight": 0.94
+        "weight": 0.92
       }
     ]
   },
@@ -525,8 +525,8 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1573,
-    "asOf": "Dec 21 2026",
+    "totalRows": 1574,
+    "asOf": "Dec 23 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

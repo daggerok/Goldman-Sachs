@@ -7,7 +7,7 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV105931/38149W572/goldman-sachs-ultra-short-municipal-income-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV105931/38149W572/goldman-sachs-ultra-short-municipal-income-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 21 2026",
+    "productPageAsOf": "Dec 22 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV105931/38149W572/goldman-sachs-ultra-short-municipal-income-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$50.33",
-    "value": 50.33,
-    "asOfDate": "Dec 21 2026"
+    "display": "$50.32",
+    "value": 50.32,
+    "asOfDate": "Dec 22 2026"
   },
   "marketPrice": {
-    "display": "$50.36",
-    "value": 50.36,
-    "asOfDate": "Dec 21 2026",
+    "display": "$50.35",
+    "value": 50.35,
+    "asOfDate": "Dec 22 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
     "display": "0.06%",
     "value": 0.06,
-    "asOfDate": "Dec 21 2026",
+    "asOfDate": "Dec 22 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$115.76 M",
-    "value": 115760000,
-    "asOfDate": "Dec 21 2026",
+    "display": "$111.97 M",
+    "value": 111970000,
+    "asOfDate": "Dec 22 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
-    "publishedTotalHoldings": 197,
-    "bidAskMidpoint": 50.36,
+    "publishedTotalHoldings": 194,
+    "bidAskMidpoint": 50.35,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 37,
@@ -86,8 +86,8 @@
       "mo1Text": "0.14%",
       "mo3": 0.67,
       "mo3Text": "0.67%",
-      "qtd": 0.98,
-      "qtdText": "0.98%",
+      "qtd": 1,
+      "qtdText": "1.00%",
       "ytd": 2.49,
       "ytdText": "2.49%",
       "yr1": 2.76,
@@ -286,15 +286,15 @@
     "asOf": "Dec 22 2026",
     "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-22)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
-    "publishedTotalHoldings": 197
+    "publishedTotalHoldings": 194
   },
   "history": {
     "pages": [
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 605,
-    "asOf": "Dec 21 2026",
+    "totalRows": 606,
+    "asOf": "Dec 23 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

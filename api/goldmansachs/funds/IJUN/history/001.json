@@ -2,7 +2,7 @@
   "ticker": "IJUN",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 641,
+  "totalRows": 642,
   "headers": [
     "Date",
     "Close",
@@ -3855,6 +3855,12 @@
       "Close": "30.530000686645508",
       "Adj Close": "30.53",
       "Volume": "800"
+    },
+    {
+      "Date": "Dec 23 2026",
+      "Close": "30.67009925842285",
+      "Adj Close": "30.67",
+      "Volume": "3332"
     }
   ]
 }

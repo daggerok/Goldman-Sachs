@@ -7,7 +7,7 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV102748/381430479/goldman-sachs-access-investment-grade-corporate-bond-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV102748/381430479/goldman-sachs-access-investment-grade-corporate-bond-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 21 2026",
+    "productPageAsOf": "Dec 22 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV102748/381430479/goldman-sachs-access-investment-grade-corporate-bond-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$43.89",
-    "value": 43.89,
-    "asOfDate": "Dec 21 2026"
+    "display": "$43.88",
+    "value": 43.88,
+    "asOfDate": "Dec 22 2026"
   },
   "marketPrice": {
-    "display": "$43.90",
-    "value": 43.9,
-    "asOfDate": "Dec 21 2026",
+    "display": "$43.87",
+    "value": 43.87,
+    "asOfDate": "Dec 22 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "0.01%",
-    "value": 0.01,
-    "asOfDate": "Dec 21 2026",
+    "display": "-0.02%",
+    "value": -0.02,
+    "asOfDate": "Dec 22 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
     "display": "$1.07 B",
-    "value": 1066480000,
-    "asOfDate": "Dec 21 2026",
+    "value": 1066180000.0000001,
+    "asOfDate": "Dec 22 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 2789,
-    "bidAskMidpoint": 43.9,
+    "bidAskMidpoint": 43.88,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 24,
@@ -86,8 +86,8 @@
       "mo1Text": "-0.01%",
       "mo3": -0.61,
       "mo3Text": "-0.61%",
-      "qtd": 1.88,
-      "qtdText": "1.88%",
+      "qtd": 1.76,
+      "qtdText": "1.76%",
       "ytd": -0.85,
       "ytdText": "-0.85%",
       "yr1": -1.1,
@@ -612,8 +612,8 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 21 2026",
-    "asOf": "Dec 21 2026",
+    "asOfDate": "Dec 22 2026",
+    "asOf": "Dec 22 2026",
     "top10Pct": 2.05,
     "rows": [
       {
@@ -688,8 +688,8 @@
       "history/003.json"
     ],
     "pageSize": 1000,
-    "totalRows": 2398,
-    "asOf": "Dec 21 2026",
+    "totalRows": 2399,
+    "asOf": "Dec 23 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

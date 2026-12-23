@@ -7,7 +7,7 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV109510/38149W440/goldman-sachs-growth-opportunities-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV109510/38149W440/goldman-sachs-growth-opportunities-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 21 2026",
+    "productPageAsOf": "Dec 22 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV109510/38149W440/goldman-sachs-growth-opportunities-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$39.43",
-    "value": 39.43,
-    "asOfDate": "Dec 21 2026"
+    "display": "$38.87",
+    "value": 38.87,
+    "asOfDate": "Dec 22 2026"
   },
   "marketPrice": {
-    "display": "$39.44",
-    "value": 39.44,
-    "asOfDate": "Dec 21 2026",
+    "display": "$38.87",
+    "value": 38.87,
+    "asOfDate": "Dec 22 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
     "display": "0.01%",
     "value": 0.01,
-    "asOfDate": "Dec 21 2026",
+    "asOfDate": "Dec 22 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$170.53 M",
-    "value": 170530000,
-    "asOfDate": "Dec 21 2026",
+    "display": "$163.83 M",
+    "value": 163830000,
+    "asOfDate": "Dec 22 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 54,
-    "bidAskMidpoint": 39.44,
+    "bidAskMidpoint": 38.86,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 28,
@@ -69,8 +69,8 @@
     "discountDays": 34
   },
   "yields": {
-    "dividendYield": 5.34,
-    "dividendYieldText": "5.34%",
+    "dividendYield": 5.42,
+    "dividendYieldText": "5.42%",
     "dividendYieldBasis": "indicated",
     "dividendYieldKind": "indicated (latest distribution x inferred payments per year / NAV)",
     "distributionRate": null,
@@ -81,25 +81,25 @@
   "returns": {
     "derivedFrom": "estimated from Yahoo Finance adjusted market-price closes (chart API), not official Goldman Sachs NAV returns; performanceAsOf is the last close date",
     "monthEnd": {
-      "asOfDate": "Dec 21 2026",
-      "mo1": 14.25,
-      "mo1Text": "14.25%",
+      "asOfDate": "Dec 23 2026",
+      "mo1": 4.99,
+      "mo1Text": "4.99%",
       "mo3": null,
       "mo3Text": "—",
-      "qtd": -8.77,
-      "qtdText": "-8.77%",
-      "ytd": 3.71,
-      "ytdText": "3.71%",
-      "yr1": 3.76,
-      "yr1Text": "3.76%",
+      "qtd": -9.55,
+      "qtdText": "-9.55%",
+      "ytd": 2.81,
+      "ytdText": "2.81%",
+      "yr1": 2.2,
+      "yr1Text": "2.20%",
       "yr3": null,
       "yr3Text": "—",
       "yr5": null,
       "yr5Text": "—",
       "yr10": null,
       "yr10Text": "—",
-      "sinceInception": 4.67,
-      "sinceInceptionText": "4.67%"
+      "sinceInception": 3.83,
+      "sinceInceptionText": "3.83%"
     },
     "quarterEnd": {
       "asOfDate": "Sep 30 2026",
@@ -150,49 +150,49 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 21 2026",
-    "asOf": "Dec 21 2026",
-    "top10Pct": 48.69,
+    "asOfDate": "Dec 22 2026",
+    "asOf": "Dec 22 2026",
+    "top10Pct": 47.96,
     "rows": [
       {
         "name": "Alphabet Inc",
-        "weight": 9.3
+        "weight": 9.2
       },
       {
         "name": "NVIDIA Corp",
-        "weight": 7.84
+        "weight": 7.38
       },
       {
         "name": "Microsoft Corp",
-        "weight": 5.89
+        "weight": 5.98
       },
       {
         "name": "Meta Platforms Inc",
-        "weight": 5.69
+        "weight": 5.77
       },
       {
         "name": "Advanced Micro Devices Inc",
-        "weight": 4.53
+        "weight": 4.32
       },
       {
         "name": "Micron Technology Inc",
-        "weight": 3.6
+        "weight": 3.45
       },
       {
         "name": "Broadcom Inc",
-        "weight": 3.28
+        "weight": 3.23
       },
       {
         "name": "Eli Lilly & Co",
-        "weight": 3.22
+        "weight": 3.16
       },
       {
         "name": "Mastercard Inc",
-        "weight": 2.71
+        "weight": 2.8
       },
       {
         "name": "Palo Alto Networks Inc",
-        "weight": 2.63
+        "weight": 2.67
       }
     ]
   },
@@ -213,8 +213,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 275,
-    "asOf": "Dec 21 2026",
+    "totalRows": 276,
+    "asOf": "Dec 23 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

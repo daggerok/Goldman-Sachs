@@ -7,7 +7,7 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV110834/38149W366/goldman-sachs-securitized-income-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV110834/38149W366/goldman-sachs-securitized-income-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 21 2026",
+    "productPageAsOf": "Dec 22 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV110834/38149W366/goldman-sachs-securitized-income-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$50.26",
-    "value": 50.26,
-    "asOfDate": "Dec 21 2026"
+    "display": "$50.28",
+    "value": 50.28,
+    "asOfDate": "Dec 22 2026"
   },
   "marketPrice": {
-    "display": "$50.30",
-    "value": 50.3,
-    "asOfDate": "Dec 21 2026",
+    "display": "$50.32",
+    "value": 50.32,
+    "asOfDate": "Dec 22 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
     "display": "0.08%",
     "value": 0.08,
-    "asOfDate": "Dec 21 2026",
+    "asOfDate": "Dec 22 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$20.10 M",
-    "value": 20100000,
-    "asOfDate": "Dec 21 2026",
+    "display": "$20.11 M",
+    "value": 20110000,
+    "asOfDate": "Dec 22 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 108,
-    "bidAskMidpoint": 50.3,
+    "bidAskMidpoint": 50.32,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": null,
@@ -81,7 +81,7 @@
   "returns": {
     "derivedFrom": "estimated from Yahoo Finance adjusted market-price closes (chart API), not official Goldman Sachs NAV returns; performanceAsOf is the last close date",
     "monthEnd": {
-      "asOfDate": "Dec 21 2026",
+      "asOfDate": "Dec 23 2026",
       "mo1": null,
       "mo1Text": "—",
       "mo3": null,
@@ -127,13 +127,13 @@
     "rows": []
   },
   "topHoldings": {
-    "asOfDate": "Dec 21 2026",
-    "asOf": "Dec 21 2026",
-    "top10Pct": 15.78,
+    "asOfDate": "Dec 22 2026",
+    "asOf": "Dec 22 2026",
+    "top10Pct": 15.77,
     "rows": [
       {
         "name": "CEDAR FUNDING VI AR3 2025-6A FRN 20 APR 2034 144A",
-        "weight": 2.34
+        "weight": 2.33
       },
       {
         "name": "CIFC FUNDING 2021- AR 2025-7A FRN 23 JAN 2035 144A",
@@ -190,8 +190,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 18,
-    "asOf": "Dec 21 2026",
+    "totalRows": 19,
+    "asOf": "Dec 23 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }
