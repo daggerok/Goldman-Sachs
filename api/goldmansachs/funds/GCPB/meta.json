@@ -13,7 +13,7 @@
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GCPB",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-21)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-22)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -86,8 +86,8 @@
       "mo1Text": "0.13%",
       "mo3": -0.6,
       "mo3Text": "-0.60%",
-      "qtd": 2,
-      "qtdText": "2.00%",
+      "qtd": 2.05,
+      "qtdText": "2.05%",
       "ytd": -1.01,
       "ytdText": "-1.01%",
       "yr1": -1.03,
@@ -268,10 +268,10 @@
       "holdings/002.json"
     ],
     "pageSize": 250,
-    "totalRows": 405,
-    "asOfDate": "2026-12-21",
-    "asOf": "Dec 21 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-21)",
+    "totalRows": 407,
+    "asOfDate": "2026-12-22",
+    "asOf": "Dec 22 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-22)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
     "publishedTotalHoldings": 375
   },
@@ -280,8 +280,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 95,
-    "asOf": "Dec 22 2026",
+    "totalRows": 94,
+    "asOf": "Dec 21 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }
