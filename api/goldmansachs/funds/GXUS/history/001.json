@@ -2,7 +2,7 @@
   "ticker": "GXUS",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 886,
+  "totalRows": 887,
   "headers": [
     "Date",
     "Close",
@@ -5321,10 +5321,16 @@
       "Volume": "3700"
     },
     {
+      "Date": "Dec 22 2026",
+      "Close": "57.65999984741211",
+      "Adj Close": "57.66",
+      "Volume": "60900"
+    },
+    {
       "Date": "Dec 23 2026",
-      "Close": "57.820499420166016",
+      "Close": "57.82099914550781",
       "Adj Close": "57.82",
-      "Volume": "4119"
+      "Volume": "4100"
     }
   ]
 }

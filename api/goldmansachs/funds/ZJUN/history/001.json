@@ -2,7 +2,7 @@
   "ticker": "ZJUN",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 393,
+  "totalRows": 394,
   "headers": [
     "Date",
     "Close",
@@ -2363,10 +2363,16 @@
       "Volume": "15400"
     },
     {
+      "Date": "Dec 22 2026",
+      "Close": "27.42300033569336",
+      "Adj Close": "27.42",
+      "Volume": "24100"
+    },
+    {
       "Date": "Dec 23 2026",
       "Close": "27.485000610351562",
       "Adj Close": "27.49",
-      "Volume": "106739"
+      "Volume": "106700"
     }
   ]
 }

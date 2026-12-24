@@ -2,7 +2,7 @@
   "ticker": "DDFM",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 206,
+  "totalRows": 207,
   "headers": [
     "Date",
     "Close",
@@ -1241,10 +1241,16 @@
       "Volume": "400"
     },
     {
+      "Date": "Dec 22 2026",
+      "Close": "20.15999984741211",
+      "Adj Close": "20.16",
+      "Volume": "700"
+    },
+    {
       "Date": "Dec 23 2026",
-      "Close": "20.2189998626709",
+      "Close": "20.219999313354492",
       "Adj Close": "20.22",
-      "Volume": "712"
+      "Volume": "700"
     }
   ]
 }

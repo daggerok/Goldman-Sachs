@@ -2,7 +2,7 @@
   "ticker": "NAUG",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 601,
+  "totalRows": 602,
   "headers": [
     "Date",
     "Close",
@@ -3611,10 +3611,16 @@
       "Volume": "6000"
     },
     {
+      "Date": "Dec 22 2026",
+      "Close": "31.940000534057617",
+      "Adj Close": "31.94",
+      "Volume": "4800"
+    },
+    {
       "Date": "Dec 23 2026",
       "Close": "32.16999816894531",
       "Adj Close": "32.17",
-      "Volume": "2957"
+      "Volume": "3000"
     }
   ]
 }

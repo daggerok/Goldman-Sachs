@@ -2,7 +2,7 @@
   "ticker": "BFRZ",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 406,
+  "totalRows": 407,
   "headers": [
     "Date",
     "Close",
@@ -2441,10 +2441,16 @@
       "Volume": "84000"
     },
     {
+      "Date": "Dec 22 2026",
+      "Close": "26.579999923706055",
+      "Adj Close": "26.58",
+      "Volume": "73000"
+    },
+    {
       "Date": "Dec 23 2026",
       "Close": "26.530000686645508",
       "Adj Close": "26.53",
-      "Volume": "45896"
+      "Volume": "45900"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "ISEP",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 830,
+  "totalRows": 831,
   "headers": [
     "Date",
     "Close",
@@ -4985,10 +4985,16 @@
       "Volume": "2100"
     },
     {
+      "Date": "Dec 22 2026",
+      "Close": "34.30500030517578",
+      "Adj Close": "34.31",
+      "Volume": "1200"
+    },
+    {
       "Date": "Dec 23 2026",
       "Close": "34.34000015258789",
       "Adj Close": "34.34",
-      "Volume": "4881"
+      "Volume": "4900"
     }
   ]
 }

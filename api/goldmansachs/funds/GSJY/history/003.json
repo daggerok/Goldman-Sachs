@@ -2,7 +2,7 @@
   "ticker": "GSJY",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2717,
+  "totalRows": 2718,
   "headers": [
     "Date",
     "Close",
@@ -4307,10 +4307,16 @@
       "Volume": "9100"
     },
     {
+      "Date": "Dec 22 2026",
+      "Close": "51.0369987487793",
+      "Adj Close": "51.04",
+      "Volume": "4000"
+    },
+    {
       "Date": "Dec 23 2026",
-      "Close": "50.554901123046875",
+      "Close": "50.55500030517578",
       "Adj Close": "50.55",
-      "Volume": "4075"
+      "Volume": "4100"
     }
   ]
 }

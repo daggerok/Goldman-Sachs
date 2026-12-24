@@ -69,10 +69,10 @@
     "discountDays": 20
   },
   "yields": {
-    "dividendYield": 0.21,
-    "dividendYieldText": "0.21%",
+    "dividendYield": 0.23,
+    "dividendYieldText": "0.23%",
     "dividendYieldBasis": "indicated",
-    "dividendYieldKind": "indicated (latest distribution x inferred payments per year / NAV)",
+    "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
     "distributionRate": null,
     "secYield": null,
     "secYieldText": "—",
@@ -292,7 +292,7 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1033,
+    "totalRows": 1034,
     "asOf": "Dec 23 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }

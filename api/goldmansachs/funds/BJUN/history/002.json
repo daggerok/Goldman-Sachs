@@ -2,7 +2,7 @@
   "ticker": "BJUN",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1900,
+  "totalRows": 1901,
   "headers": [
     "Date",
     "Close",
@@ -5405,10 +5405,16 @@
       "Volume": "3800"
     },
     {
+      "Date": "Dec 22 2026",
+      "Close": "48.08000183105469",
+      "Adj Close": "48.08",
+      "Volume": "166200"
+    },
+    {
       "Date": "Dec 23 2026",
       "Close": "48.349998474121094",
       "Adj Close": "48.35",
-      "Volume": "5702"
+      "Volume": "5700"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "IBUF",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 623,
+  "totalRows": 624,
   "headers": [
     "Date",
     "Close",
@@ -3743,10 +3743,16 @@
       "Volume": "22000"
     },
     {
+      "Date": "Dec 22 2026",
+      "Close": "31.270000457763672",
+      "Adj Close": "31.27",
+      "Volume": "9700"
+    },
+    {
       "Date": "Dec 23 2026",
       "Close": "31.264999389648438",
       "Adj Close": "31.26",
-      "Volume": "19534"
+      "Volume": "19500"
     }
   ]
 }

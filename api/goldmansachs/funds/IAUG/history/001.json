@@ -2,7 +2,7 @@
   "ticker": "IAUG",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 601,
+  "totalRows": 602,
   "headers": [
     "Date",
     "Close",
@@ -3611,10 +3611,16 @@
       "Volume": "1000"
     },
     {
+      "Date": "Dec 22 2026",
+      "Close": "29.68600082397461",
+      "Adj Close": "29.69",
+      "Volume": "1200"
+    },
+    {
       "Date": "Dec 23 2026",
-      "Close": "29.780500411987305",
+      "Close": "29.7810001373291",
       "Adj Close": "29.78",
-      "Volume": "14903"
+      "Volume": "14900"
     }
   ]
 }

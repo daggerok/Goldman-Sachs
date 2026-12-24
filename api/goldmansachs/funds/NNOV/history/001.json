@@ -2,7 +2,7 @@
   "ticker": "NNOV",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 536,
+  "totalRows": 537,
   "headers": [
     "Date",
     "Close",
@@ -3221,10 +3221,16 @@
       "Volume": "27500"
     },
     {
+      "Date": "Dec 22 2026",
+      "Close": "31.045000076293945",
+      "Adj Close": "31.05",
+      "Volume": "15800"
+    },
+    {
       "Date": "Dec 23 2026",
       "Close": "31.290000915527344",
       "Adj Close": "31.29",
-      "Volume": "7462"
+      "Volume": "7500"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "DDFN",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 286,
+  "totalRows": 287,
   "headers": [
     "Date",
     "Close",
@@ -1721,10 +1721,16 @@
       "Volume": "6300"
     },
     {
+      "Date": "Dec 22 2026",
+      "Close": "20.65999984741211",
+      "Adj Close": "20.66",
+      "Volume": "9000"
+    },
+    {
       "Date": "Dec 23 2026",
       "Close": "20.719999313354492",
       "Adj Close": "20.72",
-      "Volume": "4817"
+      "Volume": "4800"
     }
   ]
 }

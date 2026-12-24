@@ -2,7 +2,7 @@
   "ticker": "TJUL",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 863,
+  "totalRows": 864,
   "headers": [
     "Date",
     "Close",
@@ -5183,10 +5183,16 @@
       "Volume": "5700"
     },
     {
+      "Date": "Dec 22 2026",
+      "Close": "30.770000457763672",
+      "Adj Close": "30.77",
+      "Volume": "11000"
+    },
+    {
       "Date": "Dec 23 2026",
       "Close": "30.850000381469727",
       "Adj Close": "30.85",
-      "Volume": "8165"
+      "Volume": "8200"
     }
   ]
 }

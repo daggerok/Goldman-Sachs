@@ -2,7 +2,7 @@
   "ticker": "GVIP",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2541,
+  "totalRows": 2542,
   "headers": [
     "Date",
     "Close",
@@ -3251,10 +3251,16 @@
       "Volume": "10500"
     },
     {
+      "Date": "Dec 22 2026",
+      "Close": "156.59800720214844",
+      "Adj Close": "156.6",
+      "Volume": "5600"
+    },
+    {
       "Date": "Dec 23 2026",
       "Close": "158.3260040283203",
       "Adj Close": "158.33",
-      "Volume": "24910"
+      "Volume": "24900"
     }
   ]
 }

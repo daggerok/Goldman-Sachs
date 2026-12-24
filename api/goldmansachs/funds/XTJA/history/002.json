@@ -2,7 +2,7 @@
   "ticker": "XTJA",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1248,
+  "totalRows": 1249,
   "headers": [
     "Date",
     "Close",
@@ -1493,10 +1493,16 @@
       "Volume": "100"
     },
     {
+      "Date": "Dec 22 2026",
+      "Close": "35.902000427246094",
+      "Adj Close": "35.9",
+      "Volume": "200"
+    },
+    {
       "Date": "Dec 23 2026",
-      "Close": "36.089698791503906",
+      "Close": "36.09000015258789",
       "Adj Close": "36.09",
-      "Volume": "156"
+      "Volume": "200"
     }
   ]
 }

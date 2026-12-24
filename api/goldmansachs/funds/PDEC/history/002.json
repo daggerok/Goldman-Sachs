@@ -2,7 +2,7 @@
   "ticker": "PDEC",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1774,
+  "totalRows": 1775,
   "headers": [
     "Date",
     "Close",
@@ -4649,10 +4649,16 @@
       "Volume": "721900"
     },
     {
+      "Date": "Dec 22 2026",
+      "Close": "46",
+      "Adj Close": "46",
+      "Volume": "252600"
+    },
+    {
       "Date": "Dec 23 2026",
       "Close": "46.22999954223633",
       "Adj Close": "46.23",
-      "Volume": "73945"
+      "Volume": "73900"
     }
   ]
 }

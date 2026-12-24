@@ -2,7 +2,7 @@
   "ticker": "IJUL",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1881,
+  "totalRows": 1882,
   "headers": [
     "Date",
     "Close",
@@ -5291,10 +5291,16 @@
       "Volume": "4200"
     },
     {
+      "Date": "Dec 22 2026",
+      "Close": "35.29999923706055",
+      "Adj Close": "35.3",
+      "Volume": "15400"
+    },
+    {
       "Date": "Dec 23 2026",
-      "Close": "35.389198303222656",
+      "Close": "35.388999938964844",
       "Adj Close": "35.39",
-      "Volume": "8919"
+      "Volume": "8900"
     }
   ]
 }

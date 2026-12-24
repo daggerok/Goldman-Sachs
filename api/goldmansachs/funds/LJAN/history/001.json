@@ -2,7 +2,7 @@
   "ticker": "LJAN",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 747,
+  "totalRows": 748,
   "headers": [
     "Date",
     "Close",
@@ -4487,10 +4487,16 @@
       "Volume": "34700"
     },
     {
+      "Date": "Dec 22 2026",
+      "Close": "24.690000534057617",
+      "Adj Close": "24.69",
+      "Volume": "3700"
+    },
+    {
       "Date": "Dec 23 2026",
       "Close": "24.735000610351562",
       "Adj Close": "24.74",
-      "Volume": "7219"
+      "Volume": "7200"
     }
   ]
 }

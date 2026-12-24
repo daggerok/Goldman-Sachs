@@ -2,7 +2,7 @@
   "ticker": "PAUG",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1856,
+  "totalRows": 1857,
   "headers": [
     "Date",
     "Close",
@@ -5141,10 +5141,16 @@
       "Volume": "10700"
     },
     {
+      "Date": "Dec 22 2026",
+      "Close": "45.8650016784668",
+      "Adj Close": "45.87",
+      "Volume": "12300"
+    },
+    {
       "Date": "Dec 23 2026",
       "Close": "46.060001373291016",
       "Adj Close": "46.06",
-      "Volume": "25010"
+      "Volume": "25000"
     }
   ]
 }

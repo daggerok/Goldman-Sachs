@@ -2,7 +2,7 @@
   "ticker": "GSIE",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2795,
+  "totalRows": 2796,
   "headers": [
     "Date",
     "Close",
@@ -4775,10 +4775,16 @@
       "Volume": "740100"
     },
     {
+      "Date": "Dec 22 2026",
+      "Close": "44.290000915527344",
+      "Adj Close": "44.29",
+      "Volume": "937700"
+    },
+    {
       "Date": "Dec 23 2026",
       "Close": "44.349998474121094",
       "Adj Close": "44.35",
-      "Volume": "525869"
+      "Volume": "525900"
     }
   ]
 }

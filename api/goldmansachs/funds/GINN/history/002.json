@@ -2,7 +2,7 @@
   "ticker": "GINN",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1537,
+  "totalRows": 1538,
   "headers": [
     "Date",
     "Close",
@@ -3227,10 +3227,16 @@
       "Volume": "1600"
     },
     {
+      "Date": "Dec 22 2026",
+      "Close": "78.36399841308594",
+      "Adj Close": "78.36",
+      "Volume": "1800"
+    },
+    {
       "Date": "Dec 23 2026",
-      "Close": "78.5342025756836",
+      "Close": "78.53399658203125",
       "Adj Close": "78.53",
-      "Volume": "523"
+      "Volume": "500"
     }
   ]
 }

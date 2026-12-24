@@ -2,7 +2,7 @@
   "ticker": "BMAY",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1670,
+  "totalRows": 1671,
   "headers": [
     "Date",
     "Close",
@@ -4025,10 +4025,16 @@
       "Volume": "300"
     },
     {
+      "Date": "Dec 22 2026",
+      "Close": "47.176998138427734",
+      "Adj Close": "47.18",
+      "Volume": "1300"
+    },
+    {
       "Date": "Dec 23 2026",
-      "Close": "47.46049880981445",
+      "Close": "47.46099853515625",
       "Adj Close": "47.46",
-      "Volume": "3537"
+      "Volume": "3500"
     }
   ]
 }

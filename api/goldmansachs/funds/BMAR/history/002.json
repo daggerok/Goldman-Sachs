@@ -2,7 +2,7 @@
   "ticker": "BMAR",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1713,
+  "totalRows": 1714,
   "headers": [
     "Date",
     "Close",
@@ -4283,10 +4283,16 @@
       "Volume": "2400"
     },
     {
+      "Date": "Dec 22 2026",
+      "Close": "57.61800003051758",
+      "Adj Close": "57.62",
+      "Volume": "2500"
+    },
+    {
       "Date": "Dec 23 2026",
       "Close": "58.0099983215332",
       "Adj Close": "58.01",
-      "Volume": "567"
+      "Volume": "600"
     }
   ]
 }
