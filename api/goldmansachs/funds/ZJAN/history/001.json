@@ -2,7 +2,7 @@
   "ticker": "ZJAN",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 496,
+  "totalRows": 497,
   "headers": [
     "Date",
     "Close",
@@ -2985,6 +2985,12 @@
       "Close": "28.790000915527344",
       "Adj Close": "28.79",
       "Volume": "43700"
+    },
+    {
+      "Date": "Dec 24 2026",
+      "Close": "28.8799991607666",
+      "Adj Close": "28.88",
+      "Volume": "10219"
     }
   ]
 }

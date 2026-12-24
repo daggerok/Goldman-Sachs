@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV110834/38149W366/goldman-sachs-securitized-income-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV110834/38149W366/goldman-sachs-securitized-income-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 22 2026",
+    "productPageAsOf": "Dec 23 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV110834/38149W366/goldman-sachs-securitized-income-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GSCZ",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-22)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-23)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "not available",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,32 +35,32 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$50.28",
-    "value": 50.28,
-    "asOfDate": "Dec 22 2026"
+    "display": "$50.30",
+    "value": 50.3,
+    "asOfDate": "Dec 23 2026"
   },
   "marketPrice": {
     "display": "$50.32",
     "value": 50.32,
-    "asOfDate": "Dec 22 2026",
+    "asOfDate": "Dec 23 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "0.08%",
-    "value": 0.08,
-    "asOfDate": "Dec 22 2026",
+    "display": "0.04%",
+    "value": 0.04,
+    "asOfDate": "Dec 23 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$20.11 M",
-    "value": 20110000,
-    "asOfDate": "Dec 22 2026",
+    "display": "$20.12 M",
+    "value": 20120000,
+    "asOfDate": "Dec 23 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
-    "publishedTotalHoldings": 108,
+    "publishedTotalHoldings": 107,
     "bidAskMidpoint": 50.32,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
@@ -127,13 +127,13 @@
     "rows": []
   },
   "topHoldings": {
-    "asOfDate": "Dec 22 2026",
-    "asOf": "Dec 22 2026",
-    "top10Pct": 15.77,
+    "asOfDate": "Dec 23 2026",
+    "asOf": "Dec 23 2026",
+    "top10Pct": 15.78,
     "rows": [
       {
         "name": "CEDAR FUNDING VI AR3 2025-6A FRN 20 APR 2034 144A",
-        "weight": 2.33
+        "weight": 2.34
       },
       {
         "name": "CIFC FUNDING 2021- AR 2025-7A FRN 23 JAN 2035 144A",
@@ -178,12 +178,12 @@
       "holdings/001.json"
     ],
     "pageSize": 250,
-    "totalRows": 115,
-    "asOfDate": "2026-12-22",
-    "asOf": "Dec 22 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-22)",
+    "totalRows": 114,
+    "asOfDate": "2026-12-23",
+    "asOf": "Dec 23 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-23)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
-    "publishedTotalHoldings": 108
+    "publishedTotalHoldings": 107
   },
   "history": {
     "pages": [

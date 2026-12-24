@@ -2,7 +2,7 @@
   "ticker": "IOCT",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1313,
+  "totalRows": 1314,
   "headers": [
     "Date",
     "Close",
@@ -1887,6 +1887,12 @@
       "Close": "37.06999969482422",
       "Adj Close": "37.07",
       "Volume": "6200"
+    },
+    {
+      "Date": "Dec 24 2026",
+      "Close": "37.349998474121094",
+      "Adj Close": "37.35",
+      "Volume": "3437"
     }
   ]
 }

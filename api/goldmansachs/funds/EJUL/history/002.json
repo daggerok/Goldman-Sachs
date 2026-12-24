@@ -2,7 +2,7 @@
   "ticker": "EJUL",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1882,
+  "totalRows": 1883,
   "headers": [
     "Date",
     "Close",
@@ -5301,6 +5301,12 @@
       "Close": "28.739999771118164",
       "Adj Close": "28.74",
       "Volume": "25300"
+    },
+    {
+      "Date": "Dec 24 2026",
+      "Close": "28.83099937438965",
+      "Adj Close": "28.83",
+      "Volume": "3906"
     }
   ]
 }

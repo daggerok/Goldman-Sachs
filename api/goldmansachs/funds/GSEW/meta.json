@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV102787/381430438/goldman-sachs-equal-weight-u-s-large-cap-equity-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV102787/381430438/goldman-sachs-equal-weight-u-s-large-cap-equity-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 22 2026",
+    "productPageAsOf": "Dec 23 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV102787/381430438/goldman-sachs-equal-weight-u-s-large-cap-equity-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GSEW",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-22)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-23)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$95.91",
-    "value": 95.91,
-    "asOfDate": "Dec 22 2026"
+    "display": "$96.23",
+    "value": 96.23,
+    "asOfDate": "Dec 23 2026"
   },
   "marketPrice": {
-    "display": "$95.96",
-    "value": 95.96,
-    "asOfDate": "Dec 22 2026",
+    "display": "$96.22",
+    "value": 96.22,
+    "asOfDate": "Dec 23 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "0.05%",
-    "value": 0.05,
-    "asOfDate": "Dec 22 2026",
+    "display": "-0.01%",
+    "value": -0.01,
+    "asOfDate": "Dec 23 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
     "display": "$2.30 B",
-    "value": 2297140000,
-    "asOfDate": "Dec 22 2026",
+    "value": 2304660000,
+    "asOfDate": "Dec 23 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 495,
-    "bidAskMidpoint": 95.94,
+    "bidAskMidpoint": 96.24,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 48,
@@ -86,8 +86,8 @@
       "mo1Text": "-0.42%",
       "mo3": -0.78,
       "mo3Text": "-0.78%",
-      "qtd": 3.13,
-      "qtdText": "3.13%",
+      "qtd": 3.97,
+      "qtdText": "3.97%",
       "ytd": 14.17,
       "ytdText": "14.17%",
       "yr1": 14.64,
@@ -304,13 +304,17 @@
       [
         "09/24/2026",
         "0.3828"
+      ],
+      [
+        "12/23/2026",
+        "0.4252"
       ]
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 22 2026",
-    "asOf": "Dec 22 2026",
-    "top10Pct": 2.61,
+    "asOfDate": "Dec 23 2026",
+    "asOf": "Dec 23 2026",
+    "top10Pct": 2.63,
     "rows": [
       {
         "name": "Rubrik Inc",
@@ -322,7 +326,7 @@
       },
       {
         "name": "F5 Inc",
-        "weight": 0.27
+        "weight": 0.28
       },
       {
         "name": "ROBLOX Corp",
@@ -333,23 +337,23 @@
         "weight": 0.26
       },
       {
-        "name": "Axon Enterprise Inc",
-        "weight": 0.26
-      },
-      {
         "name": "Everpure Inc",
-        "weight": 0.25
+        "weight": 0.26
       },
       {
         "name": "Palo Alto Networks Inc",
         "weight": 0.25
       },
       {
-        "name": "NetApp Inc",
-        "weight": 0.24
+        "name": "Axon Enterprise Inc",
+        "weight": 0.25
       },
       {
-        "name": "Reddit Inc",
+        "name": "NetApp Inc",
+        "weight": 0.25
+      },
+      {
+        "name": "Cloudflare Inc",
         "weight": 0.24
       }
     ]
@@ -361,9 +365,9 @@
     ],
     "pageSize": 250,
     "totalRows": 496,
-    "asOfDate": "2026-12-22",
-    "asOf": "Dec 22 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-22)",
+    "asOfDate": "2026-12-23",
+    "asOf": "Dec 23 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-23)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
     "publishedTotalHoldings": 495
   },
@@ -374,8 +378,8 @@
       "history/003.json"
     ],
     "pageSize": 1000,
-    "totalRows": 2331,
-    "asOf": "Dec 23 2026",
+    "totalRows": 2332,
+    "asOf": "Dec 24 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

@@ -2,7 +2,7 @@
   "ticker": "GIND",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 434,
+  "totalRows": 435,
   "headers": [
     "Date",
     "Close",
@@ -2613,6 +2613,12 @@
       "Close": "26.285999298095703",
       "Adj Close": "26.29",
       "Volume": "1700"
+    },
+    {
+      "Date": "Dec 24 2026",
+      "Close": "26.24020004272461",
+      "Adj Close": "26.24",
+      "Volume": "2337"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "BSTP",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1204,
+  "totalRows": 1205,
   "headers": [
     "Date",
     "Close",
@@ -1233,6 +1233,12 @@
       "Close": "39.26599884033203",
       "Adj Close": "39.27",
       "Volume": "1700"
+    },
+    {
+      "Date": "Dec 24 2026",
+      "Close": "39.4463996887207",
+      "Adj Close": "39.45",
+      "Volume": "39"
     }
   ]
 }

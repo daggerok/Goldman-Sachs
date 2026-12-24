@@ -2,7 +2,7 @@
   "ticker": "EBUF",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 624,
+  "totalRows": 625,
   "headers": [
     "Date",
     "Close",
@@ -3753,6 +3753,12 @@
       "Close": "30.097999572753906",
       "Adj Close": "30.1",
       "Volume": "5400"
+    },
+    {
+      "Date": "Dec 24 2026",
+      "Close": "30.167699813842773",
+      "Adj Close": "30.17",
+      "Volume": "395"
     }
   ]
 }

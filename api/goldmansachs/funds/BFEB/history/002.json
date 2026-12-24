@@ -2,7 +2,7 @@
   "ticker": "BFEB",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1733,
+  "totalRows": 1734,
   "headers": [
     "Date",
     "Close",
@@ -4407,6 +4407,12 @@
       "Close": "52.5629997253418",
       "Adj Close": "52.56",
       "Volume": "4000"
+    },
+    {
+      "Date": "Dec 24 2026",
+      "Close": "52.970001220703125",
+      "Adj Close": "52.97",
+      "Volume": "3872"
     }
   ]
 }

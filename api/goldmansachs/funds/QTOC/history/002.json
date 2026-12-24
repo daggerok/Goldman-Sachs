@@ -2,7 +2,7 @@
   "ticker": "QTOC",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1313,
+  "totalRows": 1314,
   "headers": [
     "Date",
     "Close",
@@ -1887,6 +1887,12 @@
       "Close": "36.7859992980957",
       "Adj Close": "36.79",
       "Volume": "17500"
+    },
+    {
+      "Date": "Dec 24 2026",
+      "Close": "36.981998443603516",
+      "Adj Close": "36.98",
+      "Volume": "1142"
     }
   ]
 }

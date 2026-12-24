@@ -7,15 +7,15 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV110311/38149W382/goldman-sachs-data-enhanced-international-equity-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV110311/38149W382/goldman-sachs-data-enhanced-international-equity-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 22 2026",
+    "productPageAsOf": "Dec 23 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV110311/38149W382/goldman-sachs-data-enhanced-international-equity-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GIEQ",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-22)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-23)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
-    "distributionsSource": "Yahoo Finance chart dividend events (fund-page Distributions table unavailable)",
+    "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
   },
   "identifiers": {
@@ -35,33 +35,33 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$39.48",
-    "value": 39.48,
-    "asOfDate": "Dec 22 2026"
+    "display": "$39.54",
+    "value": 39.54,
+    "asOfDate": "Dec 23 2026"
   },
   "marketPrice": {
-    "display": "$39.68",
-    "value": 39.68,
-    "asOfDate": "Dec 22 2026",
+    "display": "$39.89",
+    "value": 39.89,
+    "asOfDate": "Dec 23 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
-    "display": "0.51%",
-    "value": 0.51,
-    "asOfDate": "Dec 22 2026",
+    "display": "0.87%",
+    "value": 0.87,
+    "asOfDate": "Dec 23 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$341.52 M",
-    "value": 341520000,
-    "asOfDate": "Dec 22 2026",
+    "display": "$342.06 M",
+    "value": 342060000,
+    "asOfDate": "Dec 23 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 343,
-    "bidAskMidpoint": 39.7,
+    "bidAskMidpoint": 39.9,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 42,
@@ -69,8 +69,8 @@
     "discountDays": 22
   },
   "yields": {
-    "dividendYield": 0.21,
-    "dividendYieldText": "0.21%",
+    "dividendYield": 0.2,
+    "dividendYieldText": "0.20%",
     "dividendYieldBasis": "indicated",
     "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
     "distributionRate": null,
@@ -86,8 +86,8 @@
       "mo1Text": "-3.31%",
       "mo3": -7.59,
       "mo3Text": "-7.59%",
-      "qtd": -2.68,
-      "qtdText": "-2.68%",
+      "qtd": -1.61,
+      "qtdText": "-1.61%",
       "ytd": null,
       "ytdText": "—",
       "yr1": null,
@@ -155,7 +155,7 @@
     "frequency": "Annually",
     "frequencyCode": "12 - Annually",
     "paymentsPerYear": 1,
-    "source": "Yahoo Finance chart dividend events (fund-page Distributions table unavailable)",
+    "source": "official fund-page Distributions table (distribution per share)",
     "headers": [
       "Ex-Date",
       "Amount"
@@ -163,26 +163,26 @@
     "rows": [
       [
         "12/23/2026",
-        "0.082"
+        "0.0817"
       ]
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 22 2026",
-    "asOf": "Dec 22 2026",
-    "top10Pct": 15.48,
+    "asOfDate": "Dec 23 2026",
+    "asOf": "Dec 23 2026",
+    "top10Pct": 15.56,
     "rows": [
       {
         "name": "ASML Holding NV",
-        "weight": 2.87
+        "weight": 2.88
       },
       {
         "name": "Roche Holding AG",
-        "weight": 2.32
+        "weight": 2.34
       },
       {
         "name": "Novartis AG",
-        "weight": 1.5
+        "weight": 1.51
       },
       {
         "name": "BHP Group Ltd",
@@ -190,7 +190,7 @@
       },
       {
         "name": "Siemens AG",
-        "weight": 1.35
+        "weight": 1.37
       },
       {
         "name": "Unilever PLC",
@@ -198,7 +198,7 @@
       },
       {
         "name": "Nestle SA",
-        "weight": 1.23
+        "weight": 1.24
       },
       {
         "name": "Mitsubishi UFJ Financial Group Inc",
@@ -206,7 +206,7 @@
       },
       {
         "name": "Sanofi SA",
-        "weight": 1.16
+        "weight": 1.17
       },
       {
         "name": "UBS Group AG",
@@ -221,9 +221,9 @@
     ],
     "pageSize": 250,
     "totalRows": 349,
-    "asOfDate": "2026-12-22",
-    "asOf": "Dec 22 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-22)",
+    "asOfDate": "2026-12-23",
+    "asOf": "Dec 23 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-23)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
     "publishedTotalHoldings": 343
   },
@@ -232,8 +232,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 150,
-    "asOf": "Dec 23 2026",
+    "totalRows": 151,
+    "asOf": "Dec 24 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

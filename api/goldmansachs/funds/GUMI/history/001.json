@@ -2,7 +2,7 @@
   "ticker": "GUMI",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 607,
+  "totalRows": 608,
   "headers": [
     "Date",
     "Close",
@@ -3651,6 +3651,12 @@
       "Close": "50.34000015258789",
       "Adj Close": "50.34",
       "Volume": "144100"
+    },
+    {
+      "Date": "Dec 24 2026",
+      "Close": "50.3838005065918",
+      "Adj Close": "50.38",
+      "Volume": "34853"
     }
   ]
 }

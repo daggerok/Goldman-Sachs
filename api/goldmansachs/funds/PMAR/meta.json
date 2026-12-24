@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV110261/45782C383/innovator-u-s-equity-power-buffer-etf-march",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV110261/45782C383/innovator-u-s-equity-power-buffer-etf-march",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 22 2026",
+    "productPageAsOf": "Dec 23 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV110261/45782C383/innovator-u-s-equity-power-buffer-etf-march",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/PMAR",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-23)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-24)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "not available",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,26 +35,26 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$48.40",
-    "value": 48.4,
-    "asOfDate": "Dec 22 2026"
+    "display": "$48.68",
+    "value": 48.68,
+    "asOfDate": "Dec 23 2026"
   },
   "marketPrice": {
-    "display": "$48.66",
-    "value": 48.665,
-    "asOfDate": "Dec 22 2026",
+    "display": "$48.91",
+    "value": 48.9069,
+    "asOfDate": "Dec 23 2026",
     "source": "Yahoo Finance last regular-session price"
   },
   "premiumDiscount": {
-    "display": "-0.07%",
-    "value": -0.07,
-    "asOfDate": "Dec 22 2026",
+    "display": "-0.03%",
+    "value": -0.03,
+    "asOfDate": "Dec 23 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$729.66 M",
-    "value": 729660000,
-    "asOfDate": "Dec 22 2026",
+    "display": "$733.83 M",
+    "value": 733830000,
+    "asOfDate": "Dec 23 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
@@ -86,8 +86,8 @@
       "mo1Text": "-1.16%",
       "mo3": -0.86,
       "mo3Text": "-0.86%",
-      "qtd": -0.51,
-      "qtdText": "-0.51%",
+      "qtd": 0,
+      "qtdText": "0.00%",
       "ytd": 7.56,
       "ytdText": "7.56%",
       "yr1": 8.47,
@@ -168,10 +168,10 @@
       "holdings/001.json"
     ],
     "pageSize": 250,
-    "totalRows": 6,
-    "asOfDate": "2026-12-23",
-    "asOf": "Dec 23 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-23)",
+    "totalRows": 5,
+    "asOfDate": "2026-12-24",
+    "asOf": "Dec 24 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-24)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)"
   },
   "history": {
@@ -180,8 +180,8 @@
       "history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1714,
-    "asOf": "Dec 23 2026",
+    "totalRows": 1715,
+    "asOf": "Dec 24 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

@@ -2,7 +2,7 @@
   "ticker": "EAPR",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1440,
+  "totalRows": 1441,
   "headers": [
     "Date",
     "Close",
@@ -2649,6 +2649,12 @@
       "Close": "31.0939998626709",
       "Adj Close": "31.09",
       "Volume": "4500"
+    },
+    {
+      "Date": "Dec 24 2026",
+      "Close": "31.072200775146484",
+      "Adj Close": "31.07",
+      "Volume": "1277"
     }
   ]
 }

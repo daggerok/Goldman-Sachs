@@ -2,7 +2,7 @@
   "ticker": "EALT",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 811,
+  "totalRows": 812,
   "headers": [
     "Date",
     "Close",
@@ -4875,6 +4875,12 @@
       "Close": "35.1609992980957",
       "Adj Close": "35.16",
       "Volume": "20600"
+    },
+    {
+      "Date": "Dec 24 2026",
+      "Close": "35.34640121459961",
+      "Adj Close": "35.35",
+      "Volume": "38232"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "GEMD",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1216,
+  "totalRows": 1217,
   "headers": [
     "Date",
     "Close",
@@ -1305,6 +1305,12 @@
       "Close": "39.64099884033203",
       "Adj Close": "39.64",
       "Volume": "3100"
+    },
+    {
+      "Date": "Dec 24 2026",
+      "Close": "39.66490173339844",
+      "Adj Close": "39.66",
+      "Volume": "1407"
     }
   ]
 }

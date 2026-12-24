@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV105434/38149W598/goldman-sachs-market-beta-russell-1000-growth-equity-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV105434/38149W598/goldman-sachs-market-beta-russell-1000-growth-equity-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 22 2026",
+    "productPageAsOf": "Dec 23 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV105434/38149W598/goldman-sachs-market-beta-russell-1000-growth-equity-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GGUS",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-22)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-23)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,13 +35,13 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$61.73",
-    "value": 61.73,
-    "asOfDate": "Dec 22 2026"
+    "display": "$62.33",
+    "value": 62.33,
+    "asOfDate": "Dec 23 2026"
   },
   "marketPrice": {
-    "display": "$61.74",
-    "value": 61.74,
+    "display": "$62.34",
+    "value": 62.34,
     "asOfDate": "Dec 22 2026",
     "source": "official fund page Pricing Table"
   },
@@ -52,16 +52,16 @@
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$580.28 M",
-    "value": 580280000,
-    "asOfDate": "Dec 22 2026",
+    "display": "$585.94 M",
+    "value": 585940000,
+    "asOfDate": "Dec 23 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 378,
-    "bidAskMidpoint": 61.74,
+    "bidAskMidpoint": 62.32,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 36,
@@ -86,8 +86,8 @@
       "mo1Text": "-5.22%",
       "mo3": -9.13,
       "mo3Text": "-9.13%",
-      "qtd": -8.79,
-      "qtdText": "-8.79%",
+      "qtd": -8.06,
+      "qtdText": "-8.06%",
       "ytd": -4.37,
       "ytdText": "-4.37%",
       "yr1": -4.66,
@@ -208,53 +208,57 @@
       [
         "09/24/2026",
         "0.0573"
+      ],
+      [
+        "12/23/2026",
+        "0.0761"
       ]
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 22 2026",
-    "asOf": "Dec 22 2026",
-    "top10Pct": 46.93,
+    "asOfDate": "Dec 23 2026",
+    "asOf": "Dec 23 2026",
+    "top10Pct": 46.98,
     "rows": [
       {
         "name": "NVIDIA Corp",
-        "weight": 7.9
+        "weight": 8.16
       },
       {
         "name": "Apple Inc",
-        "weight": 6.88
+        "weight": 6.83
       },
       {
         "name": "Broadcom Inc",
-        "weight": 4.71
+        "weight": 4.79
       },
       {
         "name": "Microsoft Corp",
-        "weight": 4.49
+        "weight": 4.46
       },
       {
         "name": "Meta Platforms Inc",
-        "weight": 4.28
+        "weight": 4.23
       },
       {
         "name": "Alphabet Inc",
-        "weight": 4.26
+        "weight": 4.21
       },
       {
         "name": "Tesla Inc",
-        "weight": 4.06
+        "weight": 4.04
       },
       {
         "name": "Eli Lilly & Co",
-        "weight": 3.66
+        "weight": 3.65
       },
       {
         "name": "Alphabet Inc",
-        "weight": 3.49
+        "weight": 3.45
       },
       {
         "name": "Micron Technology Inc",
-        "weight": 3.2
+        "weight": 3.16
       }
     ]
   },
@@ -265,9 +269,9 @@
     ],
     "pageSize": 250,
     "totalRows": 379,
-    "asOfDate": "2026-12-22",
-    "asOf": "Dec 22 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-22)",
+    "asOfDate": "2026-12-23",
+    "asOf": "Dec 23 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-23)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
     "publishedTotalHoldings": 378
   },
@@ -276,8 +280,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 769,
-    "asOf": "Dec 23 2026",
+    "totalRows": 770,
+    "asOf": "Dec 24 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }
