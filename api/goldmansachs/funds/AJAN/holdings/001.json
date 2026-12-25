@@ -2,7 +2,7 @@
   "ticker": "AJAN",
   "page": 1,
   "pageSize": 250,
-  "totalRows": 4,
+  "totalRows": 5,
   "headers": [
     "Name",
     "Ticker",
@@ -16,22 +16,22 @@
   ],
   "rows": [
     {
-      "Name": "4SPY 271231C00012270",
+      "Name": "SPY 12/31/2027 12.27 C",
       "Ticker": "-",
       "Identifier": "4SPY 271231C00012270",
-      "Weight": "102.71",
-      "Market Value": "41267779.2",
+      "Weight": "103.29",
+      "Market Value": "41595379.2",
       "Shares Held": "576",
       "Asset Category": "",
       "ISIN": "",
       "SEDOL": ""
     },
     {
-      "Name": "4SPY 271231P00681920",
+      "Name": "SPY 12/31/2027 681.92 P",
       "Ticker": "-",
       "Identifier": "4SPY 271231P00681920",
-      "Weight": "3.8",
-      "Market Value": "1527045.12",
+      "Weight": "3.62",
+      "Market Value": "1458812.16",
       "Shares Held": "576",
       "Asset Category": "",
       "ISIN": "",
@@ -49,11 +49,22 @@
       "SEDOL": ""
     },
     {
-      "Name": "4SPY 271231C00772680",
+      "Name": "Cash & Other",
+      "Ticker": "-",
+      "Identifier": "Cash&Other",
+      "Weight": "-0.06",
+      "Market Value": "-24060.56",
+      "Shares Held": "-24060.56",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "SPY 12/31/2027 772.68 C",
       "Ticker": "-",
       "Identifier": "4SPY 271231C00772680",
-      "Weight": "-6.8",
-      "Market Value": "-2734093.44",
+      "Weight": "-7.21",
+      "Market Value": "-2903650.56",
       "Shares Held": "-576",
       "Asset Category": "",
       "ISIN": "",

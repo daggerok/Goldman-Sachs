@@ -7,7 +7,7 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV110153/45783Y756/innovator-laddered-allocation-buffer-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV110153/45783Y756/innovator-laddered-allocation-buffer-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 23 2026",
+    "productPageAsOf": "Dec 24 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV110153/45783Y756/innovator-laddered-allocation-buffer-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
@@ -35,26 +35,27 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$39.35",
-    "value": 39.35,
-    "asOfDate": "Dec 23 2026"
+    "display": "$39.62",
+    "value": 39.62,
+    "asOfDate": "Dec 24 2026"
   },
   "marketPrice": {
     "display": "$39.60",
     "value": 39.6,
-    "asOfDate": "Dec 23 2026",
+    "asOfDate": "Dec 24 2026",
     "source": "Yahoo Finance last regular-session price"
   },
+  "closePriceAsOfDate": "Dec 24 2026",
   "premiumDiscount": {
-    "display": "0.14%",
-    "value": 0.14,
-    "asOfDate": "Dec 23 2026",
+    "display": "-0.06%",
+    "value": -0.06,
+    "asOfDate": "Dec 24 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$325.65 M",
-    "value": 325650000,
-    "asOfDate": "Dec 23 2026",
+    "display": "$331.84 M",
+    "value": 331840000,
+    "asOfDate": "Dec 24 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
@@ -163,48 +164,48 @@
     "rows": []
   },
   "topHoldings": {
-    "asOfDate": "Dec 24 2026",
-    "asOf": "Dec 24 2026",
-    "top10Pct": 83.42,
+    "asOfDate": "Dec 28 2026",
+    "asOf": "Dec 28 2026",
+    "top10Pct": 83.43,
     "rows": [
       {
-        "name": "BAPR",
-        "weight": 8.51
+        "name": "Innovator U.S. Equity Buffer ETF April",
+        "weight": 8.5
       },
       {
-        "name": "BAUG",
-        "weight": 8.35
+        "name": "Innovator U.S. Equity Buffer ETF - March",
+        "weight": 8.36
       },
       {
-        "name": "BMAR",
-        "weight": 8.35
+        "name": "Innovator U.S. Equity Buffer ETF - August",
+        "weight": 8.34
       },
       {
-        "name": "BMAY",
+        "name": "Innovator U.S. Equity Buffer ETF - October",
+        "weight": 8.34
+      },
+      {
+        "name": "Innovator U.S. Equity Buffer ETF - May",
         "weight": 8.33
       },
       {
-        "name": "BSEP",
+        "name": "Innovator U.S. Equity Buffer ETF - September",
         "weight": 8.33
       },
       {
-        "name": "BOCT",
-        "weight": 8.33
-      },
-      {
-        "name": "BJUL",
+        "name": "Innovator U.S. Equity Buffer ETF - July",
         "weight": 8.32
       },
       {
-        "name": "BJUN",
+        "name": "Innovator U.S. Equity Buffer ETF - November",
         "weight": 8.31
       },
       {
-        "name": "BNOV",
-        "weight": 8.3
+        "name": "Innovator U.S. Equity Buffer ETF - June",
+        "weight": 8.31
       },
       {
-        "name": "BFEB",
+        "name": "Innovator U.S. Equity Buffer ETF - February",
         "weight": 8.29
       }
     ]

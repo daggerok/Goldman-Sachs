@@ -7,7 +7,7 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV110166/45784N320/innovator-equity-dual-directional-5-buffer-etf-quarterly",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV110166/45784N320/innovator-equity-dual-directional-5-buffer-etf-quarterly",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 23 2026",
+    "productPageAsOf": "Dec 24 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV110166/45784N320/innovator-equity-dual-directional-5-buffer-etf-quarterly",
     "distributionsDownload": null,
     "navHistoryDownload": null,
@@ -35,26 +35,27 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$21.95",
-    "value": 21.95,
-    "asOfDate": "Dec 23 2026"
+    "display": "$21.92",
+    "value": 21.92,
+    "asOfDate": "Dec 24 2026"
   },
   "marketPrice": {
     "display": "$21.90",
     "value": 21.9,
-    "asOfDate": "Dec 23 2026",
+    "asOfDate": "Dec 24 2026",
     "source": "Yahoo Finance last regular-session price"
   },
+  "closePriceAsOfDate": "Dec 24 2026",
   "premiumDiscount": {
-    "display": "-0.24%",
-    "value": -0.24,
-    "asOfDate": "Dec 23 2026",
+    "display": "-0.09%",
+    "value": -0.09,
+    "asOfDate": "Dec 24 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$127.87 M",
-    "value": 127870000,
-    "asOfDate": "Dec 23 2026",
+    "display": "$127.69 M",
+    "value": 127690000,
+    "asOfDate": "Dec 24 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {

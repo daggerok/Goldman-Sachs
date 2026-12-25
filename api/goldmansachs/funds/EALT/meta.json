@@ -7,7 +7,7 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV110143/45783Y475/innovator-u-s-equity-5-to-15-buffer-etf-quarterly",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV110143/45783Y475/innovator-u-s-equity-5-to-15-buffer-etf-quarterly",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 23 2026",
+    "productPageAsOf": "Dec 24 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV110143/45783Y475/innovator-u-s-equity-5-to-15-buffer-etf-quarterly",
     "distributionsDownload": null,
     "navHistoryDownload": null,
@@ -35,26 +35,27 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$35.18",
-    "value": 35.18,
-    "asOfDate": "Dec 23 2026"
+    "display": "$35.40",
+    "value": 35.4,
+    "asOfDate": "Dec 24 2026"
   },
   "marketPrice": {
     "display": "$35.35",
     "value": 35.346,
-    "asOfDate": "Dec 23 2026",
+    "asOfDate": "Dec 24 2026",
     "source": "Yahoo Finance last regular-session price"
   },
+  "closePriceAsOfDate": "Dec 24 2026",
   "premiumDiscount": {
-    "display": "-0.04%",
-    "value": -0.04,
-    "asOfDate": "Dec 23 2026",
+    "display": "-0.14%",
+    "value": -0.14,
+    "asOfDate": "Dec 24 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$226.89 M",
-    "value": 226890000,
-    "asOfDate": "Dec 23 2026",
+    "display": "$228.31 M",
+    "value": 228310000,
+    "asOfDate": "Dec 24 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {

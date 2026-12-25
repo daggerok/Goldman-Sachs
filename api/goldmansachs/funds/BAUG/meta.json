@@ -7,7 +7,7 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV110254/45782C698/innovator-u-s-equity-buffer-etf-august",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV110254/45782C698/innovator-u-s-equity-buffer-etf-august",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 23 2026",
+    "productPageAsOf": "Dec 24 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV110254/45782C698/innovator-u-s-equity-buffer-etf-august",
     "distributionsDownload": null,
     "navHistoryDownload": null,
@@ -35,26 +35,27 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$54.12",
-    "value": 54.12,
-    "asOfDate": "Dec 23 2026"
+    "display": "$54.43",
+    "value": 54.43,
+    "asOfDate": "Dec 24 2026"
   },
   "marketPrice": {
     "display": "$54.45",
     "value": 54.45,
-    "asOfDate": "Dec 23 2026",
+    "asOfDate": "Dec 24 2026",
     "source": "Yahoo Finance last regular-session price"
   },
+  "closePriceAsOfDate": "Dec 24 2026",
   "premiumDiscount": {
-    "display": "0.08%",
-    "value": 0.08,
-    "asOfDate": "Dec 23 2026",
+    "display": "0.04%",
+    "value": 0.04,
+    "asOfDate": "Dec 24 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$263.81 M",
-    "value": 263810000,
-    "asOfDate": "Dec 23 2026",
+    "display": "$265.34 M",
+    "value": 265339999.99999997,
+    "asOfDate": "Dec 24 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
