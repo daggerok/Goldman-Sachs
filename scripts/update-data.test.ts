@@ -14,7 +14,9 @@ import {
   OFFICIAL_RETURNS_BASIS,
   annualizedToTotal,
   aumToUsd,
+  closePriceDate,
   closedFund,
+  sameDayPremium,
   deriveMetrics,
   fetchText,
   firstDate,
@@ -1007,6 +1009,18 @@ describe('parsing 3', () => {
 // ---------------------------------------------------------------------------
 
 describe('metrics', () => {
+  test('the closing price carries the date of its own source; a premium needs one day for both (ACEI, review B-28)', () => {
+    const chart = { regularMarketPrice: 22.75, regularMarketTime: Date.UTC(2026, 11, 24, 21) / 1000 }, days = [{ date: '2026-12-22' }];
+    expect(closePriceDate({ price: 22.6, date: '2026-12-23' }, chart, days, null)).toBe('2026-12-23');
+    // the page printed no price: the pricing date of the page is not the date of the Yahoo price
+    expect(closePriceDate({ price: null, date: '2026-12-23' }, chart, days, null)).toBe('2026-12-24');
+    expect(closePriceDate({ price: 22.6, date: null }, chart, days, 'Dec 20 2026')).toBeNull();
+    expect(closePriceDate(null, null, days, 'Dec 20 2026')).toBe('2026-12-22');
+    expect([closePriceDate(null, null, [], 'Dec 20 2026'), closePriceDate(null, null, [], undefined)]).toEqual(['2026-12-20', null]);
+    expect(sameDayPremium(20, '2026-12-24', 20.1, '2026-12-24')).toBe(0.5);
+    expect([sameDayPremium(20, '2026-12-23', 20.1, '2026-12-24'), sameDayPremium(20, null, 20.1, null)]).toEqual([null, null]);
+  });
+
   const day = (date: string, close: number) => ({ date, close, adjClose: close, volume: 0 });
 
   test('horizons the fund is too young for are null, never 0', () => {
