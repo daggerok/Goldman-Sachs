@@ -2,7 +2,7 @@
   "ticker": "QTJL",
   "page": 1,
   "pageSize": 250,
-  "totalRows": 4,
+  "totalRows": 5,
   "headers": [
     "Name",
     "Ticker",
@@ -16,22 +16,22 @@
   ],
   "rows": [
     {
-      "Name": "4QQQ 270630C00007380",
+      "Name": "QQQ 06/30/2027 7.38 C",
       "Ticker": "-",
       "Identifier": "4QQQ 270630C00007380",
-      "Weight": "96.23",
-      "Market Value": "23142133.88",
+      "Weight": "96.13",
+      "Market Value": "23270243.84",
       "Shares Held": "346",
       "Asset Category": "",
       "ISIN": "",
       "SEDOL": ""
     },
     {
-      "Name": "4QQQ 270630C00736400",
+      "Name": "QQQ 06/30/2027 736.4 C",
       "Ticker": "-",
       "Identifier": "4QQQ 270630C00736400",
-      "Weight": "6.59",
-      "Market Value": "1584527.76",
+      "Weight": "6.86",
+      "Market Value": "1660938.4",
       "Shares Held": "692",
       "Asset Category": "",
       "ISIN": "",
@@ -49,11 +49,22 @@
       "SEDOL": ""
     },
     {
-      "Name": "4QQQ 270630C00797520",
+      "Name": "Cash & Other",
+      "Ticker": "-",
+      "Identifier": "Cash&Other",
+      "Weight": "-0.06",
+      "Market Value": "-13676.04",
+      "Shares Held": "-13676.04",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "QQQ 06/30/2027 797.52 C",
       "Ticker": "-",
       "Identifier": "4QQQ 270630C00797520",
-      "Weight": "-3.13",
-      "Market Value": "-753297.36",
+      "Weight": "-3.29",
+      "Market Value": "-797453.88",
       "Shares Held": "-1038",
       "Asset Category": "",
       "ISIN": "",

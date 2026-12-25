@@ -2,7 +2,7 @@
   "ticker": "ZFEB",
   "page": 1,
   "pageSize": 250,
-  "totalRows": 4,
+  "totalRows": 5,
   "headers": [
     "Name",
     "Ticker",
@@ -16,22 +16,22 @@
   ],
   "rows": [
     {
-      "Name": "4SPY 270129C00006950",
+      "Name": "SPY 01/29/2027 6.95 C",
       "Ticker": "-",
       "Identifier": "4SPY 270129C00006950",
-      "Weight": "101.14",
-      "Market Value": "144358300.16",
+      "Weight": "101.63",
+      "Market Value": "145469756.8",
       "Shares Held": "1984",
       "Asset Category": "",
       "ISIN": "",
       "SEDOL": ""
     },
     {
-      "Name": "4SPY 270129P00692000",
+      "Name": "SPY 01/29/2027 692 P",
       "Ticker": "-",
       "Identifier": "4SPY 270129P00692000",
-      "Weight": "0.43",
-      "Market Value": "610298.24",
+      "Weight": "0.32",
+      "Market Value": "457827.84",
       "Shares Held": "1984",
       "Asset Category": "",
       "ISIN": "",
@@ -49,11 +49,22 @@
       "SEDOL": ""
     },
     {
-      "Name": "4SPY 270129C00736120",
+      "Name": "Cash & Other",
+      "Ticker": "-",
+      "Identifier": "Cash&Other",
+      "Weight": "-0.05",
+      "Market Value": "-73887.82",
+      "Shares Held": "-73887.82",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "SPY 01/29/2027 736.12 C",
       "Ticker": "-",
       "Identifier": "4SPY 270129C00736120",
-      "Weight": "-1.84",
-      "Market Value": "-2623066.24",
+      "Weight": "-2.22",
+      "Market Value": "-3178923.52",
       "Shares Held": "-1984",
       "Asset Category": "",
       "ISIN": "",

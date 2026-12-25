@@ -7,7 +7,7 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV110362/45784N353/innovator-equity-dual-directional-10-buffer-etf-april",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV110362/45784N353/innovator-equity-dual-directional-10-buffer-etf-april",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 23 2026",
+    "productPageAsOf": "Dec 24 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV110362/45784N353/innovator-equity-dual-directional-10-buffer-etf-april",
     "distributionsDownload": null,
     "navHistoryDownload": null,
@@ -35,26 +35,26 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$21.03",
-    "value": 21.03,
-    "asOfDate": "Dec 23 2026"
+    "display": "$21.12",
+    "value": 21.12,
+    "asOfDate": "Dec 24 2026"
   },
   "marketPrice": {
     "display": "$21.11",
-    "value": 21.1124,
+    "value": 21.112,
     "asOfDate": "Dec 24 2026",
     "source": "Yahoo Finance last regular-session price"
   },
   "premiumDiscount": {
-    "display": "0.03%",
-    "value": 0.03,
-    "asOfDate": "Dec 23 2026",
+    "display": "-0.03%",
+    "value": -0.03,
+    "asOfDate": "Dec 24 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$15.25 M",
-    "value": 15250000,
-    "asOfDate": "Dec 23 2026",
+    "display": "$15.31 M",
+    "value": 15310000,
+    "asOfDate": "Dec 24 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
@@ -86,8 +86,8 @@
       "mo1Text": "-0.57%",
       "mo3": -0.31,
       "mo3Text": "-0.31%",
-      "qtd": 0.43,
-      "qtdText": "0.43%",
+      "qtd": 0.76,
+      "qtdText": "0.76%",
       "ytd": null,
       "ytdText": "—",
       "yr1": null,
@@ -179,8 +179,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 185,
-    "asOf": "Dec 23 2026",
+    "totalRows": 186,
+    "asOf": "Dec 24 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

@@ -40,9 +40,9 @@
     "asOfDate": "Dec 23 2026"
   },
   "marketPrice": {
-    "display": "$50.36",
-    "value": 50.36,
-    "asOfDate": "Dec 24 2026",
+    "display": "$50.32",
+    "value": 50.32,
+    "asOfDate": "Dec 23 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
@@ -81,7 +81,7 @@
   "returns": {
     "derivedFrom": "estimated from Yahoo Finance adjusted market-price closes (chart API), not official Goldman Sachs NAV returns; performanceAsOf is the last close date",
     "monthEnd": {
-      "asOfDate": "Dec 23 2026",
+      "asOfDate": "Dec 24 2026",
       "mo1": null,
       "mo1Text": "—",
       "mo3": null,
@@ -190,8 +190,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 20,
-    "asOf": "Dec 23 2026",
+    "totalRows": 21,
+    "asOf": "Dec 24 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

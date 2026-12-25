@@ -2,7 +2,7 @@
   "ticker": "TAPR",
   "page": 1,
   "pageSize": 250,
-  "totalRows": 4,
+  "totalRows": 5,
   "headers": [
     "Name",
     "Ticker",
@@ -16,22 +16,22 @@
   ],
   "rows": [
     {
-      "Name": "4SPY 270331C00010070",
+      "Name": "4SPY US 03/31/27 C10.07 FLX",
       "Ticker": "-",
       "Identifier": "4SPY 270331C00010070",
-      "Weight": "115.82",
-      "Market Value": "12574983.48",
+      "Weight": "116.6",
+      "Market Value": "12673566.66",
       "Shares Held": "174",
       "Asset Category": "",
       "ISIN": "",
       "SEDOL": ""
     },
     {
-      "Name": "4SPY 270331P00559390",
+      "Name": "4SPY US 03/31/27 P559.39 FLX",
       "Ticker": "-",
       "Identifier": "4SPY 270331P00559390",
-      "Weight": "0.3",
-      "Market Value": "32625",
+      "Weight": "0.26",
+      "Market Value": "28776.12",
       "Shares Held": "174",
       "Asset Category": "",
       "ISIN": "",
@@ -49,11 +49,22 @@
       "SEDOL": ""
     },
     {
-      "Name": "4SPY 270331C00645090",
+      "Name": "Cash & Other",
+      "Ticker": "-",
+      "Identifier": "Cash&Other",
+      "Weight": "-0.05",
+      "Market Value": "-5628.65",
+      "Shares Held": "-5628.65",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "4SPY US 03/31/27 C645.09 FLX",
       "Ticker": "-",
       "Identifier": "4SPY 270331C00645090",
-      "Weight": "-16.18",
-      "Market Value": "-1756361.22",
+      "Weight": "-16.92",
+      "Market Value": "-1839263.52",
       "Shares Held": "-174",
       "Asset Category": "",
       "ISIN": "",

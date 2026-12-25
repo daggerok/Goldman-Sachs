@@ -40,9 +40,9 @@
     "asOfDate": "Dec 23 2026"
   },
   "marketPrice": {
-    "display": "$48.17",
-    "value": 48.1693,
-    "asOfDate": "Dec 24 2026",
+    "display": "$47.87",
+    "value": 47.87,
+    "asOfDate": "Dec 23 2026",
     "source": "official fund page Pricing Table"
   },
   "premiumDiscount": {
@@ -86,8 +86,8 @@
       "mo1Text": "0.25%",
       "mo3": -0.19,
       "mo3Text": "-0.19%",
-      "qtd": 2.57,
-      "qtdText": "2.57%",
+      "qtd": 3.21,
+      "qtdText": "3.21%",
       "ytd": 18.82,
       "ytdText": "18.82%",
       "yr1": 19.69,
@@ -235,8 +235,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 277,
-    "asOf": "Dec 23 2026",
+    "totalRows": 278,
+    "asOf": "Dec 24 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

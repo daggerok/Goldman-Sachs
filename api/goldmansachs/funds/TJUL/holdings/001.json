@@ -2,7 +2,7 @@
   "ticker": "TJUL",
   "page": 1,
   "pageSize": 250,
-  "totalRows": 4,
+  "totalRows": 5,
   "headers": [
     "Name",
     "Ticker",
@@ -16,22 +16,22 @@
   ],
   "rows": [
     {
-      "Name": "4SPY 270630C00011120",
+      "Name": "4SPY US 06/30/27 C11.12 FLX",
       "Ticker": "-",
       "Identifier": "4SPY 270630C00011120",
-      "Weight": "108.67",
-      "Market Value": "120863637.18",
+      "Weight": "109.32",
+      "Market Value": "121812768.87",
       "Shares Held": "1677",
       "Asset Category": "",
       "ISIN": "",
       "SEDOL": ""
     },
     {
-      "Name": "4SPY 270630P00617850",
+      "Name": "4SPY US 06/30/27 P617.85 FLX",
       "Ticker": "-",
       "Identifier": "4SPY 270630P00617850",
-      "Weight": "1.23",
-      "Market Value": "1370796.57",
+      "Weight": "1.15",
+      "Market Value": "1276834.26",
       "Shares Held": "1677",
       "Asset Category": "",
       "ISIN": "",
@@ -49,11 +49,22 @@
       "SEDOL": ""
     },
     {
-      "Name": "4SPY 270630C00701940",
+      "Name": "Cash & Other",
+      "Ticker": "-",
+      "Identifier": "Cash&Other",
+      "Weight": "-0.06",
+      "Market Value": "-67029.66",
+      "Shares Held": "-67029.66",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "4SPY US 06/30/27 C701.94 FLX",
       "Ticker": "-",
       "Identifier": "4SPY 270630C00701940",
-      "Weight": "-10.06",
-      "Market Value": "-11187434.7",
+      "Weight": "-10.62",
+      "Market Value": "-11837490.21",
       "Shares Held": "-1677",
       "Asset Category": "",
       "ISIN": "",

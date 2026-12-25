@@ -2,7 +2,7 @@
   "ticker": "PJAN",
   "page": 1,
   "pageSize": 250,
-  "totalRows": 5,
+  "totalRows": 6,
   "headers": [
     "Name",
     "Ticker",
@@ -16,11 +16,11 @@
   ],
   "rows": [
     {
-      "Name": "4SPY 261231C00006820",
+      "Name": "SPY 12/31/2026 6.82 C",
       "Ticker": "-",
       "Identifier": "4SPY 261231C00006820",
-      "Weight": "99.74",
-      "Market Value": "1376543676.6",
+      "Weight": "99.75",
+      "Market Value": "1387206996.48",
       "Shares Held": "18918",
       "Asset Category": "",
       "ISIN": "",
@@ -38,34 +38,45 @@
       "SEDOL": ""
     },
     {
-      "Name": "4SPY 261231P00681920",
+      "Name": "SPY 12/31/2026 681.92 P",
       "Ticker": "-",
       "Identifier": "4SPY 261231P00681920",
-      "Weight": "0.02",
-      "Market Value": "259554.96",
+      "Weight": "0.01",
+      "Market Value": "135642.06",
       "Shares Held": "18918",
       "Asset Category": "",
       "ISIN": "",
       "SEDOL": ""
     },
     {
-      "Name": "4SPY 261231P00579630",
+      "Name": "SPY 12/31/2026 579.63 P",
       "Ticker": "-",
       "Identifier": "4SPY 261231P00579630",
       "Weight": "0",
-      "Market Value": "-26106.84",
+      "Market Value": "-10972.44",
       "Shares Held": "-18918",
       "Asset Category": "",
       "ISIN": "",
       "SEDOL": ""
     },
     {
-      "Name": "4SPY 261231C00765860",
+      "Name": "SPY 12/31/2026 765.86 C",
       "Ticker": "-",
       "Identifier": "4SPY 261231C00765860",
       "Weight": "0",
-      "Market Value": "-49186.8",
+      "Market Value": "-44457.3",
       "Shares Held": "-18918",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "Cash & Other",
+      "Ticker": "-",
+      "Identifier": "Cash&Other",
+      "Weight": "-0.06",
+      "Market Value": "-812778.64",
+      "Shares Held": "-812778.64",
       "Asset Category": "",
       "ISIN": "",
       "SEDOL": ""

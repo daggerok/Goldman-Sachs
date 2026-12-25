@@ -2,7 +2,7 @@
   "ticker": "QBUF",
   "page": 1,
   "pageSize": 250,
-  "totalRows": 5,
+  "totalRows": 6,
   "headers": [
     "Name",
     "Ticker",
@@ -16,23 +16,23 @@
   ],
   "rows": [
     {
-      "Name": "4QQQ 270331C00001650",
+      "Name": "QQQ 03/31/2027 1.65 C",
       "Ticker": "-",
       "Identifier": "4QQQ 270331C00001650",
-      "Weight": "91.84",
-      "Market Value": "196980279.09",
-      "Shares Held": "2919",
+      "Weight": "92.13",
+      "Market Value": "197965874",
+      "Shares Held": "2918",
       "Asset Category": "",
       "ISIN": "",
       "SEDOL": ""
     },
     {
-      "Name": "4QQQ 261231P00739780",
+      "Name": "QQQ 12/31/2026 739.78 P",
       "Ticker": "-",
       "Identifier": "4QQQ 261231P00739780",
-      "Weight": "8.37",
-      "Market Value": "17957279.34",
-      "Shares Held": "2919",
+      "Weight": "7.92",
+      "Market Value": "17017776",
+      "Shares Held": "2918",
       "Asset Category": "",
       "ISIN": "",
       "SEDOL": ""
@@ -49,23 +49,34 @@
       "SEDOL": ""
     },
     {
-      "Name": "4QQQ 261231C00774470",
+      "Name": "QQQ 12/31/2026 774.47 C",
       "Ticker": "-",
       "Identifier": "4QQQ 261231C00774470",
-      "Weight": "0",
-      "Market Value": "-1634.64",
-      "Shares Held": "-2919",
+      "Weight": "-0.01",
+      "Market Value": "-11672",
+      "Shares Held": "-2918",
       "Asset Category": "",
       "ISIN": "",
       "SEDOL": ""
     },
     {
-      "Name": "4QQQ 261231P00665790",
+      "Name": "Cash & Other",
+      "Ticker": "-",
+      "Identifier": "Cash&Other",
+      "Weight": "-0.04",
+      "Market Value": "-82046.59",
+      "Shares Held": "-82046.59",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "QQQ 12/31/2026 665.79 P",
       "Ticker": "-",
       "Identifier": "4QQQ 261231P00665790",
-      "Weight": "-0.34",
-      "Market Value": "-723853.62",
-      "Shares Held": "-2919",
+      "Weight": "-0.17",
+      "Market Value": "-370586",
+      "Shares Held": "-2918",
       "Asset Category": "",
       "ISIN": "",
       "SEDOL": ""

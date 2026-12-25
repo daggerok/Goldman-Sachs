@@ -2,7 +2,7 @@
   "ticker": "XDQQ",
   "page": 1,
   "pageSize": 250,
-  "totalRows": 4,
+  "totalRows": 5,
   "headers": [
     "Name",
     "Ticker",
@@ -16,12 +16,12 @@
   ],
   "rows": [
     {
-      "Name": "4QQQ 270331C00001590",
+      "Name": "QQQ 03/31/2027 1.59 C",
       "Ticker": "-",
       "Identifier": "4QQQ 270331C00001590",
       "Weight": "99.87",
-      "Market Value": "52438191.54",
-      "Shares Held": "777",
+      "Market Value": "50818901",
+      "Shares Held": "749",
       "Asset Category": "",
       "ISIN": "",
       "SEDOL": ""
@@ -30,7 +30,7 @@
       "Name": "U.S. Bank Money Market Deposit Account",
       "Ticker": "-",
       "Identifier": "8AMMF0JA0",
-      "Weight": "0.13",
+      "Weight": "0.14",
       "Market Value": "69516.33",
       "Shares Held": "69516.33",
       "Asset Category": "",
@@ -38,23 +38,34 @@
       "SEDOL": ""
     },
     {
-      "Name": "4QQQ 261231C00739770",
+      "Name": "QQQ 12/31/2026 739.77 C",
       "Ticker": "-",
       "Identifier": "4QQQ 261231C00739770",
-      "Weight": "0",
-      "Market Value": "1080.03",
-      "Shares Held": "777",
+      "Weight": "0.01",
+      "Market Value": "2996",
+      "Shares Held": "749",
       "Asset Category": "",
       "ISIN": "",
       "SEDOL": ""
     },
     {
-      "Name": "4QQQ 261231C00775500",
+      "Name": "QQQ 12/31/2026 775.5 C",
       "Ticker": "-",
       "Identifier": "4QQQ 261231C00775500",
-      "Weight": "0",
-      "Market Value": "-854.7",
-      "Shares Held": "-1554",
+      "Weight": "-0.01",
+      "Market Value": "-5992",
+      "Shares Held": "-1498",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "Cash & Other",
+      "Ticker": "-",
+      "Identifier": "Cash&Other",
+      "Weight": "-0.04",
+      "Market Value": "-22149.2",
+      "Shares Held": "-22149.2",
       "Asset Category": "",
       "ISIN": "",
       "SEDOL": ""

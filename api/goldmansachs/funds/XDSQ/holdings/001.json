@@ -2,7 +2,7 @@
   "ticker": "XDSQ",
   "page": 1,
   "pageSize": 250,
-  "totalRows": 6,
+  "totalRows": 7,
   "headers": [
     "Name",
     "Ticker",
@@ -16,11 +16,11 @@
   ],
   "rows": [
     {
-      "Name": "VOO",
+      "Name": "Vanguard S&P 500 ETF",
       "Ticker": "VOO",
       "Identifier": "922908363",
       "Weight": "99.7",
-      "Market Value": "64217431.98",
+      "Market Value": "64720415.76",
       "Shares Held": "95082",
       "Asset Category": "",
       "ISIN": "",
@@ -38,29 +38,40 @@
       "SEDOL": ""
     },
     {
-      "Name": "2VOO 261231C00700880",
+      "Name": "Cash & Other",
+      "Ticker": "-",
+      "Identifier": "Cash&Other",
+      "Weight": "0.02",
+      "Market Value": "12468.87",
+      "Shares Held": "12468.87",
+      "Asset Category": "",
+      "ISIN": "",
+      "SEDOL": ""
+    },
+    {
+      "Name": "VOO 12/31/2026 700.88 C",
       "Ticker": "-",
       "Identifier": "2VOO 261231C00700880",
-      "Weight": "0",
-      "Market Value": "2896.68",
+      "Weight": "0.01",
+      "Market Value": "4598.36",
       "Shares Held": "956",
       "Asset Category": "",
       "ISIN": "",
       "SEDOL": ""
     },
     {
-      "Name": "2VOO 261231C00707890",
+      "Name": "VOO 12/31/2026 707.89 C",
       "Ticker": "-",
       "Identifier": "2VOO 261231C00707890",
       "Weight": "0",
-      "Market Value": "3.92",
+      "Market Value": "5.36",
       "Shares Held": "4",
       "Asset Category": "",
       "ISIN": "",
       "SEDOL": ""
     },
     {
-      "Name": "2VOO 261231C00724550",
+      "Name": "VOO 12/31/2026 724.55 C",
       "Ticker": "-",
       "Identifier": "2VOO 261231C00724550",
       "Weight": "0",
@@ -71,11 +82,11 @@
       "SEDOL": ""
     },
     {
-      "Name": "2VOO 261231P00707890",
+      "Name": "VOO 12/31/2026 707.89 P",
       "Ticker": "-",
       "Identifier": "2VOO 261231P00707890",
       "Weight": "-0.02",
-      "Market Value": "-12777.4",
+      "Market Value": "-10696.96",
       "Shares Held": "-4",
       "Asset Category": "",
       "ISIN": "",
