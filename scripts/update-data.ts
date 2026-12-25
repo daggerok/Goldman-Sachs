@@ -3002,6 +3002,7 @@ export function indexRowFromMeta(meta: JsonRecord): JsonRecord | null {
     exchange: String(meta.identifiers?.exchange || ''),
     closePrice: text(meta.marketPrice?.display),
     closePriceValue: numberOrNull(meta.marketPrice?.value),
+    closePriceAsOfDate: meta.closePriceAsOfDate ?? null,
     premiumDiscount: text(meta.premiumDiscount?.display),
     premiumDiscountValue: numberOrNull(meta.premiumDiscount?.value),
     frequencyCode: text(meta.distributions?.frequencyCode),
@@ -3202,7 +3203,7 @@ export function placeholderRow(fund: Pick<CatalogFund, 'ticker' | 'name' | 'cate
     ter: '—', terValue: null, terGross: '—', terGrossValue: null,
     nav: '—', navValue: null, aum: '—', aumValue: null,
     asOfDate: '—', inceptionDate: '—', exchange: '',
-    closePrice: '—', closePriceValue: null, premiumDiscount: '—', premiumDiscountValue: null,
+    closePrice: '—', closePriceValue: null, closePriceAsOfDate: null, premiumDiscount: '—', premiumDiscountValue: null,
     frequencyCode: '00 - Unknown',
     distributions: { frequency: '—', exDate: '—', dividend: '—' },
     returns: {},
@@ -3299,6 +3300,20 @@ function retainPublishedSections(summary: ProductPageSummary, fund: CatalogFund,
     kept.push('top holdings');
   }
   return kept;
+}
+
+/** The ISO day of the published closing price, from the source the price came from; null when that source gives none (review B-28). */
+export function closePriceDate(official: { price: number | null; date: string | null } | null, chart: { regularMarketPrice: number | null; regularMarketTime: number | null } | null, days: ReadonlyArray<{ date: string }>, published: unknown): string | null {
+  if (official && official.price !== null) return calendarIso(official.date);
+  if (chart && chart.regularMarketPrice !== null) return chart.regularMarketTime ? new Date(chart.regularMarketTime * 1000).toISOString().slice(0, 10) : null;
+  if (days.length) return calendarIso(days[days.length - 1].date);
+  return calendarIso(published);
+}
+
+/** Premium or discount in % from a NAV and a price of the same day; null when a day is unknown or the two differ (review B-28). */
+export function sameDayPremium(nav: number | null, navDate: unknown, price: number | null, priceDate: unknown): number | null {
+  const day = calendarIso(navDate);
+  return nav && price && day && day === calendarIso(priceDate) ? round((price / nav - 1) * 100, 2) : null;
 }
 
 async function processFund(fund: CatalogFund, config: UpdaterConfig, previous: JsonRecord = {}): Promise<JsonRecord> {
@@ -3541,11 +3556,12 @@ async function processFund(fund: CatalogFund, config: UpdaterConfig, previous: J
   if (marketValueBasis) holdingManifest.marketValueBasis = marketValueBasis;
   if (summary?.totalHoldings !== null && summary?.totalHoldings !== undefined) holdingManifest.publishedTotalHoldings = summary.totalHoldings;
   const historyManifest = await writePages(fundDir, fund.ticker, 'history', historyHeaders(), history, config.historyPageSize, historyAsOf, historySource);
-  const premiumDiscount = fund.premiumDiscount ?? (nav && marketPrice ? round((marketPrice / nav - 1) * 100, 2) : carry ? numberOrNull(previous.premiumDiscountValue) : null);
+  const priceDate = marketPrice === null ? null : closePriceDate(summary ? { price: summary.marketPrice, date: summary.pricingAsOfDate } : null, chart, days, previous.closePriceAsOfDate);
+  const premiumDiscount = fund.premiumDiscount ?? sameDayPremium(nav, summary?.navAsOfDate ?? fund.asOfDate, marketPrice, priceDate) ?? (carry ? numberOrNull(previous.premiumDiscountValue) : null);
   const netAssets = fund.netAssets ?? nport?.netAssets ?? (carry ? numberOrNull(previous.aumValue) : null);
   const asOfDate = fund.asOfDate || (carry ? toIsoDate(previous.asOfDate) : '') || null;
   const asOfLabel = asOfDate ? formatDate(asOfDate) : chart?.regularMarketTime ? formatDate(new Date(chart.regularMarketTime * 1000).toISOString().slice(0, 10)) : '—';
-  const marketPriceAsOfLabel = summary?.pricingAsOfDate ? formatDate(summary.pricingAsOfDate) : chart?.regularMarketTime ? formatDate(new Date(chart.regularMarketTime * 1000).toISOString().slice(0, 10)) : (days.length ? formatDate(days[days.length - 1].date) : asOfLabel);
+  const closePriceAsOfDate = priceDate ? formatDate(priceDate) : null;
   const text = (value: number | null) => (value === null ? '—' : `${value.toFixed(2)}%`);
   const returns: JsonRecord = {
     derivedFrom: officialMonthly ? OFFICIAL_RETURNS_BASIS : DERIVED_RETURNS_BASIS,
@@ -3598,7 +3614,8 @@ async function processFund(fund: CatalogFund, config: UpdaterConfig, previous: J
     identifiers: { cusip: fund.cusip || null, isin: fund.isin || null, isinBasis: fund.isin ? (fund.cusip && fund.isin === isinFromCusip(fund.cusip) ? 'derived from the published CUSIP (US prefix + check digit)' : 'previous run') : null, indexTicker: fund.benchmark || null, exchange: fund.exchange || null, morningstarCategory: null, navTicker: summary?.navTicker || null, iopvTicker: summary?.iopvTicker || null },
     expenseRatio: { display: fund.ter === null ? '—' : `${fund.ter}%`, value: fund.ter, gross: fund.grossTer, kind: pageSuppliedTer || fund.ter === null ? 'Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)' : 'Net Expense Ratio carried from the previous run (official fund page)' },
     nav: { display: nav === null ? '—' : `$${nav.toFixed(2)}`, value: nav, asOfDate: summary?.navAsOfDate ? formatDate(summary.navAsOfDate) : asOfLabel },
-    marketPrice: { display: marketPrice === null ? '—' : `$${marketPrice.toFixed(2)}`, value: marketPrice, asOfDate: marketPriceAsOfLabel, source: summary?.marketPrice !== null && summary?.marketPrice !== undefined ? OFFICIAL_PRICING_SOURCE : chart ? 'Yahoo Finance last regular-session price' : 'previous run' },
+    marketPrice: { display: marketPrice === null ? '—' : `$${marketPrice.toFixed(2)}`, value: marketPrice, asOfDate: closePriceAsOfDate ?? '—', source: summary?.marketPrice !== null && summary?.marketPrice !== undefined ? OFFICIAL_PRICING_SOURCE : chart ? 'Yahoo Finance last regular-session price' : 'previous run' },
+    closePriceAsOfDate,
     premiumDiscount: { display: premiumDiscount === null ? '—' : `${premiumDiscount.toFixed(2)}%`, value: premiumDiscount, asOfDate: summary?.pricingAsOfDate ? formatDate(summary.pricingAsOfDate) : asOfLabel, source: fund.premiumDiscount !== null ? OFFICIAL_PRICING_SOURCE : 'computed from market price / fund-page NAV' },
     aum: { display: formatAumDisplay(netAssets), value: netAssets, asOfDate: summary?.aumDailyAsOfDate ? formatDate(summary.aumDailyAsOfDate) : summary?.aumMonthlyAsOfDate ? formatDate(summary.aumMonthlyAsOfDate) : (nport?.repPdDate ? formatDate(nport.repPdDate) : asOfLabel), source: summary?.aumDaily !== null && summary?.aumDaily !== undefined ? 'official fund page Total Fund Assets (Daily)' : summary?.aumMonthly !== null && summary?.aumMonthly !== undefined ? 'official fund page Total Fund Assets (Monthly)' : nport ? `SEC Form N-PORT-P net assets (${nport.repPdDate || 'n/a'})` : 'previous run' },
     fundFacts: { sharesOutstanding: null, portfolioTurnover: null, publishedTotalHoldings: summary?.totalHoldings ?? null, bidAskMidpoint: summary?.bidAsk ?? null, lbmaGoldPrice: summary?.lbmaGoldPrice ?? null, lbmaGoldPriceAsOf: summary?.lbmaGoldPriceAsOfDate ? formatDate(summary.lbmaGoldPriceAsOfDate) : null, premiumDays: summary?.premiumDays ?? null, atNavDays: summary?.atNavDays ?? null, discountDays: summary?.discountDays ?? null },
@@ -3646,6 +3663,7 @@ async function processFund(fund: CatalogFund, config: UpdaterConfig, previous: J
     exchange: fund.exchange || chart?.exchangeName || (carry ? previous.exchange : '') || '',
     closePrice: marketPrice === null ? '—' : `$${marketPrice.toFixed(2)}`,
     closePriceValue: marketPrice,
+    closePriceAsOfDate,
     premiumDiscount: premiumDiscount === null ? '—' : `${premiumDiscount.toFixed(2)}%`,
     premiumDiscountValue: premiumDiscount,
     frequencyCode: frequencyCodeLabel(distributionFrequency),

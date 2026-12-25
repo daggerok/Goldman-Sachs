@@ -98,6 +98,7 @@ Each fund carries a derived `metrics` object that powers the catalog columns sha
 - `returnsBasis` - always a non-empty label of how the returns were computed: official Goldman Sachs fund-page NAV returns (one basis per row: a period the page does not publish stays `null` and is never estimated from market prices), or an estimate derived entirely from Yahoo Finance adjusted market-price closes (only when the page publishes no return table)
 - `terValue` / `terGrossValue` (index row) - NET expense ratio (after waivers) and GROSS expense ratio from the fund page; `null` when the page does not publish it
 - `performanceAsOf` - ISO `YYYY-MM-DD` date the returns are as of: the date of the fund-page performance table, or the last Yahoo close date when derived; not the NAV date, `null` only when truly unknown
+- `closePriceAsOfDate` (index row and `meta.json`) - the date of `closePrice`, like `Dec 24 2026`; it can differ from `asOfDate` (the NAV date), `null` when unknown
 
 Caveats:
 
