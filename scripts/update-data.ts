@@ -4,7 +4,7 @@
 import { readFile as outputReadFile, readdir as outputReadDir } from 'node:fs/promises';
 import { createHash as outputCreateHash } from 'node:crypto';
 import { join as outputJoin } from 'node:path';
-import { fileURLToPath as outputFileURLToPath } from 'node:url';
+import { fileURLToPath as outputFileURLToPath, pathToFileURL } from 'node:url';
 
 // Console presentation; no changes to provider requests or persisted data.
 /** Presentation only: no requests, writes, filtering, or changes to updater state. */
@@ -96,11 +96,11 @@ function outputConfigEntries(config: Record<string, any>): [string, string][] {
     } else if (['AUM', 'TER', 'DIVIDEND_YIELD', 'SEC_YIELD'].includes(name)) {
       values.set(name, range(value));
     } else {
-      values.set(name, value instanceof Set ? [...value].join(',') || 'all' : Array.isArray(value) ? value.join(',') || 'all' : outputClean(value));
+      values.set(name, value instanceof Set ? Array.from(value).join(',') || 'all' : Array.isArray(value) ? value.join(',') || 'all' : outputClean(value));
     }
   }
   const first = ['MAX_FETCHES', 'REQUEST_SLEEP', 'CONCURRENCY'];
-  return [...values].sort(([a], [b]) => {
+  return Array.from(values).sort(([a], [b]) => {
     const ai = first.indexOf(a), bi = first.indexOf(b);
     return (ai < 0 ? first.length : ai) - (bi < 0 ? first.length : bi) || a.localeCompare(b);
   });
@@ -282,7 +282,7 @@ function outputCreateReporter(root: URL | string, total: number) {
     /** First [ done ] line: the statuses of every fund line this reporter printed. */
     summary(startedAt: number): string {
       const order = ['updated', 'unchanged', 'kept', 'skipped', 'failed'];
-      const statuses = [...order, ...[...tally.keys()].filter(status => !order.includes(status))];
+      const statuses = [...order, ...Array.from(tally.keys()).filter(status => !order.includes(status))];
       return `[ done      ] ${completed} fund${completed === 1 ? '' : 's'}: ${statuses.map(status => `${tally.get(status) ?? 0} ${status}`).join(', ')} in ${((Date.now() - startedAt) / 1000).toFixed(1)}s`;
     },
   };
@@ -888,7 +888,7 @@ const SEC_UA_DEFAULT = '';
 const BROWSER_UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36';
 const PROXY_SLEEP_SECONDS = 3.2; // r.jina.ai anonymous tier is ~20 requests per minute
 
-let API_ROOT = new URL('../api/goldmansachs/', import.meta.url);
+let API_ROOT = new URL('../api/goldmansachs/', pathToFileURL(__filename).href);
 let INDEX_FILE = new URL('index.json', API_ROOT);
 let STATE_FILE = new URL('update-state.json', API_ROOT);
 /** Tests point the updater at a throwaway output directory. */
@@ -1505,12 +1505,12 @@ function labelText(found: { value: string; labelText: string } | null): string {
 
 function linkUrls(source: string, pattern: RegExp): string[] {
   const urls = new Set<string>();
-  for (const match of String(source ?? '').matchAll(/\]\((https?:\/\/[^)\s]+)\)/g)) if (pattern.test(match[1])) urls.add(decodeEntities(match[1]));
-  for (const match of String(source ?? '').matchAll(/href\s*=\s*"([^"]+)"/gi)) {
+  for (const match of Array.from(String(source ?? '').matchAll(/\]\((https?:\/\/[^)\s]+)\)/g))) if (pattern.test(match[1])) urls.add(decodeEntities(match[1]));
+  for (const match of Array.from(String(source ?? '').matchAll(/href\s*=\s*"([^"]+)"/gi))) {
     const url = absoluteUrl(match[1]);
     if (url && pattern.test(url)) urls.add(url);
   }
-  return [...urls];
+  return Array.from(urls);
 }
 
 // ---------------------------------------------------------------------------
@@ -1548,7 +1548,7 @@ const FINDER_CARD_LINK = /\[([^\]]+?)\]\((https?:\/\/[^)\s]*\/funds\/detail\/(PV
  */
 export function normalizeMarkdownLinks(text: string, base = 'https://am.gs.com'): string {
   const refs = new Map<string, string>();
-  for (const match of String(text ?? '').matchAll(/^\s*\[([^\]]+)\]:\s*(\S+)/gm)) refs.set(match[1], match[2]);
+  for (const match of Array.from(String(text ?? '').matchAll(/^\s*\[([^\]]+)\]:\s*(\S+)/gm))) refs.set(match[1], match[2]);
   let out = String(text ?? '');
   if (refs.size) out = out.replace(/\[([^\]]+)\]\[([^\]]+)\]/g, (full, label, id) => (refs.has(id) ? `[${label}](${refs.get(id)})` : full));
   return out.replace(/(\[[^\]]*\]\()\/(?!\/)([^)\s]*)\)/g, `$1${base}/$2)`);
@@ -1612,7 +1612,7 @@ export function parseCatalogFunds(rows: unknown): CatalogFund[] {
     });
   }
   if (!funds.size) throw new Error('Goldman Sachs fund finder: no ETF rows found');
-  return [...funds.values()].sort((a, b) => a.ticker.localeCompare(b.ticker));
+  return Array.from(funds.values()).sort((a, b) => a.ticker.localeCompare(b.ticker));
 }
 
 export function parseCatalogText(text: string): CatalogFund[] {
@@ -1628,7 +1628,7 @@ export function parseCatalogText(text: string): CatalogFund[] {
   for (let index = 0; index < lines.length; index += 1) {
     const line = lines[index];
     FINDER_CARD_LINK.lastIndex = 0;
-    for (const match of line.matchAll(FINDER_CARD_LINK)) {
+    for (const match of Array.from(line.matchAll(FINDER_CARD_LINK))) {
       const label = cleanText(match[1].replace(/\*\*/g, ''));
       // The CUSIP cell of the performance table links to the same URL; only
       // the H2 fund-name link opens a card.
@@ -1698,7 +1698,7 @@ export function parseCatalogText(text: string): CatalogFund[] {
     }
   }
   if (!funds.size) throw new Error('Goldman Sachs fund finder: no ETF rows found');
-  return [...funds.values()].sort((a, b) => a.ticker.localeCompare(b.ticker));
+  return Array.from(funds.values()).sort((a, b) => a.ticker.localeCompare(b.ticker));
 }
 
 /** Universe seed rows as catalog entries (finder backfill). */
@@ -3041,7 +3041,7 @@ async function readKnownFunds(): Promise<Map<string, JsonRecord>> {
 export function mergePublishedRows(known: Map<string, JsonRecord>, refreshed: JsonRecord[]): JsonRecord[] {
   const merged = new Map(known);
   for (const row of refreshed) merged.set(String(row.ticker), row);
-  return [...merged.values()].sort((a, b) => String(a.ticker).localeCompare(String(b.ticker)));
+  return Array.from(merged.values()).sort((a, b) => String(a.ticker).localeCompare(String(b.ticker)));
 }
 
 async function readPreviousMeta(ticker: string): Promise<JsonRecord | null> {
@@ -3131,7 +3131,7 @@ async function writePages(fundDir: URL, ticker: string, kind: 'holdings' | 'hist
     kept.add(name);
     await writeIfChanged(new URL(name, dir), { ticker, page: page + 1, pageSize, totalRows: rows.length, headers, rows: rows.slice(page * pageSize, (page + 1) * pageSize) });
   }
-  return { pages: [...kept].sort().map((name) => `${kind}/${name}`), pageSize, totalRows: rows.length, ...(kind === 'holdings' ? { asOfDate, asOf: asOfDate ? formatDate(asOfDate) : '—', source } : { asOf: asOfDate ? formatDate(asOfDate) : '—', source }) };
+  return { pages: Array.from(kept).sort().map((name) => `${kind}/${name}`), pageSize, totalRows: rows.length, ...(kind === 'holdings' ? { asOfDate, asOf: asOfDate ? formatDate(asOfDate) : '—', source } : { asOf: asOfDate ? formatDate(asOfDate) : '—', source }) };
 }
 
 /** Removes page files that the manifest no longer lists (run after meta.json points at the new pages). */
@@ -3686,7 +3686,7 @@ function configLines(config: UpdaterConfig): string[] {
     `CONCURRENCY=${config.concurrency}`,
     `AUM=${config.aum ? JSON.stringify(config.aum) : '—'}`,
     `TER=${config.ter ? JSON.stringify(config.ter) : '—'}`,
-    `TICKERS=${config.tickers ? [...config.tickers].join(',') : 'all'}`,
+    `TICKERS=${config.tickers ? Array.from(config.tickers).join(',') : 'all'}`,
     `EDGAR_FALLBACK=${config.edgarFallback}`,
     `HISTORY_RANGE=${config.historyRange}`,
   ];
@@ -3799,9 +3799,9 @@ export async function main(env: Record<string, string | undefined> = process.env
   // The live catalog (finder plus seed; null when the finder was not read): a catalog-only row it no longer lists is dropped, never retried.
   const live = finderRead ? Array.from(catalog.keys()) : null;
   // Funds already published (index rows and funds/*/meta.json) always stay known, even when the live finder or the seed misses them.
-  for (const [ticker, row] of previous) if (!catalog.has(ticker) && (!live || row.dataFile)) catalog.set(ticker, parsePreviousFund(ticker, row));
+  for (const [ticker, row] of Array.from(previous)) if (!catalog.has(ticker) && (!live || row.dataFile)) catalog.set(ticker, parsePreviousFund(ticker, row));
 
-  const universe = [...catalog.values()].sort((a, b) => a.ticker.localeCompare(b.ticker));
+  const universe = Array.from(catalog.values()).sort((a, b) => a.ticker.localeCompare(b.ticker));
   if (!universe.length) throw new Error('No catalog rows available. Run this where am.gs.com is reachable or seed api/goldmansachs/index.json first.');
   console.log(`[ ${'catalog'.padEnd(9)} ] ${universe.length} Goldman Sachs ETFs (${catalogSource})`);
 
@@ -3861,7 +3861,7 @@ export async function main(env: Record<string, string | undefined> = process.env
   for (const fund of universe) if (!merged.has(fund.ticker)) merged.set(fund.ticker, placeholderRow(fund));
   for (const row of results) merged.set(String(row.ticker), row);
   const finalized: JsonRecord[] = [];
-  for (const row of [...merged.values()].sort((a, b) => String(a.ticker).localeCompare(String(b.ticker)))) finalized.push(await finalizeRow(row));
+  for (const row of Array.from(merged.values()).sort((a, b) => String(a.ticker).localeCompare(String(b.ticker)))) finalized.push(await finalizeRow(row));
   // the 52-week range and the swing metrics of every row from its published history pages (shared range-52w and swing blocks),
   // the dividend and the benchmark metrics, the price ranges of ranges.json and the candles of candles.json from one Yahoo daily chart per fund this run updated (shared dividends,
   // benchmark, price-ranges and candles blocks); the SPY and QQQ charts are read once per run before any fund chart
@@ -3934,7 +3934,7 @@ export const CONTROL_NAMES = [
 export type ControlName = (typeof CONTROL_NAMES)[number];
 /** Environment aliases that keep working through the resolver. */
 const CONTROL_ALIASES: Partial<Record<(typeof CONTROL_NAMES)[number], string>> = { HISTORY_PAGE_SIZE: 'HISTORICAL_PAGE_SIZE' };
-export const CONFIG_FILE_URL = new URL('./update-data.config.json', import.meta.url);
+export const CONFIG_FILE_URL = new URL('./update-data.config.json', pathToFileURL(__filename).href);
 
 export function resolveControls(
   file: unknown = {},
@@ -3988,9 +3988,9 @@ export async function runtimeControls(env: Record<string, string | undefined> = 
   return resolveControls(file, {}, {}, env);
 }
 
-if ((import.meta as { main?: boolean }).main) {
+if (require.main === module) {
   if (process.argv.some((arg) => ['-h', '--help', 'help'].includes(arg))) console.log(USAGE.trim());
-  else await main().catch((error) => { console.error(error instanceof Error ? error.stack : String(error)); process.exitCode = 1; });
+  else main().catch((error) => { console.error(error instanceof Error ? error.stack : String(error)); process.exitCode = 1; });
 }
 
 // <holdings-guard> shared block of .claude/tools/etfs/etf-std/holdings-guard.block.ts, applied by apply-holdings-guard.ts: never edit it in one repo
