@@ -1,5 +1,6 @@
 // Bun's test runner provides these globals at runtime.
 /// <reference types="bun" />
+/// <reference lib="esnext" />
 import { afterEach, beforeEach, describe, expect, test } from 'bun:test';
 import { cpSync, existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
@@ -466,7 +467,7 @@ const realLog = console.log;
 const initialExitCode = process.exitCode;
 const initialTz = process.env.TZ;
 
-const readRepo = (path: string) => readFileSync(new URL(`../${path}`, import.meta.url), 'utf8');
+const readRepo = (path: string) => readFileSync(new URL(`../${path}`, pathToFileURL(__filename).href), 'utf8');
 const configFile = () => JSON.parse(readRepo('scripts/update-data.config.json')) as Record<string, string>;
 const rowFor = (index: { funds: Array<{ ticker: string }> }, ticker: string) => index.funds.find((row) => row.ticker === ticker) as any;
 
@@ -650,7 +651,7 @@ describe('controls 2', () => {
     for (const key of ['aum', 'ter', 'dividendYield', 'secYield'] as const) expect(config[key]).toBeUndefined();
     const controls = await runtimeControls({ TICKERS: 'GSLC GBIL', SKIP_YAHOO: 'true', PERFORMANCE_1Y: '15:' });
     const overridden = readConfig(controls);
-    expect([...(overridden.tickers ?? [])]).toEqual(['GSLC', 'GBIL']);
+    expect(Array.from((overridden.tickers ?? []))).toEqual(['GSLC', 'GBIL']);
     expect(overridden.skipYahoo).toBe(true);
     expect(overridden.performance['1Y']).toEqual({ min: 15, max: undefined });
   });
@@ -720,7 +721,7 @@ describe('parsing', () => {
 
   test('dates parse the same in every time zone, east and west of UTC', () => {
     const dates = ['Sep 17 2026', 'September 5 2026', 'Oct 24, 2026', '24 Oct 2026', '10/24/2026', '10/24/26', '2026-10-24', 'not a date'];
-    const script = `import { toIsoDate } from ${JSON.stringify(new URL('./update-data.ts', import.meta.url).pathname)}; console.log(${JSON.stringify(dates)}.map((raw) => toIsoDate(raw)).join('|'));`;
+    const script = `import { toIsoDate } from ${JSON.stringify(new URL('./update-data.ts', pathToFileURL(__filename).href).pathname)}; console.log(${JSON.stringify(dates)}.map((raw) => toIsoDate(raw)).join('|'));`;
     for (const tz of ['Pacific/Kiritimati', 'Asia/Tokyo', 'America/Los_Angeles', 'UTC']) {
       const child = Bun.spawnSync([process.execPath, '-e', script], { env: { NODE_ENV: 'test', PATH: process.env.PATH ?? '', TZ: tz } });
       expect(new TextDecoder().decode(child.stdout).trim()).toBe('2026-09-17|2026-09-05|2026-10-24|2026-10-24|2026-10-24|2026-10-24|2026-10-24|not a date');
@@ -1158,7 +1159,7 @@ describe('pipeline', () => {
     const root = mkdtempSync(join(tmpdir(), 'gs-no-shrink-'));
     try {
       mkdirSync(join(root, 'scripts'), { recursive: true });
-      for (const file of ['update-data.ts', 'update-data.config.json']) cpSync(new URL(file, import.meta.url), join(root, 'scripts', file));
+      for (const file of ['update-data.ts', 'update-data.config.json']) cpSync(new URL(file, pathToFileURL(__filename).href), join(root, 'scripts', file));
       const api = join(root, 'api', 'goldmansachs');
       const indexed = ['AAAU', 'GBIL', 'GSLC', 'ZZIDX'];
       for (const ticker of [...indexed, 'ZZMETA']) {
