@@ -906,6 +906,12 @@ const GS_HOLDINGS_EXTRA_HEADERS = ['ISIN', 'SEDOL'];
 export const HOLDINGS_GUARD_RELAX: Record<string, string[]> = {};
 /** Funds the issuer closed, each confirmed from an SEC filing or the issuer notice (`source`): never fetched or guarded, last published data kept, index row marked closed. */
 export const CLOSED_FUNDS: ClosedFund[] = [];
+
+/**
+ * Funds listed first on TXSE ("TXSE" in the issuer data; listing exchange code F of the Nasdaq Trader file of 2026-12-24, TXSE at Yahoo): not one of the valid
+ * exchanges, never published. The row's own exchange decides, this list only while no source names one. Delete a fund that moves to a valid exchange
+ */
+export const OFF_EXCHANGE_FUNDS: string[] = ['GGUS', 'GSUS', 'GVUS'];
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const TRUTHY = new Set(['1', 'true', 'yes', 'y', 'on']);
 const AUM_BOUNDS = { nano: [0, 10_000_000], micro: [10_000_000, 300_000_000], small: [300_000_000, 2_000_000_000], mid: [2_000_000_000, 10_000_000_000], large: [10_000_000_000, undefined] } as const;
@@ -3862,6 +3868,7 @@ export async function main(env: Record<string, string | undefined> = process.env
   for (const row of results) merged.set(String(row.ticker), row);
   const finalized: JsonRecord[] = [];
   for (const row of Array.from(merged.values()).sort((a, b) => String(a.ticker).localeCompare(String(b.ticker)))) finalized.push(await finalizeRow(row));
+  const offExchange = takeOffExchange(finalized, Array.from(previous.values()), { full: !config.tickers, known: OFF_EXCHANGE_FUNDS }); // valid-exchange block: only Cboe, Nasdaq, NYSE and NYSE Arca
   // the 52-week range and the swing metrics of every row from its published history pages (shared range-52w and swing blocks),
   // the dividend and the benchmark metrics, the price ranges of ranges.json and the candles of candles.json from one Yahoo daily chart per fund this run updated (shared dividends,
   // benchmark, price-ranges and candles blocks); the SPY and QQQ charts are read once per run before any fund chart
@@ -3899,6 +3906,7 @@ export async function main(env: Record<string, string | undefined> = process.env
   });
   await writePriceRanges(API_ROOT, funds, { rows: config.skipYahoo ? {} : rangeRows.seen, onError: (ticker, error) => outputNote(`[ ranges    ] ${ticker}: ${error instanceof Error ? error.message : String(error)}; published price ranges kept`) });
   await writeCandles(API_ROOT, funds, { rows: config.skipYahoo ? {} : candleRows.seen, onError: (ticker, error) => outputNote(`[ candles   ] ${ticker}: ${error instanceof Error ? error.message : String(error)}; published candles kept`) });
+  await removeFundFiles(API_ROOT, offExchange);
   await reportStaleNav(funds); // stale-nav block: a brand whose newest NAV date stands still is a warning in the run
   // Q28: a fund is announced on its first successful publish (a catalog-only row is not published), new catalog-only rows as pending
   const newFunds = newFundsLines(newFundsReport(Array.from(previous.values()), funds));
@@ -7479,3 +7487,63 @@ export async function reportStaleNav(rows: ReadonlyArray<StaleNavRow>, now?: Dat
   }
 }
 // </stale-nav>
+
+// <valid-exchange> shared block of .claude/tools/etfs/etf-std/valid-exchange.block.ts, applied by apply-block.ts: never edit it in one repo
+/** An index row as far as this block reads it. */
+export type ExchangeRow = { ticker?: unknown; exchange?: unknown };
+
+/**
+ * True for the only valid exchanges (Cboe, Nasdaq, NYSE, NYSE Arca and American, by name, Yahoo code or MIC), false for any
+ * other named venue (TXSE, OTC, foreign), null when the row names none.
+ */
+export function onValidExchange(exchange: unknown): boolean | null {
+  const name = String(exchange ?? '').trim();
+  if (!/[a-z]/i.test(name) || /^(n\/a|null|undefined|unknown)$/i.test(name)) return null;
+  if (/texas|chicago|otc|over.the.counter/i.test(name)) return false;
+  return /^(nasdaq|nyse|new york stock exchange|national association of securities dealers|cboe|bats)/i.test(name)
+    || /^(NGM|NMS|NCM|NYQ|PCX|ASE|BTS|XNAS|XNGS|XNMS|XNCM|XNYS|ARCX|XASE)$/i.test(name);
+}
+
+/**
+ * Takes the funds off the valid exchanges out of `rows` (in place) and returns their tickers. `known`: funds proven to be
+ * listed elsewhere, used only while the row names no exchange (a failed source must not bring them back). A published fund
+ * leaves only in a `full` run, and only while at most 3 funds or 5% of the feed go at once: more is a broken source, then
+ * the published rows stay. A fund that is not published yet is never added.
+ */
+export function takeOffExchange(rows: ExchangeRow[], previous: ReadonlyArray<ExchangeRow>, options: { full: boolean; known?: ReadonlyArray<string> }): string[] {
+  const published = previous.map((row) => String(row.ticker));
+  const venue = (row: ExchangeRow): string | null => {
+    const valid = onValidExchange(row.exchange);
+    if (valid === false) return String(row.exchange);
+    return valid === null && (options.known ?? []).indexOf(String(row.ticker)) >= 0 ? 'known' : null;
+  };
+  const off = rows.filter((row) => venue(row) !== null);
+  const leaving = off.filter((row) => published.indexOf(String(row.ticker)) >= 0);
+  const broken = leaving.length > Math.max(3, Math.floor(published.length * 0.05));
+  if (options.full && broken) console.warn(`[ exchange  ] WARNING ${leaving.length} of ${published.length} published funds look off the valid exchanges: a broken source, none is dropped`);
+  const out = options.full && !broken ? off : off.filter((row) => leaving.indexOf(row) < 0);
+  if (out.length) console.log(`[ exchange  ] off the valid exchanges, not published: ${out.map((row) => `${row.ticker} (${venue(row)})`).join(', ')}`);
+  for (const row of out) rows.splice(rows.indexOf(row), 1);
+  return out.map((row) => String(row.ticker));
+}
+
+/** Removes funds/<T>/ and the tradingview.json stamp of funds that left the feed; ranges.json and candles.json follow the index rows. */
+export async function removeFundFiles(feedRoot: URL | string, tickers: ReadonlyArray<string>): Promise<void> {
+  if (!tickers.length) return;
+  const fs = await import('node:fs/promises');
+  const { pathToFileURL } = await import('node:url');
+  const root = feedRoot instanceof URL ? new URL(feedRoot.href.replace(/\/?$/, '/')) : new URL(pathToFileURL(String(feedRoot).replace(/\/?$/, '/')).href);
+  for (const ticker of tickers) if (/^[A-Z0-9][A-Z0-9.-]*$/.test(ticker)) await fs.rm(new URL(`funds/${ticker}/`, root), { recursive: true, force: true });
+  const file = new URL('tradingview.json', root);
+  const text = await fs.readFile(file, 'utf8').catch(() => null);
+  if (text === null) return;
+  let stamps: { tickers?: Record<string, unknown> };
+  try { stamps = JSON.parse(text); } catch { return; }
+  const listed = tickers.filter((ticker) => stamps?.tickers?.[ticker] !== undefined);
+  if (!listed.length || !stamps.tickers) return;
+  for (const ticker of listed) delete stamps.tickers[ticker];
+  const temp = new URL(`tradingview.json.${process.pid}.tmp`, root);
+  await fs.writeFile(temp, `${JSON.stringify(stamps, null, 2)}\n`, 'utf8');
+  await fs.rename(temp, file);
+}
+// </valid-exchange>

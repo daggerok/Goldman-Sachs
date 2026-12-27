@@ -8,6 +8,8 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import {
   CLOSED_FUNDS,
+  onValidExchange,
+  takeOffExchange,
   CONTROL_NAMES,
   HOLDINGS_GUARD_RELAX,
   DERIVED_RETURNS_BASIS,
@@ -1682,6 +1684,31 @@ describe('pipeline 5', () => {
 // ---------------------------------------------------------------------------
 // network: concurrency, pacing, timeouts, retries, request URLs
 // ---------------------------------------------------------------------------
+
+describe('pipeline 6', () => {
+  test('a fund listed off the valid exchanges leaves the feed with every file in a run without TICKERS, a TICKERS run keeps it, it does not come back', async () => {
+    expect(['NYSE Arca', 'NASDAQ - XNAS', 'Cboe BZX', 'NGM', 'PCX', 'BTS'].map(onValidExchange)).toEqual([true, true, true, true, true, true]);
+    expect(['TXSE', 'TEX', 'OTC Markets OTCQB', 'NYSE Texas', 'LSE', '', '—', null].map(onValidExchange)).toEqual([false, false, false, false, false, null, null, null]);
+    const many = Array.from({ length: 5 }, (_, i) => ({ ticker: `F${i}`, exchange: 'TXSE' }));
+    expect(takeOffExchange(many.slice(), many, { full: true })).toEqual([]); // most of the feed at once: a broken source
+    const blank = [{ ticker: 'AAA', exchange: '' }, { ticker: 'NEW', exchange: '' }];
+    expect([takeOffExchange(blank, [], { full: false, known: ['NEW'] }), blank.map((row) => row.ticker)]).toEqual([['NEW'], ['AAA']]);
+    let answer = detailWithHoldings(ALL_HOLDINGS);
+    const world = mockWorld({ handler: (url) => (url.includes('/services/funds/detail/PV102645/') ? new Response(answer) : undefined) });
+    await run({ TICKERS: THREE });
+    const rows = readJson(world, 'index.json').funds.length;
+    expect(rowFor(readJson(world, 'index.json'), 'GGUS')).toBeUndefined(); // of OFF_EXCHANGE_FUNDS, the seed names no exchange
+    answer = answer.replaceAll('NYSE Arca', 'TXSE');
+    await run({ TICKERS: 'GBIL' });
+    expect(rowFor(readJson(world, 'index.json'), 'GBIL')).toMatchObject({ exchange: 'TXSE' });
+    for (const controls of [{ MAX_FETCHES: '1' }, { TICKERS: 'GBIL' }] as Array<Record<string, string>>) {
+      await run(controls);
+      expect(readJson(world, 'index.json').funds).toHaveLength(rows - 1);
+      expect(Object.keys(snapshot(world.api)).filter((path) => path.includes('GBIL/'))).toEqual([]);
+      for (const file of ['ranges', 'candles']) expect(readJson(world, `${file}.json`)[file].GBIL).toBeUndefined();
+    }
+  }, 30_000);
+});
 
 describe('network', () => {
   test('in-flight requests peak at 1 with CONCURRENCY=1 and at N with CONCURRENCY=N', async () => {

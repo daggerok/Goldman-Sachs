@@ -272,6 +272,7 @@ The app reads the static feed `./api/goldmansachs`, built from: Goldman Sachs As
 
 Each fund carries a derived `metrics` object that powers the catalog columns shared with the sibling sites:
 
+- Only funds listed on Cboe, Nasdaq, NYSE or NYSE Arca are published. A full run drops a fund whose `exchange` is another venue (GGUS, GSUS and GVUS are on TXSE) with all its files; more than 3 funds or 5% of the feed at once is taken for a broken source and nothing is dropped
 - `ytd` / `tr1y` - official YTD and 1-year returns -> *YTD Return*, *TR 1Y*
 - `cagr3y` / `cagr5y` / `cagr10y` - published annualized 3Y/5Y/10Y figures -> *CAGR 3Y/5Y/10Y*
 - `tr3y` / `tr5y` / `tr10y` - cumulative 3Y/5Y/10Y figures `(1 + CAGR)^n - 1` -> *TR 3Y/5Y/10Y*
