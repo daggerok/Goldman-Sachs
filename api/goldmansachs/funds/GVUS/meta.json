@@ -35,14 +35,14 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$65.25",
-    "value": 65.25,
-    "asOfDate": "Dec 23 2026"
+    "display": "$65.78",
+    "value": 65.78,
+    "asOfDate": "Dec 25 2026"
   },
   "marketPrice": {
-    "display": "$65.28",
-    "value": 65.28,
-    "asOfDate": "Dec 22 2026",
+    "display": "$65.90",
+    "value": 65.9,
+    "asOfDate": "Dec 24 2026",
     "source": "official fund page Pricing Table"
   },
   "closePriceAsOfDate": "Dec 22 2026",
@@ -53,9 +53,9 @@
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$471.45 M",
-    "value": 471450000,
-    "asOfDate": "Dec 23 2026",
+    "display": "$473.06 M",
+    "value": 473062500,
+    "asOfDate": "Dec 25 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
@@ -271,11 +271,10 @@
       "holdings/004.json"
     ],
     "pageSize": 250,
-    "totalRows": 858,
-    "asOfDate": "2026-12-23",
-    "asOf": "Dec 23 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-23)",
-    "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
+    "totalRows": 857,
+    "asOfDate": "2026-12-24",
+    "asOf": "Dec 24 2026",
+    "source": "TradingView",
     "publishedTotalHoldings": 857
   },
   "history": {
