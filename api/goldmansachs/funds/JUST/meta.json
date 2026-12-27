@@ -13,7 +13,7 @@
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/JUST",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-23)",
+    "holdingsSource": "TradingView",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,27 +35,27 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$105.38",
-    "value": 105.38,
-    "asOfDate": "Dec 24 2026"
+    "display": "$104.61",
+    "value": 104.61,
+    "asOfDate": "Dec 23 2026"
   },
   "marketPrice": {
-    "display": "$105.30",
-    "value": 105.298,
-    "asOfDate": "Dec 24 2026",
+    "display": "$104.48",
+    "value": 104.48,
+    "asOfDate": "Dec 23 2026",
     "source": "official fund page Pricing Table"
   },
   "closePriceAsOfDate": "Dec 23 2026",
   "premiumDiscount": {
-    "display": "-0.08%",
-    "value": -0.08,
-    "asOfDate": "Dec 24 2026",
+    "display": "-0.12%",
+    "value": -0.12,
+    "asOfDate": "Dec 23 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$530.90 M",
-    "value": 530895750,
-    "asOfDate": "Dec 24 2026",
+    "display": "$530.87 M",
+    "value": 530870000,
+    "asOfDate": "Dec 23 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
@@ -357,7 +357,7 @@
     "asOfDate": "2026-12-24",
     "asOf": "Dec 24 2026",
     "source": "TradingView",
-    "publishedTotalHoldings": 454
+    "publishedTotalHoldings": 453
   },
   "history": {
     "pages": [
