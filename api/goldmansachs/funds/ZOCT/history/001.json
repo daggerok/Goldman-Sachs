@@ -2,7 +2,7 @@
   "ticker": "ZOCT",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 561,
+  "totalRows": 565,
   "headers": [
     "Date",
     "Close",
@@ -3375,6 +3375,30 @@
       "Close": "28.091999053955078",
       "Adj Close": "28.09",
       "Volume": "22200"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "28.079999923706055",
+      "Adj Close": "28.08",
+      "Volume": "22000"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "28.048999786376953",
+      "Adj Close": "28.05",
+      "Volume": "21700"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "28.0049991607666",
+      "Adj Close": "28",
+      "Volume": "43800"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "27.905000686645508",
+      "Adj Close": "27.91",
+      "Volume": "25096"
     }
   ]
 }

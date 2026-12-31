@@ -2,7 +2,7 @@
   "ticker": "AJAN",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 749,
+  "totalRows": 753,
   "headers": [
     "Date",
     "Close",
@@ -4503,6 +4503,30 @@
       "Close": "28.71500015258789",
       "Adj Close": "28.72",
       "Volume": "12800"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "28.700000762939453",
+      "Adj Close": "28.7",
+      "Volume": "2000"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "28.722000122070312",
+      "Adj Close": "28.72",
+      "Volume": "1400"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "28.67300033569336",
+      "Adj Close": "28.67",
+      "Volume": "1700"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "28.559999465942383",
+      "Adj Close": "28.56",
+      "Volume": "953"
     }
   ]
 }

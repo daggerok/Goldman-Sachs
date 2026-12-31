@@ -2,7 +2,7 @@
   "ticker": "IBFR",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 212,
+  "totalRows": 216,
   "headers": [
     "Date",
     "Close",
@@ -1281,6 +1281,30 @@
       "Close": "49",
       "Adj Close": "49",
       "Volume": "300"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "49",
+      "Adj Close": "49",
+      "Volume": "100"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "49.029998779296875",
+      "Adj Close": "49.03",
+      "Volume": "1400"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "48.97999954223633",
+      "Adj Close": "48.98",
+      "Volume": "3200"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "48.54010009765625",
+      "Adj Close": "48.54",
+      "Volume": "1001"
     }
   ]
 }

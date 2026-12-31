@@ -2,7 +2,7 @@
   "ticker": "GBND",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 378,
+  "totalRows": 382,
   "headers": [
     "Date",
     "Close",
@@ -2277,6 +2277,30 @@
       "Close": "48.63999938964844",
       "Adj Close": "48.64",
       "Volume": "115500"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "48.59000015258789",
+      "Adj Close": "48.59",
+      "Volume": "41700"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "48.529998779296875",
+      "Adj Close": "48.53",
+      "Volume": "69000"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "48.52000045776367",
+      "Adj Close": "48.52",
+      "Volume": "48800"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "47.900001525878906",
+      "Adj Close": "47.9",
+      "Volume": "71926"
     }
   ]
 }

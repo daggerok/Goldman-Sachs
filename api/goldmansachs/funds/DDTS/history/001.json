@@ -2,7 +2,7 @@
   "ticker": "DDTS",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 332,
+  "totalRows": 336,
   "headers": [
     "Date",
     "Close",
@@ -2001,6 +2001,30 @@
       "Close": "22.7450008392334",
       "Adj Close": "22.75",
       "Volume": "300"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "22.739999771118164",
+      "Adj Close": "22.74",
+      "Volume": "100"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "22.698999404907227",
+      "Adj Close": "22.7",
+      "Volume": "5900"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "22.621999740600586",
+      "Adj Close": "22.62",
+      "Volume": "5500"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "22.454999923706055",
+      "Adj Close": "22.45",
+      "Volume": "40154"
     }
   ]
 }

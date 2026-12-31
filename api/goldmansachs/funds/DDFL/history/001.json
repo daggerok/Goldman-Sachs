@@ -2,7 +2,7 @@
   "ticker": "DDFL",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 375,
+  "totalRows": 379,
   "headers": [
     "Date",
     "Close",
@@ -2259,6 +2259,30 @@
       "Close": "21.56999969482422",
       "Adj Close": "21.57",
       "Volume": "4400"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "21.59000015258789",
+      "Adj Close": "21.59",
+      "Volume": "129600"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "21.530000686645508",
+      "Adj Close": "21.53",
+      "Volume": "56500"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "21.486000061035156",
+      "Adj Close": "21.49",
+      "Volume": "1900"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "21.452499389648438",
+      "Adj Close": "21.45",
+      "Volume": "17855"
     }
   ]
 }

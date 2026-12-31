@@ -2,7 +2,7 @@
   "ticker": "QFLR",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 733,
+  "totalRows": 737,
   "headers": [
     "Date",
     "Close",
@@ -4407,6 +4407,30 @@
       "Close": "33.40999984741211",
       "Adj Close": "33.41",
       "Volume": "29300"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "33.41999816894531",
+      "Adj Close": "33.42",
+      "Volume": "59600"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "33.400001525878906",
+      "Adj Close": "33.4",
+      "Volume": "33400"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "33.2599983215332",
+      "Adj Close": "33.26",
+      "Volume": "89700"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "33.06999969482422",
+      "Adj Close": "33.07",
+      "Volume": "69693"
     }
   ]
 }

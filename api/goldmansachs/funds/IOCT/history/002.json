@@ -2,7 +2,7 @@
   "ticker": "IOCT",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1314,
+  "totalRows": 1318,
   "headers": [
     "Date",
     "Close",
@@ -1893,6 +1893,30 @@
       "Close": "37.349998474121094",
       "Adj Close": "37.35",
       "Volume": "3600"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "37.224998474121094",
+      "Adj Close": "37.22",
+      "Volume": "4500"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "37.16400146484375",
+      "Adj Close": "37.16",
+      "Volume": "3300"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "37.130001068115234",
+      "Adj Close": "37.13",
+      "Volume": "8600"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "36.959999084472656",
+      "Adj Close": "36.96",
+      "Volume": "6211"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "ZJUN",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 395,
+  "totalRows": 399,
   "headers": [
     "Date",
     "Close",
@@ -2379,6 +2379,30 @@
       "Close": "27.56999969482422",
       "Adj Close": "27.57",
       "Volume": "300"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "27.53499984741211",
+      "Adj Close": "27.54",
+      "Volume": "203900"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "27.540000915527344",
+      "Adj Close": "27.54",
+      "Volume": "10700"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "27.469999313354492",
+      "Adj Close": "27.47",
+      "Volume": "17100"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "27.334999084472656",
+      "Adj Close": "27.33",
+      "Volume": "6781"
     }
   ]
 }

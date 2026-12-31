@@ -2,7 +2,7 @@
   "ticker": "XBJA",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1250,
+  "totalRows": 1254,
   "headers": [
     "Date",
     "Close",
@@ -1509,6 +1509,30 @@
       "Close": "35.47999954223633",
       "Adj Close": "35.48",
       "Volume": "13000"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "35.5",
+      "Adj Close": "35.5",
+      "Volume": "2400"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "35.5099983215332",
+      "Adj Close": "35.51",
+      "Volume": "26200"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "35.49399948120117",
+      "Adj Close": "35.49",
+      "Volume": "6400"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "35.5099983215332",
+      "Adj Close": "35.51",
+      "Volume": "4398"
     }
   ]
 }

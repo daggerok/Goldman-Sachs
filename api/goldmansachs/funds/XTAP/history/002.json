@@ -2,7 +2,7 @@
   "ticker": "XTAP",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1441,
+  "totalRows": 1445,
   "headers": [
     "Date",
     "Close",
@@ -2655,6 +2655,30 @@
       "Close": "47.45000076293945",
       "Adj Close": "47.45",
       "Volume": "1000"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "47.51499938964844",
+      "Adj Close": "47.51",
+      "Volume": "700"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "47.470001220703125",
+      "Adj Close": "47.47",
+      "Volume": "800"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "47.29600143432617",
+      "Adj Close": "47.3",
+      "Volume": "500"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "47",
+      "Adj Close": "47",
+      "Volume": "1501"
     }
   ]
 }

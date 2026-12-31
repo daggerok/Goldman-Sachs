@@ -2,7 +2,7 @@
   "ticker": "GSSC",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2380,
+  "totalRows": 2384,
   "headers": [
     "Date",
     "Close",
@@ -2289,6 +2289,30 @@
       "Close": "83.80000305175781",
       "Adj Close": "83.8",
       "Volume": "17800"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "83.52999877929688",
+      "Adj Close": "83.53",
+      "Volume": "36900"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "83.58999633789062",
+      "Adj Close": "83.59",
+      "Volume": "64100"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "82.33999633789062",
+      "Adj Close": "82.34",
+      "Volume": "41700"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "81.59062194824219",
+      "Adj Close": "81.59",
+      "Volume": "39820"
     }
   ]
 }

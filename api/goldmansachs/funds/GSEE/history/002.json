@@ -2,7 +2,7 @@
   "ticker": "GSEE",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1660,
+  "totalRows": 1664,
   "headers": [
     "Date",
     "Close",
@@ -3969,6 +3969,30 @@
       "Close": "57.97200012207031",
       "Adj Close": "57.97",
       "Volume": "3500"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "57.500999450683594",
+      "Adj Close": "57.5",
+      "Volume": "2700"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "57.04999923706055",
+      "Adj Close": "57.05",
+      "Volume": "111200"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "57.237998962402344",
+      "Adj Close": "57.24",
+      "Volume": "95800"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "56.970001220703125",
+      "Adj Close": "56.97",
+      "Volume": "87410"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "PJAN",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2006,
+  "totalRows": 2010,
   "headers": [
     "Date",
     "Close",
@@ -45,6 +45,30 @@
       "Close": "50.66999816894531",
       "Adj Close": "50.67",
       "Volume": "27400"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "50.56999969482422",
+      "Adj Close": "50.57",
+      "Volume": "88300"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "50.40999984741211",
+      "Adj Close": "50.41",
+      "Volume": "105000"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "49.95000076293945",
+      "Adj Close": "49.95",
+      "Volume": "181400"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "49.45000076293945",
+      "Adj Close": "49.45",
+      "Volume": "731628"
     }
   ]
 }

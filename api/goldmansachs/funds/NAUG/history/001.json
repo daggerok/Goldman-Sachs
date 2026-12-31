@@ -2,7 +2,7 @@
   "ticker": "NAUG",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 603,
+  "totalRows": 607,
   "headers": [
     "Date",
     "Close",
@@ -3627,6 +3627,30 @@
       "Close": "32.29999923706055",
       "Adj Close": "32.3",
       "Volume": "1000"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "32.26599884033203",
+      "Adj Close": "32.27",
+      "Volume": "1200"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "32.130001068115234",
+      "Adj Close": "32.13",
+      "Volume": "4400"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "31.989999771118164",
+      "Adj Close": "31.99",
+      "Volume": "9300"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "31.670000076293945",
+      "Adj Close": "31.67",
+      "Volume": "2682"
     }
   ]
 }

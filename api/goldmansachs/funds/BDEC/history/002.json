@@ -2,7 +2,7 @@
   "ticker": "BDEC",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1776,
+  "totalRows": 1780,
   "headers": [
     "Date",
     "Close",
@@ -4665,6 +4665,30 @@
       "Close": "53.15999984741211",
       "Adj Close": "53.16",
       "Volume": "9400"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "53.03300094604492",
+      "Adj Close": "53.03",
+      "Volume": "13200"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "52.970001220703125",
+      "Adj Close": "52.97",
+      "Volume": "8500"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "52.650001525878906",
+      "Adj Close": "52.65",
+      "Volume": "6600"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "52.20000076293945",
+      "Adj Close": "52.2",
+      "Volume": "4830"
     }
   ]
 }

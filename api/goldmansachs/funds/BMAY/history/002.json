@@ -2,7 +2,7 @@
   "ticker": "BMAY",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1672,
+  "totalRows": 1676,
   "headers": [
     "Date",
     "Close",
@@ -4041,6 +4041,30 @@
       "Close": "47.790000915527344",
       "Adj Close": "47.79",
       "Volume": "16500"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "47.65599822998047",
+      "Adj Close": "47.66",
+      "Volume": "600"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "47.54199981689453",
+      "Adj Close": "47.54",
+      "Volume": "500"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "47.233001708984375",
+      "Adj Close": "47.23",
+      "Volume": "1200"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "46.84000015258789",
+      "Adj Close": "46.84",
+      "Volume": "1513"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "ZAUG",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 603,
+  "totalRows": 607,
   "headers": [
     "Date",
     "Close",
@@ -3627,6 +3627,30 @@
       "Close": "27.8700008392334",
       "Adj Close": "27.87",
       "Volume": "1700"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "27.860000610351562",
+      "Adj Close": "27.86",
+      "Volume": "400"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "27.829999923706055",
+      "Adj Close": "27.83",
+      "Volume": "21600"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "27.739999771118164",
+      "Adj Close": "27.74",
+      "Volume": "7000"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "27.670000076293945",
+      "Adj Close": "27.67",
+      "Volume": "6165"
     }
   ]
 }

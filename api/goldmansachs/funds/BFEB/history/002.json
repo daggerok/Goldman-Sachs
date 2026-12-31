@@ -2,7 +2,7 @@
   "ticker": "BFEB",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1734,
+  "totalRows": 1738,
   "headers": [
     "Date",
     "Close",
@@ -4413,6 +4413,30 @@
       "Close": "52.970001220703125",
       "Adj Close": "52.97",
       "Volume": "8200"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "52.80099868774414",
+      "Adj Close": "52.8",
+      "Volume": "900"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "52.62200164794922",
+      "Adj Close": "52.62",
+      "Volume": "1100"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "52.236000061035156",
+      "Adj Close": "52.24",
+      "Volume": "1500"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "51.790000915527344",
+      "Adj Close": "51.79",
+      "Volume": "2201"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "DDFJ",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 247,
+  "totalRows": 251,
   "headers": [
     "Date",
     "Close",
@@ -1491,6 +1491,30 @@
       "Close": "20.360000610351562",
       "Adj Close": "20.36",
       "Volume": "6300"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "20.364999771118164",
+      "Adj Close": "20.36",
+      "Volume": "11300"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "20.315000534057617",
+      "Adj Close": "20.31",
+      "Volume": "89300"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "20.139999389648438",
+      "Adj Close": "20.14",
+      "Volume": "134600"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "19.950000762939453",
+      "Adj Close": "19.95",
+      "Volume": "414952"
     }
   ]
 }

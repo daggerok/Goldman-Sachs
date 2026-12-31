@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV109510/38149W440/goldman-sachs-growth-opportunities-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV109510/38149W440/goldman-sachs-growth-opportunities-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 23 2026",
+    "productPageAsOf": "Dec 30 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV109510/38149W440/goldman-sachs-growth-opportunities-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GSGO",
-    "holdingsSource": "TradingView",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-30)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "Yahoo Finance chart dividend events (fund-page Distributions table unavailable)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,34 +35,34 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$39.31",
-    "value": 39.31,
-    "asOfDate": "Dec 23 2026"
+    "display": "$38.79",
+    "value": 38.79,
+    "asOfDate": "Dec 30 2026"
   },
   "marketPrice": {
-    "display": "$39.28",
-    "value": 39.28,
-    "asOfDate": "Dec 23 2026",
+    "display": "$38.77",
+    "value": 38.77,
+    "asOfDate": "Dec 30 2026",
     "source": "official fund page Pricing Table"
   },
-  "closePriceAsOfDate": "Dec 23 2026",
+  "closePriceAsOfDate": "Dec 30 2026",
   "premiumDiscount": {
-    "display": "-0.08%",
-    "value": -0.08,
-    "asOfDate": "Dec 23 2026",
+    "display": "-0.06%",
+    "value": -0.06,
+    "asOfDate": "Dec 30 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$165.65 M",
-    "value": 165650000,
-    "asOfDate": "Dec 23 2026",
+    "display": "$163.87 M",
+    "value": 163870000,
+    "asOfDate": "Dec 30 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 54,
-    "bidAskMidpoint": 39.28,
+    "bidAskMidpoint": 38.8,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 28,
@@ -70,8 +70,8 @@
     "discountDays": 34
   },
   "yields": {
-    "dividendYield": 5.34,
-    "dividendYieldText": "5.34%",
+    "dividendYield": 5.49,
+    "dividendYieldText": "5.49%",
     "dividendYieldBasis": "indicated",
     "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
     "distributionRate": null,
@@ -82,25 +82,25 @@
   "returns": {
     "derivedFrom": "estimated from Yahoo Finance adjusted market-price closes (chart API), not official Goldman Sachs NAV returns; performanceAsOf is the last close date",
     "monthEnd": {
-      "asOfDate": "Dec 24 2026",
-      "mo1": 8.05,
-      "mo1Text": "8.05%",
+      "asOfDate": "Dec 31 2026",
+      "mo1": -0.8,
+      "mo1Text": "-0.80%",
       "mo3": null,
       "mo3Text": "—",
-      "qtd": -8.7,
-      "qtdText": "-8.70%",
-      "ytd": 3.79,
-      "ytdText": "3.79%",
-      "yr1": 2.44,
-      "yr1Text": "2.44%",
+      "qtd": -11.29,
+      "qtdText": "-11.29%",
+      "ytd": 0.84,
+      "ytdText": "0.84%",
+      "yr1": 0.05,
+      "yr1Text": "0.05%",
       "yr3": null,
       "yr3Text": "—",
       "yr5": null,
       "yr5Text": "—",
       "yr10": null,
       "yr10Text": "—",
-      "sinceInception": 4.71,
-      "sinceInceptionText": "4.71%"
+      "sinceInception": 1.97,
+      "sinceInceptionText": "1.97%"
     },
     "quarterEnd": {
       "asOfDate": "Sep 30 2026",
@@ -151,49 +151,49 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 23 2026",
-    "asOf": "Dec 23 2026",
-    "top10Pct": 47.98,
+    "asOfDate": "Dec 30 2026",
+    "asOf": "Dec 30 2026",
+    "top10Pct": 47.66,
     "rows": [
       {
         "name": "Alphabet Inc",
-        "weight": 9.08
+        "weight": 8.97
       },
       {
         "name": "NVIDIA Corp",
-        "weight": 7.62
+        "weight": 7.5
       },
       {
         "name": "Microsoft Corp",
-        "weight": 5.93
+        "weight": 6.03
       },
       {
         "name": "Meta Platforms Inc",
-        "weight": 5.69
+        "weight": 5.57
       },
       {
         "name": "Advanced Micro Devices Inc",
-        "weight": 4.38
-      },
-      {
-        "name": "Micron Technology Inc",
-        "weight": 3.4
+        "weight": 4.31
       },
       {
         "name": "Broadcom Inc",
-        "weight": 3.29
+        "weight": 3.28
       },
       {
         "name": "Eli Lilly & Co",
-        "weight": 3.15
+        "weight": 3.21
       },
       {
-        "name": "Mastercard Inc",
-        "weight": 2.78
+        "name": "Micron Technology Inc",
+        "weight": 3.12
       },
       {
         "name": "Palo Alto Networks Inc",
-        "weight": 2.66
+        "weight": 2.84
+      },
+      {
+        "name": "Mastercard Inc",
+        "weight": 2.83
       }
     ]
   },
@@ -203,9 +203,10 @@
     ],
     "pageSize": 250,
     "totalRows": 55,
-    "asOfDate": "2026-12-24",
-    "asOf": "Dec 24 2026",
-    "source": "TradingView",
+    "asOfDate": "2026-12-30",
+    "asOf": "Dec 30 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-30)",
+    "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
     "publishedTotalHoldings": 54
   },
   "history": {
@@ -213,8 +214,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 278,
-    "asOf": "Dec 24 2026",
+    "totalRows": 282,
+    "asOf": "Dec 31 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

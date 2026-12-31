@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV102391/381430206/goldman-sachs-active-beta-emerging-markets-equity-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV102391/381430206/goldman-sachs-active-beta-emerging-markets-equity-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 23 2026",
+    "productPageAsOf": "Dec 30 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV102391/381430206/goldman-sachs-active-beta-emerging-markets-equity-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GEM",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-23)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-30)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -31,38 +31,38 @@
   "expenseRatio": {
     "display": "0.35%",
     "value": 0.35,
-    "gross": 0.59,
+    "gross": 0.35,
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$42.74",
-    "value": 42.74,
-    "asOfDate": "Dec 23 2026"
+    "display": "$43.21",
+    "value": 43.21,
+    "asOfDate": "Dec 30 2026"
   },
   "marketPrice": {
-    "display": "$43.33",
-    "value": 43.33,
-    "asOfDate": "Dec 23 2026",
+    "display": "$42.93",
+    "value": 42.93,
+    "asOfDate": "Dec 30 2026",
     "source": "official fund page Pricing Table"
   },
-  "closePriceAsOfDate": "Dec 23 2026",
+  "closePriceAsOfDate": "Dec 30 2026",
   "premiumDiscount": {
-    "display": "1.38%",
-    "value": 1.38,
-    "asOfDate": "Dec 23 2026",
+    "display": "-0.65%",
+    "value": -0.65,
+    "asOfDate": "Dec 30 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$1.59 B",
-    "value": 1592250000,
-    "asOfDate": "Dec 23 2026",
+    "display": "$1.61 B",
+    "value": 1609440000,
+    "asOfDate": "Dec 30 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
-    "publishedTotalHoldings": 714,
-    "bidAskMidpoint": 43.31,
+    "publishedTotalHoldings": 715,
+    "bidAskMidpoint": 42.84,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 41,
@@ -87,8 +87,8 @@
       "mo1Text": "-2.49%",
       "mo3": -10.72,
       "mo3Text": "-10.72%",
-      "qtd": -14.73,
-      "qtdText": "-14.73%",
+      "qtd": -15.85,
+      "qtdText": "-15.85%",
       "ytd": 10.41,
       "ytdText": "10.41%",
       "yr1": 13.81,
@@ -301,49 +301,49 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 23 2026",
-    "asOf": "Dec 23 2026",
-    "top10Pct": 33.57,
+    "asOfDate": "Dec 30 2026",
+    "asOf": "Dec 30 2026",
+    "top10Pct": 33.62,
     "rows": [
       {
         "name": "Taiwan Semiconductor Manufacturing Co Ltd",
-        "weight": 14.53
+        "weight": 15.14
       },
       {
         "name": "Samsung Electronics Co Ltd",
-        "weight": 6.05
+        "weight": 5.86
       },
       {
         "name": "SK hynix Inc",
-        "weight": 4.3
+        "weight": 4.09
       },
       {
         "name": "Tencent Holdings Ltd",
-        "weight": 2.48
-      },
-      {
-        "name": "Alibaba Group Holding Ltd",
-        "weight": 1.48
+        "weight": 2.4
       },
       {
         "name": "MediaTek Inc",
-        "weight": 1.46
+        "weight": 1.53
       },
       {
-        "name": "Samsung Electronics Co Ltd",
-        "weight": 1
+        "name": "Alibaba Group Holding Ltd",
+        "weight": 1.43
       },
       {
         "name": "China Construction Bank Corp",
-        "weight": 0.93
+        "weight": 0.95
+      },
+      {
+        "name": "Samsung Electronics Co Ltd",
+        "weight": 0.94
       },
       {
         "name": "HDFC Bank Ltd",
-        "weight": 0.68
+        "weight": 0.64
       },
       {
         "name": "ICICI Bank Ltd",
-        "weight": 0.66
+        "weight": 0.64
       }
     ]
   },
@@ -354,12 +354,12 @@
       "holdings/003.json"
     ],
     "pageSize": 250,
-    "totalRows": 737,
-    "asOfDate": "2026-12-23",
-    "asOf": "Dec 23 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-23)",
+    "totalRows": 736,
+    "asOfDate": "2026-12-30",
+    "asOf": "Dec 30 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-30)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
-    "publishedTotalHoldings": 714
+    "publishedTotalHoldings": 715
   },
   "history": {
     "pages": [
@@ -368,8 +368,8 @@
       "history/003.json"
     ],
     "pageSize": 1000,
-    "totalRows": 2827,
-    "asOf": "Dec 24 2026",
+    "totalRows": 2831,
+    "asOf": "Dec 31 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

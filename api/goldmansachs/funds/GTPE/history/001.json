@@ -2,7 +2,7 @@
   "ticker": "GTPE",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 295,
+  "totalRows": 299,
   "headers": [
     "Date",
     "Close",
@@ -1779,6 +1779,30 @@
       "Close": "57.053001403808594",
       "Adj Close": "57.05",
       "Volume": "6200"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "57.040000915527344",
+      "Adj Close": "57.04",
+      "Volume": "3300"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "56.83399963378906",
+      "Adj Close": "56.83",
+      "Volume": "3700"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "56.465999603271484",
+      "Adj Close": "56.47",
+      "Volume": "4400"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "55.90999984741211",
+      "Adj Close": "55.91",
+      "Volume": "1862"
     }
   ]
 }

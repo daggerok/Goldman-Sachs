@@ -2,7 +2,7 @@
   "ticker": "ACII",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 315,
+  "totalRows": 319,
   "headers": [
     "Date",
     "Close",
@@ -1899,6 +1899,30 @@
       "Close": "25.190000534057617",
       "Adj Close": "25.19",
       "Volume": "25600"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "25.200000762939453",
+      "Adj Close": "25.2",
+      "Volume": "33800"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "25.010000228881836",
+      "Adj Close": "25.01",
+      "Volume": "184700"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "24.920000076293945",
+      "Adj Close": "24.92",
+      "Volume": "114200"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "24.670000076293945",
+      "Adj Close": "24.67",
+      "Volume": "79198"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "NJUL",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1629,
+  "totalRows": 1633,
   "headers": [
     "Date",
     "Close",
@@ -3783,6 +3783,30 @@
       "Close": "75.3010025024414",
       "Adj Close": "75.3",
       "Volume": "500"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "75.16000366210938",
+      "Adj Close": "75.16",
+      "Volume": "10500"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "74.93000030517578",
+      "Adj Close": "74.93",
+      "Volume": "8900"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "74.58000183105469",
+      "Adj Close": "74.58",
+      "Volume": "5500"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "74.11000061035156",
+      "Adj Close": "74.11",
+      "Volume": "1544"
     }
   ]
 }

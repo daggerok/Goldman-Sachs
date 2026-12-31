@@ -2,7 +2,7 @@
   "ticker": "ACEI",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 315,
+  "totalRows": 319,
   "headers": [
     "Date",
     "Close",
@@ -1899,6 +1899,30 @@
       "Close": "22.75",
       "Adj Close": "22.75",
       "Volume": "12400"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "22.690000534057617",
+      "Adj Close": "22.69",
+      "Volume": "9000"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "22.59000015258789",
+      "Adj Close": "22.59",
+      "Volume": "19100"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "22.48200035095215",
+      "Adj Close": "22.48",
+      "Volume": "14300"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "22.149999618530273",
+      "Adj Close": "22.15",
+      "Volume": "11938"
     }
   ]
 }

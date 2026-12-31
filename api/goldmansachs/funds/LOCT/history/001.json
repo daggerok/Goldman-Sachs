@@ -2,7 +2,7 @@
   "ticker": "LOCT",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 812,
+  "totalRows": 816,
   "headers": [
     "Date",
     "Close",
@@ -4881,6 +4881,30 @@
       "Close": "23.790000915527344",
       "Adj Close": "23.79",
       "Volume": "400"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "23.788000106811523",
+      "Adj Close": "23.79",
+      "Volume": "100"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "23.788000106811523",
+      "Adj Close": "23.79",
+      "Volume": "1900"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "23.760000228881836",
+      "Adj Close": "23.76",
+      "Volume": "300"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "23.389999389648438",
+      "Adj Close": "23.39",
+      "Volume": "5865"
     }
   ]
 }

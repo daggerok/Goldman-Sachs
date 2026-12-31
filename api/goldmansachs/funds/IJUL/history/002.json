@@ -2,7 +2,7 @@
   "ticker": "IJUL",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1883,
+  "totalRows": 1887,
   "headers": [
     "Date",
     "Close",
@@ -5307,6 +5307,30 @@
       "Close": "35.58599853515625",
       "Adj Close": "35.59",
       "Volume": "1600"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "35.50299835205078",
+      "Adj Close": "35.5",
+      "Volume": "12800"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "35.459999084472656",
+      "Adj Close": "35.46",
+      "Volume": "7600"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "35.33000183105469",
+      "Adj Close": "35.33",
+      "Volume": "17600"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "35.24100112915039",
+      "Adj Close": "35.24",
+      "Volume": "6636"
     }
   ]
 }

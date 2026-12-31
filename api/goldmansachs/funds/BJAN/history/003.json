@@ -2,7 +2,7 @@
   "ticker": "BJAN",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2006,
+  "totalRows": 2010,
   "headers": [
     "Date",
     "Close",
@@ -45,6 +45,30 @@
       "Close": "59.34000015258789",
       "Adj Close": "59.34",
       "Volume": "30400"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "59.20000076293945",
+      "Adj Close": "59.2",
+      "Volume": "58800"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "59.0099983215332",
+      "Adj Close": "59.01",
+      "Volume": "21400"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "58.36000061035156",
+      "Adj Close": "58.36",
+      "Volume": "96200"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "57.9010009765625",
+      "Adj Close": "57.9",
+      "Volume": "219250"
     }
   ]
 }

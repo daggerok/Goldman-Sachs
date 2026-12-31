@@ -2,7 +2,7 @@
   "ticker": "NDEC",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 518,
+  "totalRows": 522,
   "headers": [
     "Date",
     "Close",
@@ -3117,6 +3117,30 @@
       "Close": "29.899999618530273",
       "Adj Close": "29.9",
       "Volume": "28800"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "29.8700008392334",
+      "Adj Close": "29.87",
+      "Volume": "9500"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "29.790000915527344",
+      "Adj Close": "29.79",
+      "Volume": "59800"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "29.663999557495117",
+      "Adj Close": "29.66",
+      "Volume": "11100"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "29.489999771118164",
+      "Adj Close": "29.49",
+      "Volume": "16232"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "APOC",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 561,
+  "totalRows": 565,
   "headers": [
     "Date",
     "Close",
@@ -3375,6 +3375,30 @@
       "Close": "26.579999923706055",
       "Adj Close": "26.58",
       "Volume": "2500"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "26.549999237060547",
+      "Adj Close": "26.55",
+      "Volume": "7600"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "26.524999618530273",
+      "Adj Close": "26.52",
+      "Volume": "20800"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "26.520000457763672",
+      "Adj Close": "26.52",
+      "Volume": "19000"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "26.450000762939453",
+      "Adj Close": "26.45",
+      "Volume": "2257"
     }
   ]
 }

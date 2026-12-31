@@ -2,7 +2,7 @@
   "ticker": "EOCT",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1314,
+  "totalRows": 1318,
   "headers": [
     "Date",
     "Close",
@@ -1893,6 +1893,30 @@
       "Close": "32.689998626708984",
       "Adj Close": "32.69",
       "Volume": "4100"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "32.58000183105469",
+      "Adj Close": "32.58",
+      "Volume": "3800"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "32.54999923706055",
+      "Adj Close": "32.55",
+      "Volume": "6500"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "32.459999084472656",
+      "Adj Close": "32.46",
+      "Volume": "10500"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "32.470001220703125",
+      "Adj Close": "32.47",
+      "Volume": "9600"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "IAPR",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1441,
+  "totalRows": 1445,
   "headers": [
     "Date",
     "Close",
@@ -2655,6 +2655,30 @@
       "Close": "32.91400146484375",
       "Adj Close": "32.91",
       "Volume": "800"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "32.816001892089844",
+      "Adj Close": "32.82",
+      "Volume": "15600"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "32.75",
+      "Adj Close": "32.75",
+      "Volume": "3800"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "32.6150016784668",
+      "Adj Close": "32.62",
+      "Volume": "13000"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "32.45000076293945",
+      "Adj Close": "32.45",
+      "Volume": "2082"
     }
   ]
 }

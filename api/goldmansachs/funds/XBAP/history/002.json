@@ -2,7 +2,7 @@
   "ticker": "XBAP",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1441,
+  "totalRows": 1445,
   "headers": [
     "Date",
     "Close",
@@ -2655,6 +2655,30 @@
       "Close": "43.59600067138672",
       "Adj Close": "43.6",
       "Volume": "4600"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "43.62200164794922",
+      "Adj Close": "43.62",
+      "Volume": "2100"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "43.599998474121094",
+      "Adj Close": "43.6",
+      "Volume": "400"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "43.5",
+      "Adj Close": "43.5",
+      "Volume": "700"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "43.29999923706055",
+      "Adj Close": "43.3",
+      "Volume": "283"
     }
   ]
 }

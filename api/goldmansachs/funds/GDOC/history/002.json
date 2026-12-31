@@ -2,7 +2,7 @@
   "ticker": "GDOC",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1285,
+  "totalRows": 1289,
   "headers": [
     "Date",
     "Close",
@@ -1719,6 +1719,30 @@
       "Close": "38.51100158691406",
       "Adj Close": "38.51",
       "Volume": "300"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "38.44900131225586",
+      "Adj Close": "38.45",
+      "Volume": "300"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "38.3849983215332",
+      "Adj Close": "38.38",
+      "Volume": "500"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "38.119998931884766",
+      "Adj Close": "38.12",
+      "Volume": "600"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "37.90999984741211",
+      "Adj Close": "37.91",
+      "Volume": "407"
     }
   ]
 }

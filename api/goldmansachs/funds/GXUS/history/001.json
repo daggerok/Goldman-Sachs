@@ -2,7 +2,7 @@
   "ticker": "GXUS",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 888,
+  "totalRows": 892,
   "headers": [
     "Date",
     "Close",
@@ -5337,6 +5337,30 @@
       "Close": "58.11000061035156",
       "Adj Close": "58.11",
       "Volume": "2200"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "57.900001525878906",
+      "Adj Close": "57.9",
+      "Volume": "200"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "57.78900146484375",
+      "Adj Close": "57.79",
+      "Volume": "200"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "57.53499984741211",
+      "Adj Close": "57.53",
+      "Volume": "100"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "57.53450012207031",
+      "Adj Close": "57.53",
+      "Volume": "592"
     }
   ]
 }

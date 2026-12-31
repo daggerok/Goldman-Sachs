@@ -2,7 +2,7 @@
   "ticker": "BUFF",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2558,
+  "totalRows": 2562,
   "headers": [
     "Date",
     "Close",
@@ -3357,6 +3357,30 @@
       "Close": "53.5099983215332",
       "Adj Close": "53.51",
       "Volume": "31300"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "53.45000076293945",
+      "Adj Close": "53.45",
+      "Volume": "226000"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "53.334999084472656",
+      "Adj Close": "53.33",
+      "Volume": "203200"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "53.04999923706055",
+      "Adj Close": "53.05",
+      "Volume": "129600"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "52.690101623535156",
+      "Adj Close": "52.69",
+      "Volume": "104296"
     }
   ]
 }

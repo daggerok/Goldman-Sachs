@@ -2,7 +2,7 @@
   "ticker": "TJUL",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 865,
+  "totalRows": 869,
   "headers": [
     "Date",
     "Close",
@@ -5199,6 +5199,30 @@
       "Close": "30.905000686645508",
       "Adj Close": "30.9",
       "Volume": "1400"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "30.905000686645508",
+      "Adj Close": "30.91",
+      "Volume": "4900"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "30.90999984741211",
+      "Adj Close": "30.91",
+      "Volume": "2300"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "30.81999969482422",
+      "Adj Close": "30.82",
+      "Volume": "3600"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "30.739999771118164",
+      "Adj Close": "30.74",
+      "Volume": "950"
     }
   ]
 }

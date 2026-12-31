@@ -2,7 +2,7 @@
   "ticker": "GBIL",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2585,
+  "totalRows": 2589,
   "headers": [
     "Date",
     "Close",
@@ -3519,6 +3519,30 @@
       "Close": "100.12000274658203",
       "Adj Close": "100.12",
       "Volume": "485400"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "100.12999725341797",
+      "Adj Close": "100.13",
+      "Volume": "950700"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "100.1500015258789",
+      "Adj Close": "100.15",
+      "Volume": "870600"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "100.16000366210938",
+      "Adj Close": "100.16",
+      "Volume": "1357500"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "99.83699798583984",
+      "Adj Close": "99.84",
+      "Volume": "800987"
     }
   ]
 }

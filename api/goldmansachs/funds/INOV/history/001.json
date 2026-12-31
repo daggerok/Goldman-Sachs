@@ -2,7 +2,7 @@
   "ticker": "INOV",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 790,
+  "totalRows": 794,
   "headers": [
     "Date",
     "Close",
@@ -4749,6 +4749,30 @@
       "Close": "36.25600051879883",
       "Adj Close": "36.26",
       "Volume": "100"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "36.16299819946289",
+      "Adj Close": "36.16",
+      "Volume": "300"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "36.097999572753906",
+      "Adj Close": "36.1",
+      "Volume": "3500"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "36.040000915527344",
+      "Adj Close": "36.04",
+      "Volume": "3900"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "35.8849983215332",
+      "Adj Close": "35.88",
+      "Volume": "7292"
     }
   ]
 }

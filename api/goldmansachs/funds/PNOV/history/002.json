@@ -2,7 +2,7 @@
   "ticker": "PNOV",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1796,
+  "totalRows": 1800,
   "headers": [
     "Date",
     "Close",
@@ -4785,6 +4785,30 @@
       "Close": "45.33300018310547",
       "Adj Close": "45.33",
       "Volume": "7800"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "45.310001373291016",
+      "Adj Close": "45.31",
+      "Volume": "20900"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "45.20000076293945",
+      "Adj Close": "45.2",
+      "Volume": "65200"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "44.97999954223633",
+      "Adj Close": "44.98",
+      "Volume": "43700"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "44.790000915527344",
+      "Adj Close": "44.79",
+      "Volume": "19484"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "AOCT",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 561,
+  "totalRows": 565,
   "headers": [
     "Date",
     "Close",
@@ -3375,6 +3375,30 @@
       "Close": "27.649999618530273",
       "Adj Close": "27.65",
       "Volume": "17900"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "27.729999542236328",
+      "Adj Close": "27.73",
+      "Volume": "5200"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "27.655000686645508",
+      "Adj Close": "27.66",
+      "Volume": "8200"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "27.6299991607666",
+      "Adj Close": "27.63",
+      "Volume": "14700"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "27.440000534057617",
+      "Adj Close": "27.44",
+      "Volume": "6543"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "IAUG",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 603,
+  "totalRows": 607,
   "headers": [
     "Date",
     "Close",
@@ -3627,6 +3627,30 @@
       "Close": "29.90999984741211",
       "Adj Close": "29.91",
       "Volume": "2400"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "29.834999084472656",
+      "Adj Close": "29.83",
+      "Volume": "1900"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "29.795000076293945",
+      "Adj Close": "29.79",
+      "Volume": "5300"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "29.690000534057617",
+      "Adj Close": "29.69",
+      "Volume": "1900"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "29.56999969482422",
+      "Adj Close": "29.57",
+      "Volume": "1468"
     }
   ]
 }

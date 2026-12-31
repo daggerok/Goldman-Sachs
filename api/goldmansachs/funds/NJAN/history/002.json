@@ -2,7 +2,7 @@
   "ticker": "NJAN",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1755,
+  "totalRows": 1759,
   "headers": [
     "Date",
     "Close",
@@ -4539,6 +4539,30 @@
       "Close": "60.29999923706055",
       "Adj Close": "60.3",
       "Volume": "7200"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "60.1870002746582",
+      "Adj Close": "60.19",
+      "Volume": "7900"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "59.88999938964844",
+      "Adj Close": "59.89",
+      "Volume": "14700"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "59.369998931884766",
+      "Adj Close": "59.37",
+      "Volume": "63400"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "58.8489990234375",
+      "Adj Close": "58.85",
+      "Volume": "83498"
     }
   ]
 }

@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV102634/381430545/goldman-sachs-hedge-industry-vip-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV102634/381430545/goldman-sachs-hedge-industry-vip-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 23 2026",
+    "productPageAsOf": "Dec 30 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV102634/381430545/goldman-sachs-hedge-industry-vip-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GVIP",
-    "holdingsSource": "TradingView",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-30)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,34 +35,34 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$158.34",
-    "value": 158.34,
-    "asOfDate": "Dec 23 2026"
+    "display": "$155.91",
+    "value": 155.91,
+    "asOfDate": "Dec 30 2026"
   },
   "marketPrice": {
-    "display": "$158.33",
-    "value": 158.33,
-    "asOfDate": "Dec 23 2026",
+    "display": "$155.77",
+    "value": 155.77,
+    "asOfDate": "Dec 30 2026",
     "source": "official fund page Pricing Table"
   },
-  "closePriceAsOfDate": "Dec 23 2026",
+  "closePriceAsOfDate": "Dec 30 2026",
   "premiumDiscount": {
-    "display": "-0.01%",
-    "value": -0.01,
-    "asOfDate": "Dec 23 2026",
+    "display": "-0.09%",
+    "value": -0.09,
+    "asOfDate": "Dec 30 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$522.53 M",
-    "value": 522530000,
-    "asOfDate": "Dec 23 2026",
+    "display": "$506.71 M",
+    "value": 506710000,
+    "asOfDate": "Dec 30 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 51,
-    "bidAskMidpoint": 158.2,
+    "bidAskMidpoint": 156.08,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 37,
@@ -87,8 +87,8 @@
       "mo1Text": "-2.82%",
       "mo3": -9.52,
       "mo3Text": "-9.52%",
-      "qtd": -6.74,
-      "qtdText": "-6.74%",
+      "qtd": -9.89,
+      "qtdText": "-9.89%",
       "ytd": -0.25,
       "ytdText": "-0.25%",
       "yr1": 0.58,
@@ -245,49 +245,49 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 23 2026",
-    "asOf": "Dec 23 2026",
-    "top10Pct": 22.7,
+    "asOfDate": "Dec 30 2026",
+    "asOf": "Dec 30 2026",
+    "top10Pct": 22.62,
     "rows": [
       {
         "name": "Talen Energy Corp",
-        "weight": 2.39
+        "weight": 2.43
+      },
+      {
+        "name": "AppLovin Corp",
+        "weight": 2.38
       },
       {
         "name": "Broadcom Inc",
         "weight": 2.36
       },
       {
-        "name": "AppLovin Corp",
-        "weight": 2.35
-      },
-      {
         "name": "FTAI Aviation Ltd",
-        "weight": 2.31
+        "weight": 2.27
       },
       {
         "name": "Meta Platforms Inc",
-        "weight": 2.29
+        "weight": 2.25
       },
       {
         "name": "Carvana Co",
-        "weight": 2.26
-      },
-      {
-        "name": "Vistra Corp",
-        "weight": 2.23
+        "weight": 2.2
       },
       {
         "name": "Space Exploration Technologies Corp",
-        "weight": 2.22
+        "weight": 2.19
       },
       {
-        "name": "Revolution Medicines Inc",
-        "weight": 2.16
+        "name": "Vistra Corp",
+        "weight": 2.19
+      },
+      {
+        "name": "Snowflake Inc",
+        "weight": 2.18
       },
       {
         "name": "API Group Corp",
-        "weight": 2.13
+        "weight": 2.17
       }
     ]
   },
@@ -296,10 +296,11 @@
       "holdings/001.json"
     ],
     "pageSize": 250,
-    "totalRows": 50,
-    "asOfDate": "2026-12-24",
-    "asOf": "Dec 24 2026",
-    "source": "TradingView",
+    "totalRows": 52,
+    "asOfDate": "2026-12-30",
+    "asOf": "Dec 30 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-30)",
+    "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
     "publishedTotalHoldings": 51
   },
   "history": {
@@ -309,8 +310,8 @@
       "history/003.json"
     ],
     "pageSize": 1000,
-    "totalRows": 2543,
-    "asOf": "Dec 24 2026",
+    "totalRows": 2547,
+    "asOf": "Dec 31 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

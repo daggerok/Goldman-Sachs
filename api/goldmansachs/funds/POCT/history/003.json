@@ -2,7 +2,7 @@
   "ticker": "POCT",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2070,
+  "totalRows": 2074,
   "headers": [
     "Date",
     "Close",
@@ -429,6 +429,30 @@
       "Close": "47.41999816894531",
       "Adj Close": "47.42",
       "Volume": "32500"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "47.36000061035156",
+      "Adj Close": "47.36",
+      "Volume": "24700"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "47.279998779296875",
+      "Adj Close": "47.28",
+      "Volume": "44600"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "47.04999923706055",
+      "Adj Close": "47.05",
+      "Volume": "54100"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "46.779998779296875",
+      "Adj Close": "46.78",
+      "Volume": "17708"
     }
   ]
 }

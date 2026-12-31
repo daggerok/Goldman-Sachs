@@ -2,7 +2,7 @@
   "ticker": "GTEK",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1325,
+  "totalRows": 1329,
   "headers": [
     "Date",
     "Close",
@@ -1959,6 +1959,30 @@
       "Close": "45.95000076293945",
       "Adj Close": "45.95",
       "Volume": "10000"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "45.79899978637695",
+      "Adj Close": "45.8",
+      "Volume": "11800"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "45.91899871826172",
+      "Adj Close": "45.92",
+      "Volume": "26000"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "45.779998779296875",
+      "Adj Close": "45.78",
+      "Volume": "21900"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "45.48500061035156",
+      "Adj Close": "45.49",
+      "Volume": "7816"
     }
   ]
 }

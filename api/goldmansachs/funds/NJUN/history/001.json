@@ -2,7 +2,7 @@
   "ticker": "NJUN",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 644,
+  "totalRows": 648,
   "headers": [
     "Date",
     "Close",
@@ -3873,6 +3873,30 @@
       "Close": "32",
       "Adj Close": "32",
       "Volume": "12400"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "31.950000762939453",
+      "Adj Close": "31.95",
+      "Volume": "9600"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "31.860000610351562",
+      "Adj Close": "31.86",
+      "Volume": "17900"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "31.75",
+      "Adj Close": "31.75",
+      "Volume": "10100"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "31.59000015258789",
+      "Adj Close": "31.59",
+      "Volume": "14471"
     }
   ]
 }

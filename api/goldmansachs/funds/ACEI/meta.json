@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV110134/45784N593/innovator-equity-autocallable-income-strategy-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV110134/45784N593/innovator-equity-autocallable-income-strategy-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 24 2026",
+    "productPageAsOf": "Dec 30 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV110134/45784N593/innovator-equity-autocallable-income-strategy-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/ACEI",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-28)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-31)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,27 +35,27 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$22.74",
-    "value": 22.74,
-    "asOfDate": "Dec 24 2026"
+    "display": "$22.46",
+    "value": 22.46,
+    "asOfDate": "Dec 30 2026"
   },
   "marketPrice": {
-    "display": "$22.75",
-    "value": 22.75,
-    "asOfDate": "Dec 24 2026",
+    "display": "$22.15",
+    "value": 22.15,
+    "asOfDate": "Dec 31 2026",
     "source": "Yahoo Finance last regular-session price"
   },
-  "closePriceAsOfDate": "Dec 24 2026",
+  "closePriceAsOfDate": "Dec 31 2026",
   "premiumDiscount": {
-    "display": "0.02%",
-    "value": 0.02,
-    "asOfDate": "Dec 24 2026",
+    "display": "0.09%",
+    "value": 0.09,
+    "asOfDate": "Dec 30 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$52.88 M",
-    "value": 52880000,
-    "asOfDate": "Dec 24 2026",
+    "display": "$52.23 M",
+    "value": 52230000,
+    "asOfDate": "Dec 30 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
@@ -70,8 +70,8 @@
     "discountDays": 5
   },
   "yields": {
-    "dividendYield": 12.13,
-    "dividendYieldText": "12.13%",
+    "dividendYield": 12.46,
+    "dividendYieldText": "12.46%",
     "dividendYieldBasis": "indicated",
     "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
     "distributionRate": null,
@@ -87,8 +87,8 @@
       "mo1Text": "-1.99%",
       "mo3": -1.73,
       "mo3Text": "-1.73%",
-      "qtd": -2.07,
-      "qtdText": "-2.07%",
+      "qtd": -4.65,
+      "qtdText": "-4.65%",
       "ytd": 3.09,
       "ytdText": "3.09%",
       "yr1": 4.01,
@@ -213,6 +213,10 @@
       [
         "11/27/2026",
         "0.2659"
+      ],
+      [
+        "12/31/2026",
+        "0.2659"
       ]
     ]
   },
@@ -223,9 +227,9 @@
     ],
     "pageSize": 250,
     "totalRows": 13,
-    "asOfDate": "2026-12-28",
-    "asOf": "Dec 28 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-28)",
+    "asOfDate": "2026-12-31",
+    "asOf": "Dec 31 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-31)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
     "publishedTotalHoldings": 12
   },
@@ -234,8 +238,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 315,
-    "asOf": "Dec 24 2026",
+    "totalRows": 319,
+    "asOf": "Dec 31 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

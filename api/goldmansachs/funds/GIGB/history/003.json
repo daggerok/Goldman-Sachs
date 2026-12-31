@@ -2,7 +2,7 @@
   "ticker": "GIGB",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2401,
+  "totalRows": 2405,
   "headers": [
     "Date",
     "Close",
@@ -2415,6 +2415,30 @@
       "Close": "43.94499969482422",
       "Adj Close": "43.94",
       "Volume": "35700"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "43.88999938964844",
+      "Adj Close": "43.89",
+      "Volume": "68800"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "43.85499954223633",
+      "Adj Close": "43.85",
+      "Volume": "199100"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "43.834999084472656",
+      "Adj Close": "43.83",
+      "Volume": "69100"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "43.290000915527344",
+      "Adj Close": "43.29",
+      "Volume": "156302"
     }
   ]
 }

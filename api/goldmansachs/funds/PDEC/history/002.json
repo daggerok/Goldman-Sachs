@@ -2,7 +2,7 @@
   "ticker": "PDEC",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1776,
+  "totalRows": 1780,
   "headers": [
     "Date",
     "Close",
@@ -4665,6 +4665,30 @@
       "Close": "46.40999984741211",
       "Adj Close": "46.41",
       "Volume": "38300"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "46.369998931884766",
+      "Adj Close": "46.37",
+      "Volume": "41200"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "46.310001373291016",
+      "Adj Close": "46.31",
+      "Volume": "71400"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "46.029998779296875",
+      "Adj Close": "46.03",
+      "Volume": "58700"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "45.85499954223633",
+      "Adj Close": "45.85",
+      "Volume": "32229"
     }
   ]
 }

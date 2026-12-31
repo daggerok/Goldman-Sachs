@@ -2,7 +2,7 @@
   "ticker": "SPUT",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 449,
+  "totalRows": 453,
   "headers": [
     "Date",
     "Close",
@@ -2703,6 +2703,30 @@
       "Close": "27.514999389648438",
       "Adj Close": "27.51",
       "Volume": "500"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "27.507999420166016",
+      "Adj Close": "27.51",
+      "Volume": "2900"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "27.450000762939453",
+      "Adj Close": "27.45",
+      "Volume": "2500"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "27.326000213623047",
+      "Adj Close": "27.33",
+      "Volume": "7900"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "27.020000457763672",
+      "Adj Close": "27.02",
+      "Volume": "726"
     }
   ]
 }

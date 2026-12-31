@@ -2,7 +2,7 @@
   "ticker": "GSST",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1934,
+  "totalRows": 1938,
   "headers": [
     "Date",
     "Close",
@@ -5613,6 +5613,30 @@
       "Close": "50.40999984741211",
       "Adj Close": "50.41",
       "Volume": "871600"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "50.40999984741211",
+      "Adj Close": "50.41",
+      "Volume": "262700"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "50.439998626708984",
+      "Adj Close": "50.44",
+      "Volume": "260700"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "50.45000076293945",
+      "Adj Close": "50.45",
+      "Volume": "362500"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "50.22999954223633",
+      "Adj Close": "50.23",
+      "Volume": "507658"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "BAPR",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1946,
+  "totalRows": 1950,
   "headers": [
     "Date",
     "Close",
@@ -5685,6 +5685,30 @@
       "Close": "54.880001068115234",
       "Adj Close": "54.88",
       "Volume": "16300"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "54.80799865722656",
+      "Adj Close": "54.81",
+      "Volume": "3100"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "54.70199966430664",
+      "Adj Close": "54.7",
+      "Volume": "32800"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "54.37699890136719",
+      "Adj Close": "54.38",
+      "Volume": "1100"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "54.0099983215332",
+      "Adj Close": "54.01",
+      "Volume": "4579"
     }
   ]
 }

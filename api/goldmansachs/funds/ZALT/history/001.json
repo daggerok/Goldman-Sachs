@@ -2,7 +2,7 @@
   "ticker": "ZALT",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 812,
+  "totalRows": 816,
   "headers": [
     "Date",
     "Close",
@@ -4881,6 +4881,30 @@
       "Close": "34.45000076293945",
       "Adj Close": "34.45",
       "Volume": "46800"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "34.42499923706055",
+      "Adj Close": "34.43",
+      "Volume": "48800"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "34.43000030517578",
+      "Adj Close": "34.43",
+      "Volume": "81400"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "34.40999984741211",
+      "Adj Close": "34.41",
+      "Volume": "238600"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "34.474700927734375",
+      "Adj Close": "34.47",
+      "Volume": "592838"
     }
   ]
 }

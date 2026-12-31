@@ -2,7 +2,7 @@
   "ticker": "QTJL",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1378,
+  "totalRows": 1382,
   "headers": [
     "Date",
     "Close",
@@ -2277,6 +2277,30 @@
       "Close": "40.24399948120117",
       "Adj Close": "40.24",
       "Volume": "1000"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "40.15700149536133",
+      "Adj Close": "40.16",
+      "Volume": "300"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "39.83000183105469",
+      "Adj Close": "39.83",
+      "Volume": "400"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "39.500999450683594",
+      "Adj Close": "39.5",
+      "Volume": "800"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "38.56999969482422",
+      "Adj Close": "38.57",
+      "Volume": "58385"
     }
   ]
 }

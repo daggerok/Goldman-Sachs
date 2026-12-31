@@ -2,7 +2,7 @@
   "ticker": "ZSEP",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 581,
+  "totalRows": 585,
   "headers": [
     "Date",
     "Close",
@@ -3495,6 +3495,30 @@
       "Close": "27.805999755859375",
       "Adj Close": "27.81",
       "Volume": "6400"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "27.792999267578125",
+      "Adj Close": "27.79",
+      "Volume": "5300"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "27.790000915527344",
+      "Adj Close": "27.79",
+      "Volume": "39200"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "27.739999771118164",
+      "Adj Close": "27.74",
+      "Volume": "35600"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "27.649999618530273",
+      "Adj Close": "27.65",
+      "Volume": "104693"
     }
   ]
 }

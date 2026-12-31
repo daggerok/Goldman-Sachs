@@ -2,7 +2,7 @@
   "ticker": "NNOV",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 538,
+  "totalRows": 542,
   "headers": [
     "Date",
     "Close",
@@ -3237,6 +3237,30 @@
       "Close": "31.336999893188477",
       "Adj Close": "31.34",
       "Volume": "4300"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "31.329999923706055",
+      "Adj Close": "31.33",
+      "Volume": "4200"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "31.260000228881836",
+      "Adj Close": "31.26",
+      "Volume": "20800"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "31.094999313354492",
+      "Adj Close": "31.09",
+      "Volume": "8300"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "30.939899444580078",
+      "Adj Close": "30.94",
+      "Volume": "8200"
     }
   ]
 }

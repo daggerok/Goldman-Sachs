@@ -2,7 +2,7 @@
   "ticker": "IDEC",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 769,
+  "totalRows": 773,
   "headers": [
     "Date",
     "Close",
@@ -4623,6 +4623,30 @@
       "Close": "33.448001861572266",
       "Adj Close": "33.45",
       "Volume": "1400"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "33.349998474121094",
+      "Adj Close": "33.35",
+      "Volume": "10100"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "33.356998443603516",
+      "Adj Close": "33.36",
+      "Volume": "8600"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "33.209999084472656",
+      "Adj Close": "33.21",
+      "Volume": "15600"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "33.08000183105469",
+      "Adj Close": "33.08",
+      "Volume": "15977"
     }
   ]
 }

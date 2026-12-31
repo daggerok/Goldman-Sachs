@@ -2,7 +2,7 @@
   "ticker": "GTIP",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2057,
+  "totalRows": 2061,
   "headers": [
     "Date",
     "Close",
@@ -351,6 +351,30 @@
       "Close": "46.2599983215332",
       "Adj Close": "46.26",
       "Volume": "15200"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "46.29999923706055",
+      "Adj Close": "46.3",
+      "Volume": "32800"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "46.25",
+      "Adj Close": "46.25",
+      "Volume": "23300"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "46.2400016784668",
+      "Adj Close": "46.24",
+      "Volume": "46200"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "45.875",
+      "Adj Close": "45.88",
+      "Volume": "51505"
     }
   ]
 }

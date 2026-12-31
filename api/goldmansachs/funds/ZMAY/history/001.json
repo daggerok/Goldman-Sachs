@@ -2,7 +2,7 @@
   "ticker": "ZMAY",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 416,
+  "totalRows": 420,
   "headers": [
     "Date",
     "Close",
@@ -2505,6 +2505,30 @@
       "Close": "26.3700008392334",
       "Adj Close": "26.37",
       "Volume": "1300"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "26.360000610351562",
+      "Adj Close": "26.36",
+      "Volume": "1300"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "26.34000015258789",
+      "Adj Close": "26.34",
+      "Volume": "600"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "26.270000457763672",
+      "Adj Close": "26.27",
+      "Volume": "1100"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "26.270000457763672",
+      "Adj Close": "26.27",
+      "Volume": "8"
     }
   ]
 }

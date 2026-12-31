@@ -2,7 +2,7 @@
   "ticker": "AAAU",
   "page": 3,
   "pageSize": 1000,
-  "totalRows": 2102,
+  "totalRows": 2106,
   "headers": [
     "Date",
     "Close",
@@ -621,6 +621,30 @@
       "Close": "35.75",
       "Adj Close": "35.75",
       "Volume": "1305600"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "35.38999938964844",
+      "Adj Close": "35.39",
+      "Volume": "514600"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "34.880001068115234",
+      "Adj Close": "34.88",
+      "Volume": "1042000"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "34.66999816894531",
+      "Adj Close": "34.67",
+      "Volume": "721000"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "35.209999084472656",
+      "Adj Close": "35.21",
+      "Volume": "883015"
     }
   ]
 }

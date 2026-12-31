@@ -2,7 +2,7 @@
   "ticker": "EJAN",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1755,
+  "totalRows": 1759,
   "headers": [
     "Date",
     "Close",
@@ -4539,6 +4539,30 @@
       "Close": "34.78099822998047",
       "Adj Close": "34.78",
       "Volume": "2400"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "34.59000015258789",
+      "Adj Close": "34.59",
+      "Volume": "5500"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "34.54600143432617",
+      "Adj Close": "34.55",
+      "Volume": "10200"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "34.31999969482422",
+      "Adj Close": "34.32",
+      "Volume": "34600"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "34.29010009765625",
+      "Adj Close": "34.29",
+      "Volume": "119751"
     }
   ]
 }

@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV102748/381430479/goldman-sachs-access-investment-grade-corporate-bond-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV102748/381430479/goldman-sachs-access-investment-grade-corporate-bond-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 23 2026",
+    "productPageAsOf": "Dec 30 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV102748/381430479/goldman-sachs-access-investment-grade-corporate-bond-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/GIGB",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-23)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-30)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,34 +35,34 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$43.88",
-    "value": 43.88,
-    "asOfDate": "Dec 23 2026"
+    "display": "$43.82",
+    "value": 43.82,
+    "asOfDate": "Dec 30 2026"
   },
   "marketPrice": {
-    "display": "$43.92",
-    "value": 43.92,
-    "asOfDate": "Dec 23 2026",
+    "display": "$43.84",
+    "value": 43.84,
+    "asOfDate": "Dec 30 2026",
     "source": "official fund page Pricing Table"
   },
-  "closePriceAsOfDate": "Dec 23 2026",
+  "closePriceAsOfDate": "Dec 30 2026",
   "premiumDiscount": {
-    "display": "0.09%",
-    "value": 0.09,
-    "asOfDate": "Dec 23 2026",
+    "display": "0.03%",
+    "value": 0.03,
+    "asOfDate": "Dec 30 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$1.07 B",
-    "value": 1066170000.0000001,
-    "asOfDate": "Dec 23 2026",
+    "display": "$1.06 B",
+    "value": 1064790000,
+    "asOfDate": "Dec 30 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
     "sharesOutstanding": null,
     "portfolioTurnover": null,
     "publishedTotalHoldings": 2789,
-    "bidAskMidpoint": 43.92,
+    "bidAskMidpoint": 43.84,
     "lbmaGoldPrice": null,
     "lbmaGoldPriceAsOf": null,
     "premiumDays": 24,
@@ -87,8 +87,8 @@
       "mo1Text": "-0.01%",
       "mo3": -0.61,
       "mo3Text": "-0.61%",
-      "qtd": 1.97,
-      "qtdText": "1.97%",
+      "qtd": 0.46,
+      "qtdText": "0.46%",
       "ytd": -0.85,
       "ytdText": "-0.85%",
       "yr1": -1.1,
@@ -613,9 +613,9 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 23 2026",
-    "asOf": "Dec 23 2026",
-    "top10Pct": 2.05,
+    "asOfDate": "Dec 30 2026",
+    "asOf": "Dec 30 2026",
+    "top10Pct": 2.07,
     "rows": [
       {
         "name": "MORGAN STANLEY 5.424% 21 JUL 2034-33",
@@ -623,11 +623,11 @@
       },
       {
         "name": "NATIONAL BANK OF CANADA 4.5% 10 OCT 2029",
-        "weight": 0.23
+        "weight": 0.24
       },
       {
         "name": "THE BOEING COMPANY 2.95% 01 FEB 2030-29",
-        "weight": 0.22
+        "weight": 0.23
       },
       {
         "name": "APPLE INC. 1.65% 08 FEB 2031-30",
@@ -676,9 +676,9 @@
     ],
     "pageSize": 250,
     "totalRows": 2792,
-    "asOfDate": "2026-12-23",
-    "asOf": "Dec 23 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-23)",
+    "asOfDate": "2026-12-30",
+    "asOf": "Dec 30 2026",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-30)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
     "publishedTotalHoldings": 2789
   },
@@ -689,8 +689,8 @@
       "history/003.json"
     ],
     "pageSize": 1000,
-    "totalRows": 2401,
-    "asOf": "Dec 24 2026",
+    "totalRows": 2405,
+    "asOf": "Dec 31 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

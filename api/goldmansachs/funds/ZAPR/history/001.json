@@ -2,7 +2,7 @@
   "ticker": "ZAPR",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 437,
+  "totalRows": 441,
   "headers": [
     "Date",
     "Close",
@@ -2631,6 +2631,30 @@
       "Close": "27.270000457763672",
       "Adj Close": "27.27",
       "Volume": "2600"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "27.309999465942383",
+      "Adj Close": "27.31",
+      "Volume": "1400"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "27.315000534057617",
+      "Adj Close": "27.31",
+      "Volume": "1100"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "27.280000686645508",
+      "Adj Close": "27.28",
+      "Volume": "7300"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "27.200000762939453",
+      "Adj Close": "27.2",
+      "Volume": "484"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "ticker": "QTOC",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1314,
+  "totalRows": 1318,
   "headers": [
     "Date",
     "Close",
@@ -1893,6 +1893,30 @@
       "Close": "36.981998443603516",
       "Adj Close": "36.98",
       "Volume": "1100"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "36.93000030517578",
+      "Adj Close": "36.93",
+      "Volume": "1700"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "36.67499923706055",
+      "Adj Close": "36.67",
+      "Volume": "1100"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "36.39500045776367",
+      "Adj Close": "36.39",
+      "Volume": "7600"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "36.394901275634766",
+      "Adj Close": "36.39",
+      "Volume": "27746"
     }
   ]
 }

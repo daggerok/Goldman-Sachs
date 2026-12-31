@@ -2,7 +2,7 @@
   "ticker": "ZMAR",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 458,
+  "totalRows": 462,
   "headers": [
     "Date",
     "Close",
@@ -2757,6 +2757,30 @@
       "Close": "28.89699935913086",
       "Adj Close": "28.9",
       "Volume": "1500"
+    },
+    {
+      "Date": "Dec 28 2026",
+      "Close": "28.915000915527344",
+      "Adj Close": "28.91",
+      "Volume": "700"
+    },
+    {
+      "Date": "Dec 29 2026",
+      "Close": "28.905000686645508",
+      "Adj Close": "28.91",
+      "Volume": "600"
+    },
+    {
+      "Date": "Dec 30 2026",
+      "Close": "28.83799934387207",
+      "Adj Close": "28.84",
+      "Volume": "5400"
+    },
+    {
+      "Date": "Dec 31 2026",
+      "Close": "28.690000534057617",
+      "Adj Close": "28.69",
+      "Volume": "891"
     }
   ]
 }
