@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV110199/45783Y186/innovator-premium-income-15-buffer-etf-july",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV110199/45783Y186/innovator-premium-income-15-buffer-etf-july",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 30 2026",
+    "productPageAsOf": "Dec 31 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV110199/45783Y186/innovator-premium-income-15-buffer-etf-july",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/LJUL",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-31)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2027-01-04)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -35,9 +35,9 @@
     "kind": "Net Expense Ratio published on the official fund page (gross expense ratio in `gross`)"
   },
   "nav": {
-    "display": "$23.89",
-    "value": 23.89,
-    "asOfDate": "Dec 30 2026"
+    "display": "$23.73",
+    "value": 23.73,
+    "asOfDate": "Dec 31 2026"
   },
   "marketPrice": {
     "display": "$23.72",
@@ -47,15 +47,15 @@
   },
   "closePriceAsOfDate": "Dec 30 2026",
   "premiumDiscount": {
-    "display": "-0.05%",
-    "value": -0.05,
-    "asOfDate": "Dec 30 2026",
+    "display": "-0.06%",
+    "value": -0.06,
+    "asOfDate": "Dec 31 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$8.96 M",
-    "value": 8960000,
-    "asOfDate": "Dec 30 2026",
+    "display": "$8.90 M",
+    "value": 8900000,
+    "asOfDate": "Dec 31 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
@@ -70,8 +70,8 @@
     "discountDays": 27
   },
   "yields": {
-    "dividendYield": 5.24,
-    "dividendYieldText": "5.24%",
+    "dividendYield": 5.27,
+    "dividendYieldText": "5.27%",
     "dividendYieldBasis": "indicated",
     "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
     "distributionRate": null,
@@ -87,8 +87,8 @@
       "mo1Text": "-0.12%",
       "mo3": 0.36,
       "mo3Text": "0.36%",
-      "qtd": 0.84,
-      "qtdText": "0.84%",
+      "qtd": 0.17,
+      "qtdText": "0.17%",
       "ytd": 3.79,
       "ytdText": "3.79%",
       "yr1": 4.35,
@@ -290,10 +290,10 @@
       "holdings/001.json"
     ],
     "pageSize": 250,
-    "totalRows": 10,
-    "asOfDate": "2026-12-31",
-    "asOf": "Dec 31 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-31)",
+    "totalRows": 9,
+    "asOfDate": "2027-01-04",
+    "asOf": "Jan 04 2027",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2027-01-04)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)"
   },
   "history": {
@@ -301,8 +301,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 628,
-    "asOf": "Dec 30 2026",
+    "totalRows": 629,
+    "asOf": "Dec 31 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }

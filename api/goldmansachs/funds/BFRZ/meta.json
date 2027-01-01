@@ -7,13 +7,13 @@
     "fundPage": "https://am.gs.com/en-us/individual/funds/detail/PV110159/45784N619/innovator-equity-managed-100-buffer-etf",
     "officialProductPage": "https://am.gs.com/en-us/individual/funds/detail/PV110159/45784N619/innovator-equity-managed-100-buffer-etf",
     "productPageRendering": "official fund data API behind the fund page (am.gs.com/services/funds, direct)",
-    "productPageAsOf": "Dec 30 2026",
+    "productPageAsOf": "Dec 31 2026",
     "holdingsDownload": "https://am.gs.com/en-us/individual/funds/detail/PV110159/45784N619/innovator-equity-managed-100-buffer-etf",
     "distributionsDownload": null,
     "navHistoryDownload": null,
     "pricesDownload": null,
     "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/BFRZ",
-    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-31)",
+    "holdingsSource": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2027-01-04)",
     "historySource": "Yahoo Finance public chart API (adjusted close)",
     "distributionsSource": "official fund-page Distributions table (distribution per share)",
     "provider": "Goldman Sachs Asset Management fund finder + official fund data API (fund page figures, Distributions table, daily All Holdings) + SEC EDGAR Form N-PORT-P holdings fallback + Yahoo Finance public chart API"
@@ -37,7 +37,7 @@
   "nav": {
     "display": "$26.55",
     "value": 26.55,
-    "asOfDate": "Dec 30 2026"
+    "asOfDate": "Dec 31 2026"
   },
   "marketPrice": {
     "display": "$26.51",
@@ -47,15 +47,15 @@
   },
   "closePriceAsOfDate": "Dec 31 2026",
   "premiumDiscount": {
-    "display": "-0.06%",
-    "value": -0.06,
-    "asOfDate": "Dec 30 2026",
+    "display": "-0.15%",
+    "value": -0.15,
+    "asOfDate": "Dec 31 2026",
     "source": "official fund page Pricing Table"
   },
   "aum": {
-    "display": "$138.04 M",
-    "value": 138040000,
-    "asOfDate": "Dec 30 2026",
+    "display": "$138.06 M",
+    "value": 138060000,
+    "asOfDate": "Dec 31 2026",
     "source": "official fund page Total Fund Assets (Daily)"
   },
   "fundFacts": {
@@ -189,49 +189,49 @@
     ]
   },
   "topHoldings": {
-    "asOfDate": "Dec 31 2026",
-    "asOf": "Dec 31 2026",
-    "top10Pct": 36.93,
+    "asOfDate": "Jan 04 2027",
+    "asOf": "Jan 04 2027",
+    "top10Pct": 37.71,
     "rows": [
       {
         "name": "Apple Inc",
-        "weight": 7.36
+        "weight": 7.11
       },
       {
         "name": "Microsoft Corp",
-        "weight": 4.97
+        "weight": 4.79
       },
       {
         "name": "NVIDIA Corp",
-        "weight": 4.63
-      },
-      {
-        "name": "Amazon.com Inc",
-        "weight": 4.19
-      },
-      {
-        "name": "SPXW US 09/30/27 P8465",
-        "weight": 2.98
-      },
-      {
-        "name": "Broadcom Inc.",
-        "weight": 2.78
+        "weight": 4.45
       },
       {
         "name": "U.S. Bank Money Market Deposit Account",
-        "weight": 2.66
+        "weight": 4.22
+      },
+      {
+        "name": "Amazon.com Inc",
+        "weight": 4.05
+      },
+      {
+        "name": "SPXW US 09/30/27 P8465",
+        "weight": 3.07
       },
       {
         "name": "SPXW US 06/30/27 P8250",
-        "weight": 2.53
+        "weight": 2.67
+      },
+      {
+        "name": "Broadcom Inc.",
+        "weight": 2.66
       },
       {
         "name": "Facebook Inc",
-        "weight": 2.47
+        "weight": 2.4
       },
       {
         "name": "Alphabet Inc",
-        "weight": 2.36
+        "weight": 2.29
       }
     ]
   },
@@ -241,9 +241,9 @@
     ],
     "pageSize": 250,
     "totalRows": 192,
-    "asOfDate": "2026-12-31",
-    "asOf": "Dec 31 2026",
-    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2026-12-31)",
+    "asOfDate": "2027-01-04",
+    "asOf": "Jan 04 2027",
+    "source": "Goldman Sachs fund data API All Holdings (am.gs.com/services/funds, daily, as of 2027-01-04)",
     "marketValueBasis": "Goldman Sachs fund data API market value (USD)",
     "publishedTotalHoldings": 191
   },

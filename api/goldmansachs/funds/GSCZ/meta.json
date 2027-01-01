@@ -82,9 +82,9 @@
   "returns": {
     "derivedFrom": "estimated from Yahoo Finance adjusted market-price closes (chart API), not official Goldman Sachs NAV returns; performanceAsOf is the last close date",
     "monthEnd": {
-      "asOfDate": "Dec 30 2026",
-      "mo1": 0.36,
-      "mo1Text": "0.36%",
+      "asOfDate": "Dec 31 2026",
+      "mo1": 0.34,
+      "mo1Text": "0.34%",
       "mo3": null,
       "mo3Text": "—",
       "qtd": null,
@@ -103,7 +103,7 @@
       "sinceInceptionText": "—"
     },
     "quarterEnd": {
-      "asOfDate": "Sep 30 2026",
+      "asOfDate": "Dec 31 2026",
       "ytd": null,
       "yr1": null,
       "yr3": null,
@@ -191,8 +191,8 @@
       "history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 24,
-    "asOf": "Dec 30 2026",
+    "totalRows": 25,
+    "asOf": "Dec 31 2026",
     "source": "Yahoo Finance public chart API (adjusted close)"
   }
 }
